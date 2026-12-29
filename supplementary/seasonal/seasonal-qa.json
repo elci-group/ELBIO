@@ -1,0 +1,27 @@
+{
+  "source_candidate_points": 19151,
+  "occupied_voxels": 6596,
+  "shoots": 6596,
+  "leaves": 39576,
+  "paired_leaf_nodes": 19788,
+  "anchor_source_indices_unique": 6596,
+  "max_inferred_shoot_m": 0.6498424809335587,
+  "max_petiole_m": 0.030000000000001744,
+  "source_point_sha": "c67a980a64117dc58fc190d2bbdb0cc1edb11fcefbfbaa14702be1662661bce9",
+  "holdout_ALS_points": 13876,
+  "holdout_NN_winter_raw_m": [
+    0.13380676335942798,
+    0.38701170525894735,
+    0.4812267016624755,
+    0.6779450901405276
+  ],
+  "holdout_NN_winter_plus_leaf_bases_m": [
+    0.09783184825258004,
+    0.22304493616532023,
+    0.29096465295874424,
+    0.49137336935220344
+  ],
+  "holdout_within_20cm_before": 0.6848515422311905,
+  "holdout_within_20cm_after": 0.8704237532430095,
+  "meaning": "same specimen seasonal proxy; locations inferred from distinct leaf-on returns, leaf absence cannot be inferred solely by point-cloud differences; separate July ALS holdout not used for selection"
+}

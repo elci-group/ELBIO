@@ -1,0 +1,371 @@
+{
+  "fox-anatomy": {
+    "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-093/bc5e3b0399784323a161005c74109578.glb",
+    "bytes": 8547952,
+    "sha256": "34a18b955d1eaf791bb1fd6d7e5723a3e8658b93198244961781c4311bcb6bca",
+    "md5": "4f72c6d109ab71118c8679f2289e89d1",
+    "license": {
+      "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+      "label": "CC Attribution",
+      "fullName": "Creative Commons Attribution",
+      "requirements": "Author must be credited. Commercial use is allowed.",
+      "url": "http://creativecommons.org/licenses/by/4.0/",
+      "slug": "by"
+    },
+    "name": "Fox Anatomy",
+    "description": "Assignment for my DGM 2640 class during the UVU Spring 2019 Semester. Everything was modeled and textured as accurately as possible with image references.",
+    "publishedAt": "2019-05-02T01:49:38.500420",
+    "faceCount": 73879,
+    "vertexCount": 38541,
+    "author": "npbehunin",
+    "glTF_metadata": {
+      "extras": {
+        "author": "npbehunin (https://sketchfab.com/npbehunin)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/fox-anatomy-bc5e3b0399784323a161005c74109578",
+        "title": "Fox Anatomy"
+      },
+      "generator": "Sketchfab-12.68.0",
+      "version": "2.0"
+    },
+    "nodes": [
+      {
+        "name": "Sketchfab_model",
+        "children": [
+          1
+        ]
+      },
+      {
+        "name": "Collada visual scene group",
+        "children": [
+          2,
+          4,
+          6,
+          8,
+          10
+        ]
+      },
+      {
+        "name": "polySurface530",
+        "children": [
+          3
+        ]
+      },
+      {
+        "name": "defaultMaterial",
+        "mesh": 0
+      },
+      {
+        "name": "polySurface502",
+        "children": [
+          5
+        ]
+      },
+      {
+        "name": "defaultMaterial",
+        "mesh": 1
+      },
+      {
+        "name": "polySurface104",
+        "children": [
+          7
+        ]
+      },
+      {
+        "name": "defaultMaterial",
+        "mesh": 2
+      },
+      {
+        "name": "polySurface18_e_64_5",
+        "children": [
+          9
+        ]
+      },
+      {
+        "name": "defaultMaterial",
+        "mesh": 3
+      },
+      {
+        "name": "polySurface18_e_64_5",
+        "children": [
+          11
+        ]
+      },
+      {
+        "name": "defaultMaterial",
+        "mesh": 4
+      }
+    ],
+    "mesh_primitive_counts": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "mallard-skull": {
+    "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-126/1531e8e551f34de99361807572351589.glb",
+    "bytes": 138098684,
+    "sha256": "7429ad18ef4d199f12b26b647119a4beb102b7cf361ca8e8df313697e2945fe5",
+    "md5": "cd5ba4d73fa432db0a7f659f9216e3b0",
+    "license": {
+      "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+      "label": "CC Attribution",
+      "fullName": "Creative Commons Attribution",
+      "requirements": "Author must be credited. Commercial use is allowed.",
+      "url": "http://creativecommons.org/licenses/by/4.0/",
+      "slug": "by"
+    },
+    "name": "Anas platyrhynchos, skull",
+    "description": "More information = https://www.bioexplora.cat/en/osteologic-atlas/mzb_2002-0844/352\n\n\n*Anas platyrhynchos*  Linnaeus, 1758\n\n\u00e0nec collverd, \u00e1nade real, mallard\n\nMZB 2002-0844\n\ncrani, cr\u00e1neo, skull\n\nsize (mm) (depth x width): 108,5 x 27,9\n\nDeltebre, Baix Ebre, Tarragona (Spain),\t18/09/2002",
+    "publishedAt": "2016-07-08T05:42:25.302146",
+    "faceCount": 3292995,
+    "vertexCount": 1647748,
+    "author": "Museu de Ci\u00e8ncies Naturals de Barcelona",
+    "glTF_metadata": {
+      "extras": {
+        "author": "Museu de Ci\u00e8ncies Naturals de Barcelona (https://sketchfab.com/laboratorinatura)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/anas-platyrhynchos-skull-1531e8e551f34de99361807572351589",
+        "title": "Anas platyrhynchos, skull"
+      },
+      "generator": "Sketchfab-12.68.0",
+      "version": "2.0"
+    },
+    "nodes": [
+      {
+        "name": "Sketchfab_model",
+        "children": [
+          1
+        ]
+      },
+      {
+        "name": "Geode",
+        "children": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ]
+      },
+      {
+        "name": "Object_2",
+        "mesh": 0
+      },
+      {
+        "name": "Object_3",
+        "mesh": 1
+      },
+      {
+        "name": "Object_4",
+        "mesh": 2
+      },
+      {
+        "name": "Object_5",
+        "mesh": 3
+      },
+      {
+        "name": "Object_6",
+        "mesh": 4
+      },
+      {
+        "name": "Object_7",
+        "mesh": 5
+      },
+      {
+        "name": "Object_8",
+        "mesh": 6
+      },
+      {
+        "name": "Object_9",
+        "mesh": 7
+      },
+      {
+        "name": "Object_10",
+        "mesh": 8
+      },
+      {
+        "name": "Object_11",
+        "mesh": 9
+      },
+      {
+        "name": "Object_12",
+        "mesh": 10
+      },
+      {
+        "name": "Object_13",
+        "mesh": 11
+      },
+      {
+        "name": "Object_14",
+        "mesh": 12
+      },
+      {
+        "name": "Object_15",
+        "mesh": 13
+      },
+      {
+        "name": "Object_16",
+        "mesh": 14
+      },
+      {
+        "name": "Object_17",
+        "mesh": 15
+      },
+      {
+        "name": "Object_18",
+        "mesh": 16
+      },
+      {
+        "name": "Object_19",
+        "mesh": 17
+      },
+      {
+        "name": "Object_20",
+        "mesh": 18
+      },
+      {
+        "name": "Object_21",
+        "mesh": 19
+      },
+      {
+        "name": "Object_22",
+        "mesh": 20
+      },
+      {
+        "name": "Object_23",
+        "mesh": 21
+      },
+      {
+        "name": "Object_24",
+        "mesh": 22
+      },
+      {
+        "name": "Object_25",
+        "mesh": 23
+      },
+      {
+        "name": "Object_26",
+        "mesh": 24
+      },
+      {
+        "name": "Object_27",
+        "mesh": 25
+      },
+      {
+        "name": "Object_28",
+        "mesh": 26
+      },
+      {
+        "name": "Object_29",
+        "mesh": 27
+      },
+      {
+        "name": "Object_30",
+        "mesh": 28
+      },
+      {
+        "name": "Object_31",
+        "mesh": 29
+      },
+      {
+        "name": "Object_32",
+        "mesh": 30
+      },
+      {
+        "name": "Object_33",
+        "mesh": 31
+      }
+    ],
+    "mesh_primitive_counts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "fox-skull": {
+    "url": "https://dataverse.openforestdata.pl/api/access/datafile/13688",
+    "bytes": 13251234,
+    "sha256": "5077e8fa146193e8c4ebcae7770d1a6d1b3f8655134ebf7bab0921284c2a856a",
+    "md5": "6d2d7d0b4ea27b1a7afa85c5533cb01c",
+    "license": "CC BY 4.0",
+    "source_triangles": 265023,
+    "specimen_license_statement": "MRI PAS, CC BY 4.0; source DOI and file identifiers in README"
+  },
+  "fox-jaw": {
+    "url": "https://dataverse.openforestdata.pl/api/access/datafile/13689",
+    "bytes": 6666284,
+    "sha256": "4dbcb26bcccf374d6ad1ec98d5796fbfb8535ff3f5d991e75ba3f4ac247471e4",
+    "md5": "9a0ffd3861e2088c4c3fa4556a68a8b4",
+    "license": "CC BY 4.0",
+    "source_triangles": 133324,
+    "specimen_license_statement": "MRI PAS, CC BY 4.0; source DOI and file identifiers in README"
+  },
+  "robin-skull": {
+    "url": "https://dataverse.openforestdata.pl/api/access/datafile/40013",
+    "bytes": 54037034,
+    "sha256": "84d8bb40c8ce2fc8795df7676dfc841f0a3281ade084d42bdb5c4d5ebd5af8d9",
+    "md5": "18460225cc943144051b06571952f2a9",
+    "license": "CC BY 4.0",
+    "source_triangles": 1080739,
+    "specimen_license_statement": "MRI PAS, CC BY 4.0; source DOI and file identifiers in README"
+  }
+}

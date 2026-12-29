@@ -1,0 +1,12 @@
+{
+  "register_sha256": "26a03123afdf9a54ba85e0abd2683e54cf57df6975e82e2ceee4bacba209a8ed",
+  "vertebrate_taxa": 50,
+  "vertebrate_slots": 500,
+  "candidate_variants": 8,
+  "candidate_taxa": 6,
+  "qualified_variants": 0,
+  "integrated_variants": 0,
+  "planned_slots": 492,
+  "reference_only_variants": 2,
+  "complete_registered_interior_variants": 0
+}

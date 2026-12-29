@@ -1,0 +1,10 @@
+{
+  "source_named_shapes": 9,
+  "fox_specimen_parts": 6,
+  "mallard_specimen_parts": 3,
+  "source_triangles": 4442929,
+  "stored_triangles": 266999,
+  "native_abst_Bone_cooked_page_byte_recovery_exact": true,
+  "blend_sha256": "ce7fa73ea916bbab01cffb3fc4d65651c6f9a8c529cdd34c2a8bb35252c7cab9",
+  "scope": "Actual source osteology partial references, each independently tray-scaled, not assembled or registered onto character"
+}

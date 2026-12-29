@@ -1,0 +1,174 @@
+{
+  "uri": "https://api.sketchfab.com/v3/models/871a80f891c44ccebf1697d34a24c9db",
+  "uid": "871a80f891c44ccebf1697d34a24c9db",
+  "name": "Eastern Gray Squirrel",
+  "staffpickedAt": null,
+  "viewCount": 451,
+  "likeCount": 4,
+  "animationCount": 0,
+  "viewerUrl": "https://sketchfab.com/3d-models/871a80f891c44ccebf1697d34a24c9db",
+  "embedUrl": "https://sketchfab.com/models/871a80f891c44ccebf1697d34a24c9db/embed",
+  "commentCount": 0,
+  "isDownloadable": true,
+  "publishedAt": "2016-04-04T17:56:08.371167",
+  "tags": [
+    {
+      "name": "squirrel",
+      "slug": "squirrel",
+      "uri": "https://api.sketchfab.com/v3/tags/squirrel"
+    },
+    {
+      "name": "museum",
+      "slug": "museum",
+      "uri": "https://api.sketchfab.com/v3/tags/museum"
+    },
+    {
+      "name": "naturalhistory",
+      "slug": "naturalhistory",
+      "uri": "https://api.sketchfab.com/v3/tags/naturalhistory"
+    },
+    {
+      "name": "animal",
+      "slug": "animal",
+      "uri": "https://api.sketchfab.com/v3/tags/animal"
+    }
+  ],
+  "categories": [
+    {
+      "name": "animals-pets"
+    },
+    {
+      "name": "science-technology"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "1a0a84b3309b4aa2b0da82be86845af4",
+        "size": 665,
+        "width": 50,
+        "url": "https://media.sketchfab.com/models/871a80f891c44ccebf1697d34a24c9db/thumbnails/a1eae783ea8f44bc8e4b705217bd49f1/50x50.jpeg",
+        "height": 50
+      },
+      {
+        "uid": "14ce19e487c846b58c7fb67d76b7b37e",
+        "size": 1279,
+        "width": 100,
+        "url": "https://media.sketchfab.com/models/871a80f891c44ccebf1697d34a24c9db/thumbnails/a1eae783ea8f44bc8e4b705217bd49f1/100x100.jpeg",
+        "height": 100
+      },
+      {
+        "uid": "6d138047538c46e9b07e41be81482488",
+        "size": 3236,
+        "width": 200,
+        "url": "https://media.sketchfab.com/models/871a80f891c44ccebf1697d34a24c9db/thumbnails/a1eae783ea8f44bc8e4b705217bd49f1/200x200.jpeg",
+        "height": 200
+      },
+      {
+        "uid": "fe23661e0b6943caab46a83824711a6c",
+        "size": 5296,
+        "width": 448,
+        "url": "https://media.sketchfab.com/models/871a80f891c44ccebf1697d34a24c9db/thumbnails/a1eae783ea8f44bc8e4b705217bd49f1/448x252.jpeg",
+        "height": 252
+      },
+      {
+        "uid": "5be1e49034964adab8c0be350d797c7d",
+        "size": 9502,
+        "width": 640,
+        "url": "https://media.sketchfab.com/models/871a80f891c44ccebf1697d34a24c9db/thumbnails/a1eae783ea8f44bc8e4b705217bd49f1/640x360.jpeg",
+        "height": 360
+      },
+      {
+        "uid": "b19f3fa770a04b7a983fe4de0263ee73",
+        "size": 15096,
+        "width": 864,
+        "url": "https://media.sketchfab.com/models/871a80f891c44ccebf1697d34a24c9db/thumbnails/a1eae783ea8f44bc8e4b705217bd49f1/864x486.jpeg",
+        "height": 486
+      },
+      {
+        "uid": "9cd69201c50f43b399db8c3416189f39",
+        "size": 19463,
+        "width": 1024,
+        "url": "https://media.sketchfab.com/models/871a80f891c44ccebf1697d34a24c9db/thumbnails/a1eae783ea8f44bc8e4b705217bd49f1/1024x576.jpeg",
+        "height": 576
+      }
+    ]
+  },
+  "user": {
+    "uid": "c4a248ef62104a408b698451fee837ac",
+    "username": "cmp_innovation_studio",
+    "displayName": "Innovation Studio",
+    "profileUrl": "https://sketchfab.com/cmp_innovation_studio",
+    "account": "pro",
+    "avatar": {
+      "uri": "https://api.sketchfab.com/v3/avatars/5d00213fd7624cbfb96f18d60bf57a49",
+      "images": [
+        {
+          "size": 3321,
+          "width": 100,
+          "url": "https://media.sketchfab.com/avatars/5d00213fd7624cbfb96f18d60bf57a49/7801166f3be947029566af2aabb828a2.jpeg",
+          "height": 100
+        },
+        {
+          "size": 2963,
+          "width": 90,
+          "url": "https://media.sketchfab.com/avatars/5d00213fd7624cbfb96f18d60bf57a49/143ca48da0d74b16bf2aeaf438941e90.jpeg",
+          "height": 90
+        },
+        {
+          "size": 1331,
+          "width": 48,
+          "url": "https://media.sketchfab.com/avatars/5d00213fd7624cbfb96f18d60bf57a49/6fa85f7e9bf749a4967476aa490f4358.jpeg",
+          "height": 48
+        },
+        {
+          "size": 901,
+          "width": 32,
+          "url": "https://media.sketchfab.com/avatars/5d00213fd7624cbfb96f18d60bf57a49/76d5993ae4a94a76a0db6e6e22992d62.jpeg",
+          "height": 32
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/c4a248ef62104a408b698451fee837ac"
+  },
+  "description": "From the Carnegie Museum of Natural History\u2019s educational collection. If you download please post, email, and share what you make! studio@carnegiemuseums.org",
+  "faceCount": 50688,
+  "createdAt": "2016-04-04T17:53:20.972056",
+  "vertexCount": 25346,
+  "isAgeRestricted": false,
+  "archives": {
+    "glb": {
+      "textureCount": 1,
+      "size": 6782200,
+      "type": "glb",
+      "textureMaxResolution": 4096,
+      "faceCount": 50688,
+      "vertexCount": 152060
+    },
+    "gltf": {
+      "textureCount": 1,
+      "size": 2929791,
+      "type": "gltf",
+      "textureMaxResolution": 4096,
+      "faceCount": 50688,
+      "vertexCount": 152060
+    },
+    "source": {
+      "textureCount": null,
+      "size": 3092445,
+      "type": "source",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    },
+    "usdz": {
+      "textureCount": null,
+      "size": 6174250,
+      "type": "usdz",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    }
+  },
+  "license": "by"
+}

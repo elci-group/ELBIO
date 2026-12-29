@@ -23,6 +23,7 @@ Each candidate is an editable asset, but staged does not mean production-ready. 
 - [Physical master inventory](registry/physical-masters.json) — exact model filenames, SHA-256 and collection-to-master relationships.
 - [Models](models/) — original editable Blender master bytes or exact, reconstructable split files where transfer size requires.
 - [Evidence and source proofs](proofs/) — source receipts, licensing notices, QA, authored scripts and test logs.
+- [Supplementary masters and held references](supplementary/) — nine optional or reference-only models, excluded from the 38-candidate total.
 - [Development history](registry/) — wave records and qualification status.
 
 Large masters are stored as byte-exact numbered parts when necessary; reconstruct with python3 tools/reconstruct_assets.py. SHA-256 is checked automatically. No lossy conversion is performed.

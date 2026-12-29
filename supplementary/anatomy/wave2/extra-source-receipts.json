@@ -1,0 +1,353 @@
+[
+  {
+    "label": "Fox right femur",
+    "specimen": "MSCC084",
+    "source_name": "MSCC084 Vulpes vulpes Right Femur",
+    "source_url": "https://sketchfab.com/models/250d923cd3f342bab85112f4518735da",
+    "archive_url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-094/250d923cd3f342bab85112f4518735da.glb",
+    "archive_bytes": 5993916,
+    "sha256": "d75e97c50df80f0c08ffaee6010826b75b926cd35e45d495a2994855c0e43633",
+    "author": "The Mammoth Site of Hot Springs, SD, Inc.",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "description": "The right femur of a Red Fox, Vulpes vulpes",
+    "source_storage_tiles": 2,
+    "source_triangles": 162852,
+    "display_triangles": 22000,
+    "source_bbox": [
+      [
+        -41.193817138671875,
+        -46.620277404785156,
+        -8.449739456176758
+      ],
+      [
+        55.593528747558594,
+        69.85005187988281,
+        28.61012077331543
+      ]
+    ],
+    "normalized_QEM_error": 0.0001698920241324231,
+    "reduction_method": "meshopt standard bounded normalized QEM",
+    "source_glTF_asset": {
+      "extras": {
+        "author": "The Mammoth Site of Hot Springs, SD, Inc. (https://sketchfab.com/The_Mammoth_Site)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/mscc084-vulpes-vulpes-right-femur-250d923cd3f342bab85112f4518735da",
+        "title": "MSCC084 Vulpes vulpes Right Femur"
+      },
+      "generator": "Sketchfab-12.68.0",
+      "version": "2.0"
+    }
+  },
+  {
+    "label": "Fox pelvis",
+    "specimen": "MSCC084",
+    "source_name": "MSCC084 Vulpes vulpes Pelvis",
+    "source_url": "https://sketchfab.com/models/55a3ef4d35214259a62b27238a9d7ec7",
+    "archive_url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-008/55a3ef4d35214259a62b27238a9d7ec7.glb",
+    "archive_bytes": 8789820,
+    "sha256": "53a5ac0519e4959bbba0930b2262b77c94baac722e25bd577c7d08c5bf150142",
+    "author": "The Mammoth Site of Hot Springs, SD, Inc.",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "description": "The pelvis of a Red Fox, Vulpes vulpes",
+    "source_storage_tiles": 3,
+    "source_triangles": 238668,
+    "display_triangles": 22000,
+    "source_bbox": [
+      [
+        -23.167510986328125,
+        -42.5817756652832,
+        -12.124123573303223
+      ],
+      [
+        42.38690948486328,
+        45.491329193115234,
+        23.09451675415039
+      ]
+    ],
+    "normalized_QEM_error": 0.0004048498813062906,
+    "reduction_method": "meshopt standard bounded normalized QEM",
+    "source_glTF_asset": {
+      "extras": {
+        "author": "The Mammoth Site of Hot Springs, SD, Inc. (https://sketchfab.com/The_Mammoth_Site)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/mscc084-vulpes-vulpes-pelvis-55a3ef4d35214259a62b27238a9d7ec7",
+        "title": "MSCC084 Vulpes vulpes Pelvis"
+      },
+      "generator": "Sketchfab-12.68.0",
+      "version": "2.0"
+    }
+  },
+  {
+    "label": "Fox left scapula",
+    "specimen": "MSCC084",
+    "source_name": "MSCC084 Vulpes vulpes Left Scapula",
+    "source_url": "https://sketchfab.com/models/6044aa6f24e44d87b15d8aa6acbe6b00",
+    "archive_url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-061/6044aa6f24e44d87b15d8aa6acbe6b00.glb",
+    "archive_bytes": 8468012,
+    "sha256": "1a0abbc19c0b5ef37e79d59953ad120d651ba5611e5df3784655e28e8e5c9c1c",
+    "author": "The Mammoth Site of Hot Springs, SD, Inc.",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "description": "The left scapula (shoulder blade) of a Red Fox, Vulpes vulpes",
+    "source_storage_tiles": 3,
+    "source_triangles": 223520,
+    "display_triangles": 22000,
+    "source_bbox": [
+      [
+        -40.050071716308594,
+        -23.82605743408203,
+        -23.56464958190918
+      ],
+      [
+        14.840262413024902,
+        53.52202606201172,
+        25.895694732666016
+      ]
+    ],
+    "normalized_QEM_error": 0.0004856293962802738,
+    "reduction_method": "meshopt standard bounded normalized QEM",
+    "source_glTF_asset": {
+      "extras": {
+        "author": "The Mammoth Site of Hot Springs, SD, Inc. (https://sketchfab.com/The_Mammoth_Site)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/mscc084-vulpes-vulpes-left-scapula-6044aa6f24e44d87b15d8aa6acbe6b00",
+        "title": "MSCC084 Vulpes vulpes Left Scapula"
+      },
+      "generator": "Sketchfab-12.68.0",
+      "version": "2.0"
+    }
+  },
+  {
+    "label": "Fox left humerus",
+    "specimen": "MSCC084",
+    "source_name": "MSCC084 Vulpes vulpes Left Humerus",
+    "source_url": "https://sketchfab.com/models/11ffb1a215724a81b5249f3260c25342",
+    "archive_url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-120/11ffb1a215724a81b5249f3260c25342.glb",
+    "archive_bytes": 5581224,
+    "sha256": "c49da3a15b0d646c43e43470a5d81cf5cdef80179b7080e888341256fd309d4c",
+    "author": "The Mammoth Site of Hot Springs, SD, Inc.",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "description": "The left humerus of a Red Fox, Vulpes vulpes",
+    "source_storage_tiles": 2,
+    "source_triangles": 152632,
+    "display_triangles": 22000,
+    "source_bbox": [
+      [
+        -38.79566192626953,
+        -40.51189422607422,
+        -3.8608686923980713
+      ],
+      [
+        57.53264617919922,
+        60.52285385131836,
+        21.177234649658203
+      ]
+    ],
+    "normalized_QEM_error": 0.00019289544434286654,
+    "reduction_method": "meshopt standard bounded normalized QEM",
+    "source_glTF_asset": {
+      "extras": {
+        "author": "The Mammoth Site of Hot Springs, SD, Inc. (https://sketchfab.com/The_Mammoth_Site)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/mscc084-vulpes-vulpes-left-humerus-11ffb1a215724a81b5249f3260c25342",
+        "title": "MSCC084 Vulpes vulpes Left Humerus"
+      },
+      "generator": "Sketchfab-12.68.0",
+      "version": "2.0"
+    }
+  },
+  {
+    "label": "Fox left tibia",
+    "specimen": "MSCC084",
+    "source_name": "MSCC084 Vulpes vulpes Left Tibia",
+    "source_url": "https://sketchfab.com/models/6185da3a85ba4ca18312571f2624034f",
+    "archive_url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-155/6185da3a85ba4ca18312571f2624034f.glb",
+    "archive_bytes": 5412900,
+    "sha256": "7700ed1677c581c4ab45dd302137df23b9eeb2a340d558698b8a83c18e858fb2",
+    "author": "The Mammoth Site of Hot Springs, SD, Inc.",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "description": "The left tibia of a Red Fox, Vulpes vulpes",
+    "source_storage_tiles": 2,
+    "source_triangles": 151508,
+    "display_triangles": 22000,
+    "source_bbox": [
+      [
+        -48.42148971557617,
+        -9.603453636169434,
+        -58.19191360473633
+      ],
+      [
+        72.80915832519531,
+        25.357791900634766,
+        43.52973175048828
+      ]
+    ],
+    "normalized_QEM_error": 0.00015208024706225842,
+    "reduction_method": "meshopt standard bounded normalized QEM",
+    "source_glTF_asset": {
+      "extras": {
+        "author": "The Mammoth Site of Hot Springs, SD, Inc. (https://sketchfab.com/The_Mammoth_Site)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/mscc084-vulpes-vulpes-left-tibia-6185da3a85ba4ca18312571f2624034f",
+        "title": "MSCC084 Vulpes vulpes Left Tibia"
+      },
+      "generator": "Sketchfab-12.68.0",
+      "version": "2.0"
+    }
+  },
+  {
+    "label": "Fox left ulna",
+    "specimen": "MSCC084",
+    "source_name": "MSCC084 Vulpes vulpes Left Ulna",
+    "source_url": "https://sketchfab.com/models/21c4a1c5fb324b408cc3d800f0e139a7",
+    "archive_url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-130/21c4a1c5fb324b408cc3d800f0e139a7.glb",
+    "archive_bytes": 1610480,
+    "sha256": "3865eb35e25ec03a440f98c7ceefdba619a1e401e9de25de6631273e1f1ad7ae",
+    "author": "The Mammoth Site of Hot Springs, SD, Inc.",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "description": "The left unla of a Red Fox, Vulpes vulpes",
+    "source_storage_tiles": 1,
+    "source_triangles": 50156,
+    "display_triangles": 22000,
+    "source_bbox": [
+      [
+        -29.436376571655273,
+        -18.03933334350586,
+        -6.02847146987915
+      ],
+      [
+        27.10254669189453,
+        22.562854766845703,
+        9.997943878173828
+      ]
+    ],
+    "normalized_QEM_error": 0.00013644473801832646,
+    "reduction_method": "meshopt standard bounded normalized QEM",
+    "source_glTF_asset": {
+      "extras": {
+        "author": "The Mammoth Site of Hot Springs, SD, Inc. (https://sketchfab.com/The_Mammoth_Site)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/mscc084-vulpes-vulpes-left-ulna-21c4a1c5fb324b408cc3d800f0e139a7",
+        "title": "MSCC084 Vulpes vulpes Left Ulna"
+      },
+      "generator": "Sketchfab-12.68.0",
+      "version": "2.0"
+    }
+  },
+  {
+    "label": "Mallard pelvis",
+    "specimen": "MZB 2002-0844",
+    "source_name": "Anas platyrhynchos, pelvis",
+    "source_url": "https://sketchfab.com/models/ecb8be50aae04e21991f47bab4b260eb",
+    "archive_url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-145/ecb8be50aae04e21991f47bab4b260eb.glb",
+    "archive_bytes": 62721492,
+    "sha256": "a60aac19bcf9dffc319513b87d344efa42f37667db2d27127d6459ae732601e5",
+    "author": "Museu de Ci\u00e8ncies Naturals de Barcelona",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "description": "More information = https://www.bioexplora.cat/en/osteologic-atlas/mzb_2002-0844/353\n\n*Anas platyrhynchos*  Linnaeus, 1758\n\n\u00e0nec collverd, \u00e1nade real, mallard\n\nMZB 2002-0844\n\npelvis, pelvis, pelvis\n\nsize (mm) (depth x width): 80,0 x 44,2\n\nDeltebre, Baix Ebre, Tarragona (Spain),\t18/09/2002",
+    "source_storage_tiles": 15,
+    "source_triangles": 1524517,
+    "display_triangles": 45000,
+    "source_bbox": [
+      [
+        -5.544229984283447,
+        -71.31072235107422,
+        -11.520062446594238
+      ],
+      [
+        40.737674713134766,
+        -24.394262313842773,
+        85.030517578125
+      ]
+    ],
+    "normalized_QEM_error": 0.00034526665695011616,
+    "reduction_method": "meshopt standard bounded normalized QEM",
+    "source_glTF_asset": {
+      "extras": {
+        "author": "Museu de Ci\u00e8ncies Naturals de Barcelona (https://sketchfab.com/laboratorinatura)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/anas-platyrhynchos-pelvis-ecb8be50aae04e21991f47bab4b260eb",
+        "title": "Anas platyrhynchos, pelvis"
+      },
+      "generator": "Sketchfab-12.68.0",
+      "version": "2.0"
+    }
+  },
+  {
+    "label": "Mallard mandible",
+    "specimen": "MZB 2002-0844",
+    "source_name": "Anas platyrhynchos, mandible",
+    "source_url": "https://sketchfab.com/models/edd9e7a7caf7494e8ac4047b21475fa2",
+    "archive_url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-058/edd9e7a7caf7494e8ac4047b21475fa2.glb",
+    "archive_bytes": 33784020,
+    "sha256": "18ff81f04bc408798a94ecb691f953f67f3cb1900325ee9233f1ed97d188d837",
+    "author": "Museu de Ci\u00e8ncies Naturals de Barcelona",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "description": "More information = https://www.bioexplora.cat/en/osteologic-atlas/mzb_2002-0844/186\n\n*Anas platyrhynchos*  Linnaeus, 1758\n\n\u00e0nec collverd, \u00e1nade real, mallard\n\nMZB 2002-0844\n\nmand\u00edbula, mand\u00edbula, mandible\n\nsize (mm) (depth x width): 99,5 x 28,6\n\nDeltebre, Baix Ebre, Tarragona (Spain),\t18/09/2002",
+    "source_storage_tiles": 8,
+    "source_triangles": 844165,
+    "display_triangles": 45000,
+    "source_bbox": [
+      [
+        -39.486446380615234,
+        35.71316146850586,
+        11.086991310119629
+      ],
+      [
+        59.137428283691406,
+        65.1615982055664,
+        22.98123550415039
+      ]
+    ],
+    "normalized_QEM_error": 0.00011545405141077936,
+    "reduction_method": "meshopt standard bounded normalized QEM",
+    "source_glTF_asset": {
+      "extras": {
+        "author": "Museu de Ci\u00e8ncies Naturals de Barcelona (https://sketchfab.com/laboratorinatura)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/anas-platyrhynchos-mandible-edd9e7a7caf7494e8ac4047b21475fa2",
+        "title": "Anas platyrhynchos, mandible"
+      },
+      "generator": "Sketchfab-12.68.0",
+      "version": "2.0"
+    }
+  },
+  {
+    "label": "Mallard sternum",
+    "specimen": "MZB 2002-0844",
+    "source_name": "Anas platyrhynchos, sternum",
+    "source_url": "https://sketchfab.com/models/023dffdb36ac4c84ba981163be665c05",
+    "archive_url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-147/023dffdb36ac4c84ba981163be665c05.glb",
+    "archive_bytes": 45071864,
+    "sha256": "d1c034843003febda65044c66a9861656dce76be990cdc9f2d4932a2b563fbd3",
+    "author": "Museu de Ci\u00e8ncies Naturals de Barcelona",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "description": "More information = https://www.bioexplora.cat/en/osteologic-atlas/mzb_2002-0844/185\n\n*Anas platyrhynchos*  Linnaeus, 1758\n\n\u00e0nec collverd, \u00e1nade real, mallard\n\nMZB 2002-0844\n\nest\u00e8rnum, estern\u00f3n, sternum\n\nsize (mm) (depth x width): 94,8 x 48,5\n\nDeltebre, Baix Ebre, Tarragona (Spain),\t18/09/2002",
+    "source_storage_tiles": 11,
+    "source_triangles": 1094911,
+    "display_triangles": 44999,
+    "source_bbox": [
+      [
+        -44.96994400024414,
+        -73.81898498535156,
+        -31.58871841430664
+      ],
+      [
+        51.68614959716797,
+        -31.17361831665039,
+        16.099037170410156
+      ]
+    ],
+    "normalized_QEM_error": 0.00019166900892741978,
+    "reduction_method": "meshopt standard bounded normalized QEM",
+    "source_glTF_asset": {
+      "extras": {
+        "author": "Museu de Ci\u00e8ncies Naturals de Barcelona (https://sketchfab.com/laboratorinatura)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/anas-platyrhynchos-sternum-023dffdb36ac4c84ba981163be665c05",
+        "title": "Anas platyrhynchos, sternum"
+      },
+      "generator": "Sketchfab-12.68.0",
+      "version": "2.0"
+    }
+  }
+]

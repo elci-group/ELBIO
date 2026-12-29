@@ -4,6 +4,8 @@ import hashlib,json,sys
 from pathlib import Path
 root=Path(__file__).resolve().parents[1]
 catalogue=json.loads((root/'registry/physical-masters.json').read_text())
+extra=root/'registry/supplementary-masters.json'
+if extra.exists():catalogue.extend(json.loads(extra.read_text()))
 def digest(p):
     with p.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
 wanted=set(sys.argv[1:])

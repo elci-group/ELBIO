@@ -1,0 +1,143 @@
+{
+  "uri": "https://api.sketchfab.com/v3/models/12fac1c431644b7f9480079636aee332",
+  "uid": "12fac1c431644b7f9480079636aee332",
+  "name": "Rock dove - Columba livia",
+  "staffpickedAt": null,
+  "viewCount": 50,
+  "likeCount": 2,
+  "animationCount": 0,
+  "viewerUrl": "https://sketchfab.com/3d-models/12fac1c431644b7f9480079636aee332",
+  "embedUrl": "https://sketchfab.com/models/12fac1c431644b7f9480079636aee332/embed",
+  "commentCount": 0,
+  "isDownloadable": true,
+  "publishedAt": "2022-04-20T23:16:35.489769",
+  "tags": [
+    {
+      "name": "metashape",
+      "slug": "metashape",
+      "uri": "https://api.sketchfab.com/v3/tags/metashape"
+    },
+    {
+      "name": "agisoft",
+      "slug": "agisoft",
+      "uri": "https://api.sketchfab.com/v3/tags/agisoft"
+    }
+  ],
+  "categories": [],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "94c08cf862e14a5c855efad0211dfb0c",
+        "size": 59076,
+        "width": 1920,
+        "url": "https://media.sketchfab.com/models/12fac1c431644b7f9480079636aee332/thumbnails/40390a62a8fa45b298bcf22b201552e8/e4658e44db75412690641b1117674cb2.jpeg",
+        "height": 1080
+      },
+      {
+        "uid": "68a06d7db477463e9b685839fecf59db",
+        "size": 18389,
+        "width": 1024,
+        "url": "https://media.sketchfab.com/models/12fac1c431644b7f9480079636aee332/thumbnails/40390a62a8fa45b298bcf22b201552e8/4037efe4cd26456081d71356e324023f.jpeg",
+        "height": 576
+      },
+      {
+        "uid": "10eed840851a44b3a0b74beaed9127f6",
+        "size": 10594,
+        "width": 720,
+        "url": "https://media.sketchfab.com/models/12fac1c431644b7f9480079636aee332/thumbnails/40390a62a8fa45b298bcf22b201552e8/08bc6bb55f8c47238fe4c54328e8ff3e.jpeg",
+        "height": 405
+      },
+      {
+        "uid": "1523b687273f464e9b8b069a4dd7d31d",
+        "size": 2525,
+        "width": 256,
+        "url": "https://media.sketchfab.com/models/12fac1c431644b7f9480079636aee332/thumbnails/40390a62a8fa45b298bcf22b201552e8/985421887fa1418bad9836f0a30fb699.jpeg",
+        "height": 144
+      },
+      {
+        "uid": "d7f523d7b984454e80039b6628d2dc9e",
+        "size": 899,
+        "width": 64,
+        "url": "https://media.sketchfab.com/models/12fac1c431644b7f9480079636aee332/thumbnails/40390a62a8fa45b298bcf22b201552e8/3cda8cf2243d4661a97fab8fc0c912de.jpeg",
+        "height": 36
+      }
+    ]
+  },
+  "user": {
+    "uid": "226c5b7b7b2747e59ede0885edb8cc2e",
+    "username": "MooreLab",
+    "displayName": "MooreLab",
+    "profileUrl": "https://sketchfab.com/MooreLab",
+    "account": "pro",
+    "avatar": {
+      "uri": "https://api.sketchfab.com/v3/avatars/809be029a26a4d30922e5aeccbbe0aad",
+      "images": [
+        {
+          "size": 763,
+          "width": 32,
+          "url": "https://media.sketchfab.com/avatars/809be029a26a4d30922e5aeccbbe0aad/d4b8ffb79bab43b3bbe3d2b3b938580d.jpeg",
+          "height": 32
+        },
+        {
+          "size": 1211,
+          "width": 48,
+          "url": "https://media.sketchfab.com/avatars/809be029a26a4d30922e5aeccbbe0aad/cf26a57531834bb996fdb85f64a9ce90.jpeg",
+          "height": 48
+        },
+        {
+          "size": 2777,
+          "width": 90,
+          "url": "https://media.sketchfab.com/avatars/809be029a26a4d30922e5aeccbbe0aad/17df0041168648a18a6f12ce0837a5a7.jpeg",
+          "height": 90
+        },
+        {
+          "size": 3175,
+          "width": 100,
+          "url": "https://media.sketchfab.com/avatars/809be029a26a4d30922e5aeccbbe0aad/3f3627b817fa4bc6b7f2f79d2e677014.jpeg",
+          "height": 100
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/226c5b7b7b2747e59ede0885edb8cc2e"
+  },
+  "description": "Columba livia\n\nRock dove (white)\n\nMLZ - 65962",
+  "faceCount": 137863,
+  "createdAt": "2022-04-20T23:16:13.519043",
+  "vertexCount": 68954,
+  "isAgeRestricted": false,
+  "archives": {
+    "glb": {
+      "textureCount": 1,
+      "size": 8008364,
+      "type": "glb",
+      "textureMaxResolution": 4096,
+      "faceCount": 137863,
+      "vertexCount": 84363
+    },
+    "gltf": {
+      "textureCount": 1,
+      "size": 6417512,
+      "type": "gltf",
+      "textureMaxResolution": 4096,
+      "faceCount": 137863,
+      "vertexCount": 84363
+    },
+    "source": {
+      "textureCount": null,
+      "size": 6523076,
+      "type": "source",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    },
+    "usdz": {
+      "textureCount": null,
+      "size": 6790265,
+      "type": "usdz",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    }
+  },
+  "license": "by"
+}

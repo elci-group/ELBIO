@@ -1,0 +1,141 @@
+[
+  {
+    "asset_ids": [
+      "REF-FOX-ART"
+    ],
+    "path": "supplementary/anatomy/ELBIO-Fox-Source-Art-Anatomy-HOLD.blend",
+    "size": 7761643,
+    "sha256": "45e52b66d7f9d05d41350d7cec1b6685f198ec6f3d1d6904c66ad0d2c2494565",
+    "scope": "Unfitted artist exhibit, no biological fit or integration",
+    "license": "CC BY 4.0 (npbehunin)",
+    "storage": "direct",
+    "parts": []
+  },
+  {
+    "asset_ids": [
+      "REF-OSTEOLOGY-01"
+    ],
+    "path": "supplementary/anatomy/ELBIO-Partial-Osteology-Source-Atlas-HOLD.blend",
+    "size": 5444566,
+    "sha256": "e5c6f5ffb4628f2602ea632dcc5a62c3481f040c6aa9fcf995d71f67c4d0ae42",
+    "scope": "Partial reference specimens, not complete fitted skeleton",
+    "license": "CC BY 4.0 (MRI PAS; Museu de Ci\u00e8ncies Naturals de Barcelona)",
+    "storage": "direct",
+    "parts": []
+  },
+  {
+    "asset_ids": [
+      "REF-OSTEOLOGY-02"
+    ],
+    "path": "supplementary/anatomy/ELBIO-Additional-Fox-Mallard-Osteology-HOLD.blend",
+    "size": 6349245,
+    "sha256": "ce7fa73ea916bbab01cffb3fc4d65651c6f9a8c529cdd34c2a8bb35252c7cab9",
+    "scope": "Additional separate specimen art, no fit or integration",
+    "license": "CC BY 4.0 (The Mammoth Site; Museu de Ci\u00e8ncies Naturals de Barcelona)",
+    "storage": "direct",
+    "parts": []
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T002-V01-SUMMER"
+    ],
+    "path": "supplementary/seasonal/ELBIO-T002-Field-Maple-Summer-HOLD.blend",
+    "size": 50639696,
+    "sha256": "77359c56ea8a42741a9da494bb7c6a16134ea03303ade55d01a3acf35e2cea7c",
+    "scope": "Same individual, summer overlay; no new slot",
+    "license": "CC BY-SA 4.0 (Weiser et al. 2022, PANGAEA.942856)",
+    "storage": "split-exact",
+    "parts": [
+      {
+        "path": "supplementary/seasonal/ELBIO-T002-Field-Maple-Summer-HOLD.blend.part001",
+        "size": 10000000,
+        "sha256": "b4f221fcb2cef59d8c3c5e467af2f39efdb38e0f949b11e962c74bcedb963780"
+      },
+      {
+        "path": "supplementary/seasonal/ELBIO-T002-Field-Maple-Summer-HOLD.blend.part002",
+        "size": 10000000,
+        "sha256": "018cbe8cfcf565114418304ea6026b3549caee761d42389e72db381208c4ca6a"
+      },
+      {
+        "path": "supplementary/seasonal/ELBIO-T002-Field-Maple-Summer-HOLD.blend.part003",
+        "size": 10000000,
+        "sha256": "329fbec033d9a6370b1fe70604c29d0119902387e4c2d913cf8ad9aff677dde5"
+      },
+      {
+        "path": "supplementary/seasonal/ELBIO-T002-Field-Maple-Summer-HOLD.blend.part004",
+        "size": 10000000,
+        "sha256": "53f2ff0409c2a201899e711e74833f02a687f73d24ef64d6befce7501a431381"
+      },
+      {
+        "path": "supplementary/seasonal/ELBIO-T002-Field-Maple-Summer-HOLD.blend.part005",
+        "size": 10000000,
+        "sha256": "9af326663446d8f953a60ff3dd5258d539def4bdd4458d996180eb860330f57e"
+      },
+      {
+        "path": "supplementary/seasonal/ELBIO-T002-Field-Maple-Summer-HOLD.blend.part006",
+        "size": 639696,
+        "sha256": "e5147c4cf41e6f1a77fe56c066f63a63fb7bf4bee08c44797d87dc1436582d7f"
+      }
+    ]
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T028-V01-LOD1"
+    ],
+    "path": "supplementary/lod/ELBIO-T028-V01-LOD1.blend",
+    "size": 391182,
+    "sha256": "18804e92cf72867b2689dc5b1c69d0083a0994cfd5e373c422d38ce51fc7b31e",
+    "scope": "Optional simplified representation; no new slot",
+    "license": "MIT (original authored geometry; canonical notice)",
+    "storage": "direct",
+    "parts": []
+  },
+  {
+    "asset_ids": [
+      "REF-PIGEON-ART"
+    ],
+    "path": "supplementary/pigeon/ELBIO-T060-V01-Pigeon-Art-HOLD.blend",
+    "size": 462954,
+    "sha256": "73546866ced6e2ba84d7d82e88fc3f1e745ec728951d1a5a8513aaf265425e22",
+    "scope": "Held motion reference; no canonical candidate",
+    "license": "CC BY 4.0 (dudecon/Peripheral Arbor; MooreLab)",
+    "storage": "direct",
+    "parts": []
+  },
+  {
+    "asset_ids": [
+      "REF-PIGEON-SOURCE"
+    ],
+    "path": "supplementary/pigeon/pigeon-source.blend",
+    "size": 459693,
+    "sha256": "b44c94cbd1b3dff3a87da63a7f253b7fbc6b80cf3d898292ed56c22930fc4716",
+    "scope": "Held donor reference; open with script execution disabled",
+    "license": "CC BY 4.0 (dudecon/Peripheral Arbor; MooreLab)",
+    "storage": "direct",
+    "parts": []
+  },
+  {
+    "asset_ids": [
+      "REF-SQUIRREL"
+    ],
+    "path": "supplementary/squirrel/Grey-Squirrel-CMNH-Observed-Surface-Reference-HOLD.blend",
+    "size": 2356306,
+    "sha256": "e11905e86532ab1b5d0098d905b66dcfd654dd0ec4ab5ead75a0ff6d0e3420ac",
+    "scope": "Held specimen reference; no canonical candidate",
+    "license": "CC BY 4.0 (Innovation Studio / Carnegie Museum of Natural History)",
+    "storage": "direct",
+    "parts": []
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T061-V01-SHELL"
+    ],
+    "path": "supplementary/fox-shell/ELBIO-T061-V01-RedFox-V3-physics-shell.blend",
+    "size": 9022572,
+    "sha256": "f242dc0c2e5dd5d2b939ab00e4e928c2e5be075d612d0a13f7a2eef9897542de",
+    "scope": "Optional collision-only layer; no new slot",
+    "license": "CC BY 4.0 (Alexei Ostapenko)",
+    "storage": "direct",
+    "parts": []
+  }
+]

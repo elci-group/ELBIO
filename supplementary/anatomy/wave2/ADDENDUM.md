@@ -1,0 +1,14 @@
+# ELBIO — additional source osteology, wave 1 addendum
+
+Nine further exact-species independently named source scan meshes delivered, all CC BY 4.0 from public authorized Objaverse snapshots with original museum source metadata. Six source components come from the same original fox specimen accession MSCC084, The Mammoth Site of Hot Springs, SD, Inc.; three components from Barcelona mallard MZB 2002-0844, Museu de Ciències Naturals de Barcelona, same accession as the previous sourced mallard skull. Source scan author identity, specimen name, selected exact source GLB file, SHA256 and CC BY terms captured for every object in extra-source-receipts.json. These are independently acquired component shapes, not archived physical articulations, and are not asserted horizontally or metrically aligned with a live Teef exterior. Each is independently tray-scaled and compacted for visual reference; no mirrored missing bones, inferred assembly, anatomical force, attachment, targeting or clinical/damage model.
+
+| Species / specimen | Actual additional exact source shape names |
+|---|---|
+| Red fox MSCC084 | right femur, pelvis, left scapula, left humerus, left tibia, left ulna |
+| Mallard MZB 2002-0844 | pelvis, mandible, sternum |
+
+All nine editable independent source mesh shapes fresh-open verified, 4,442,929 source triangles and 266,999 compact display triangles. Existing cooked abstract Bone optical page bytes independently recovered exactly; actual source named visual mesh objects and source author/identity metadata checked. Source point geometry reduced with pinned MIT meshoptimizer; no claim of physical anatomical precision or all-surface error bound. Visual review actual Blender geometry, not native title installation. 
+
+Combined wave: 13 individually named real specimen-source bone shapes across three of the six species with existing Teef HOLD exterior candidates (fox/mallard/robin). 9,214,904 original source triangles represented by 502,712 compact actual source scan triangles. Fox additionally has a distinct independent artist muscle-and-bone exhibit; its visual fit against the actual ELBIO exterior is HOLD. None of the real specimen pieces is a complete registered interior variant; total complete registered skeletal+muscular interior variants remains zero. 
+
+Reproduce: use the meshoptimizer v0.22 source and simplify.cpp from core Wave1 QA ZIP to build source-simplify. Then python extra-acquire.py, blender -b -t 2 --python-exit-code 3 -P verify-extra.py. These scripts check the source license and specimen identities, retrieve authorized original snapshot bytes, preserve source SHA and compact neutral geometry, verify original existing Bone optical page packed in source atlas. The authoring asset is a visual source candidate only. Do not replace or present this as underlying Teef interior geometry until source full anatomy and independent exterior fit evidence exist.

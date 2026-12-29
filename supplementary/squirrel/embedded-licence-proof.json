@@ -1,0 +1,32 @@
+[
+  {
+    "filename": "source-squirrel-Carnegie.glb",
+    "bytes": 5685440,
+    "sha256": "6cc8e17571565bb4e077ed10bc4225bef5ec78c1cde0d5458134c0aa8a64719d",
+    "embedded_asset": {
+      "extras": {
+        "author": "Innovation Studio (https://sketchfab.com/cmp_innovation_studio)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/eastern-gray-squirrel-871a80f891c44ccebf1697d34a24c9db",
+        "title": "Eastern Gray Squirrel"
+      },
+      "generator": "Sketchfab-12.67.0",
+      "version": "2.0"
+    }
+  },
+  {
+    "filename": "source-pigeon-MLZ65962.glb",
+    "bytes": 4840108,
+    "sha256": "1f4e4dfd0ba9d060813800d8a1960cd953c83bb35951e74eea2f556965bbce8f",
+    "embedded_asset": {
+      "extras": {
+        "author": "MooreLab (https://sketchfab.com/MooreLab)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/rock-dove-columba-livia-12fac1c431644b7f9480079636aee332",
+        "title": "Rock dove - Columba livia"
+      },
+      "generator": "Sketchfab-13.1.0",
+      "version": "2.0"
+    }
+  }
+]

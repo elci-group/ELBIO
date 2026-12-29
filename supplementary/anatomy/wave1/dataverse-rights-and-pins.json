@@ -1,0 +1,56 @@
+{
+  "ZCMYV1": {
+    "dataset_DOI": "10.48370/OFD/ZCMYV1",
+    "license_terms": "<a href=\"http://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"nofollow\"><img alt=\"Creative Commons License\" src=\"https://i.creativecommons.org/l/by/4.0/88x31.png\"></a> <br> These data and documents are licensed under a <a href=\"http://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"nofollow\"> Creative Commons Attribution 4.0 International license.</a> You may copy, distribute and transmit the data as long as you acknowledge the source through proper <a href=\"http://best-practices.dataverse.org/data-citation/\" target=\"_blank\" rel=\"nofollow\">data citation</a>.",
+    "files": [
+      {
+        "id": 13689,
+        "filename": "MRIPAS_coll_171281_VulpesVulpes_2014_M_jaw_scan3D.stl",
+        "filesize": 6666284,
+        "checksum": {
+          "type": "MD5",
+          "value": "9a0ffd3861e2088c4c3fa4556a68a8b4"
+        },
+        "persistentId": "doi:10.48370/OFD/ZCMYV1/GW9NJZ"
+      },
+      {
+        "id": 13688,
+        "filename": "MRIPAS_coll_171281_VulpesVulpes_2014_M_skull_scan3D.stl",
+        "filesize": 13251234,
+        "checksum": {
+          "type": "MD5",
+          "value": "6d2d7d0b4ea27b1a7afa85c5533cb01c"
+        },
+        "persistentId": "doi:10.48370/OFD/ZCMYV1/VRBNVI"
+      }
+    ],
+    "provider": "Mammal Research Institute, Polish Academy of Sciences"
+  },
+  "NZ9SXX": {
+    "dataset_DOI": "10.48370/OFD/NZ9SXX",
+    "license_terms": "<a href=\"http://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"nofollow\"><img alt=\"Creative Commons License\" src=\"https://i.creativecommons.org/l/by/4.0/88x31.png\"></a> <br> These data and documents are licensed under a <a href=\"http://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"nofollow\"> Creative Commons Attribution 4.0 International license.</a> You may copy, distribute and transmit the data as long as you acknowledge the source through proper <a href=\"http://best-practices.dataverse.org/data-citation/\" target=\"_blank\" rel=\"nofollow\">data citation</a>.",
+    "files": [
+      {
+        "id": 40013,
+        "filename": "mripas_coll_dk03_erithacusrubecula_2014_skull_scan_3D.stl",
+        "filesize": 54037034,
+        "checksum": {
+          "type": "MD5",
+          "value": "18460225cc943144051b06571952f2a9"
+        },
+        "persistentId": "doi:10.48370/OFD/NZ9SXX/UXJX5O"
+      },
+      {
+        "id": 39964,
+        "filename": "MRIPAS_coll_DK03_ErithacusRubecula_2014_skull_scan_ct.swf",
+        "filesize": 171,
+        "checksum": {
+          "type": "MD5",
+          "value": "7a1dfb1bfb8eae5554323abe7198ccb7"
+        },
+        "persistentId": "doi:10.48370/OFD/NZ9SXX/KVYKR0"
+      }
+    ],
+    "provider": "Mammal Research Institute, Polish Academy of Sciences"
+  }
+}

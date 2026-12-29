@@ -1,0 +1,176 @@
+{
+  "roles": {
+    "77": {
+      "components": 29,
+      "bidirectional_vertex_surface_max_m": {
+        "min": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "bounds_difference_m": {
+        "min": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "component_volume_ratio": {
+        "min": 1.0,
+        "median": 1.0,
+        "p95": 1.0,
+        "max": 1.0
+      },
+      "original_T": 1088,
+      "LOD_T": 1088
+    },
+    "71": {
+      "components": 39,
+      "bidirectional_vertex_surface_max_m": {
+        "min": 4.082855230080895e-05,
+        "median": 4.089017602382228e-05,
+        "p95": 0.00010985653862007893,
+        "max": 0.00010985911649186164
+      },
+      "bounds_difference_m": {
+        "min": 3.0875205993652344e-05,
+        "median": 3.898143768310547e-05,
+        "p95": 5.2889436483383184e-05,
+        "max": 5.4329633712768555e-05
+      },
+      "component_volume_ratio": {
+        "min": 0.9149947395065989,
+        "median": 0.917983223521496,
+        "p95": 0.9203274703513206,
+        "max": 0.9222854091011627
+      },
+      "original_T": 3216,
+      "LOD_T": 2412
+    },
+    "74": {
+      "components": 162,
+      "bidirectional_vertex_surface_max_m": {
+        "min": 1.9903804059140384e-05,
+        "median": 3.991239827882964e-05,
+        "p95": 0.00010949733150482634,
+        "max": 0.00012599275214597583
+      },
+      "bounds_difference_m": {
+        "min": 1.3589859008789062e-05,
+        "median": 3.166496753692627e-05,
+        "p95": 5.8113783597946144e-05,
+        "max": 8.947402238845825e-05
+      },
+      "component_volume_ratio": {
+        "min": 0.9178548212393836,
+        "median": 0.9185594283272724,
+        "p95": 0.9187767199216357,
+        "max": 0.920194587457221
+      },
+      "original_T": 15552,
+      "LOD_T": 11664
+    },
+    "72": {
+      "components": 123,
+      "bidirectional_vertex_surface_max_m": {
+        "min": 3.764939901884645e-05,
+        "median": 5.9892088756896555e-05,
+        "p95": 8.806607656879348e-05,
+        "max": 9.899705764837563e-05
+      },
+      "bounds_difference_m": {
+        "min": 2.2724270820617676e-07,
+        "median": 1.5795230865478516e-06,
+        "p95": 1.6424059867858887e-05,
+        "max": 3.243982791900635e-05
+      },
+      "component_volume_ratio": {
+        "min": 0.6817816523329878,
+        "median": 0.7008682071285747,
+        "p95": 0.7120662166176552,
+        "max": 0.7178028844674889
+      },
+      "original_T": 21648,
+      "LOD_T": 5904
+    },
+    "73": {
+      "components": 39,
+      "bidirectional_vertex_surface_max_m": {
+        "min": 3.566305895219557e-05,
+        "median": 5.3855252190260217e-05,
+        "p95": 8.043454799917528e-05,
+        "max": 9.019216668093577e-05
+      },
+      "bounds_difference_m": {
+        "min": 8.940696716308594e-08,
+        "median": 1.6540288925170898e-06,
+        "p95": 7.1030110120773385e-06,
+        "max": 2.104043960571289e-05
+      },
+      "component_volume_ratio": {
+        "min": 0.6895825887872115,
+        "median": 0.6978977461675377,
+        "p95": 0.7033982803216622,
+        "max": 0.7094084293431405
+      },
+      "original_T": 6864,
+      "LOD_T": 1872
+    },
+    "76": {
+      "components": 66,
+      "bidirectional_vertex_surface_max_m": {
+        "min": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "bounds_difference_m": {
+        "min": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "component_volume_ratio": {
+        "min": 1.0,
+        "median": 1.0,
+        "p95": 1.0,
+        "max": 1.0
+      },
+      "original_T": 1680,
+      "LOD_T": 1680
+    },
+    "75": {
+      "components": 60,
+      "bidirectional_vertex_surface_max_m": {
+        "min": 0.00031048947130329907,
+        "median": 0.00034719724499154836,
+        "p95": 0.00037592466978821906,
+        "max": 0.00037926461664028466
+      },
+      "bounds_difference_m": {
+        "min": 2.0490959286689758e-05,
+        "median": 0.0001315763220191002,
+        "p95": 0.00019722804427146903,
+        "max": 0.00026070326566696167
+      },
+      "component_volume_ratio": {
+        "min": 0.7952853528526126,
+        "median": 0.7953037439911252,
+        "p95": 0.7953158974616776,
+        "max": 0.7953290979090235
+      },
+      "original_T": 6720,
+      "LOD_T": 3600
+    }
+  },
+  "total_components": 518,
+  "individual_vertex_queries": 43918,
+  "sample_distance_m": {
+    "min": 0.0,
+    "median": 3.510832584652235e-06,
+    "p95": 7.03518988302676e-05,
+    "max": 0.00037926461664028466
+  },
+  "sum_original_component_volumes_m3": 6.50819171837477e-06,
+  "sum_lod_component_volumes_m3": 5.94437606465276e-06,
+  "note": "Bidirectional vertex-to-triangle distances, samples not strict continuous Hausdorff; closed geometric proxy component volumes overlap at nodes and are not tissue mass. LOD1 visual only."
+}

@@ -1,0 +1,3 @@
+# Optional assets and held specimen references
+
+The nine additional model masters in this directory are distinct supplementary representations, not new canonical asset variants. The catalogue remains at 38 staged candidates and 962 planned slots. See [supplementary inventory](../registry/supplementary-masters.json) for exact hashes, licences and scope. The per-directory README and source receipts preserve source attribution. Artwork under CC BY or CC BY-SA is not relicensed under the project MIT licence. Open externally sourced Blender files with automatic script execution disabled. None of these assets is a complete fitted biological interior or shipping-game qualification.

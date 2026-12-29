@@ -1,0 +1,152 @@
+{
+  "source_sha256": "8d56239fa1102969539dc05eb74d51ca69a885a094597dc5c47f1d55370cb6e8",
+  "source_object": "Object_48",
+  "source_triangles": 5614,
+  "source_vertices": 3370,
+  "components": [
+    {
+      "root": 0,
+      "tris": 5518,
+      "vertices": 2761,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "winding_unpaired": 0,
+      "bounds": [
+        -0.20359276235103607,
+        -0.09068367630243301,
+        1.9523078265137883e-08,
+        0.6012591123580933,
+        0.09409026056528091,
+        0.4947495758533478
+      ]
+    },
+    {
+      "root": 1900,
+      "tris": 48,
+      "vertices": 33,
+      "boundary": 16,
+      "nonmanifold": 0,
+      "winding_unpaired": 16,
+      "bounds": [
+        0.5363063812255859,
+        0.020727740600705147,
+        0.37317121028900146,
+        0.546129584312439,
+        0.03754262998700142,
+        0.38770824670791626
+      ]
+    },
+    {
+      "root": 1935,
+      "tris": 48,
+      "vertices": 33,
+      "boundary": 16,
+      "nonmanifold": 0,
+      "winding_unpaired": 16,
+      "bounds": [
+        0.5384985208511353,
+        -0.03464183583855629,
+        0.3726484477519989,
+        0.5479428172111511,
+        -0.017599789425730705,
+        0.38717329502105713
+      ]
+    }
+  ],
+  "selected_closed_triangles": 5518,
+  "selected_closed_vertices": 2761,
+  "pose_audit": [
+    {
+      "frame": 0,
+      "max_weld_pose_error_m": 0.0,
+      "weld_p99_m": 0.0,
+      "signed_volume_m3": 0.014205268765152226,
+      "min_double_area_m2": 3.561505894576338e-07
+    },
+    {
+      "frame": 41,
+      "max_weld_pose_error_m": 0.0,
+      "weld_p99_m": 0.0,
+      "signed_volume_m3": 0.014201977172556482,
+      "min_double_area_m2": 3.561703932375457e-07
+    },
+    {
+      "frame": 82,
+      "max_weld_pose_error_m": 0.0,
+      "weld_p99_m": 0.0,
+      "signed_volume_m3": 0.014199693362795753,
+      "min_double_area_m2": 3.5617781979026377e-07
+    },
+    {
+      "frame": 123,
+      "max_weld_pose_error_m": 0.0,
+      "weld_p99_m": 0.0,
+      "signed_volume_m3": 0.015245115834337372,
+      "min_double_area_m2": 3.5616306035711964e-07
+    },
+    {
+      "frame": 164,
+      "max_weld_pose_error_m": 0.0,
+      "weld_p99_m": 0.0,
+      "signed_volume_m3": 0.016105514716034528,
+      "min_double_area_m2": 3.562338847738264e-07
+    },
+    {
+      "frame": 205,
+      "max_weld_pose_error_m": 0.0,
+      "weld_p99_m": 0.0,
+      "signed_volume_m3": 0.014612431762702249,
+      "min_double_area_m2": 3.56225667389101e-07
+    },
+    {
+      "frame": 246,
+      "max_weld_pose_error_m": 0.0,
+      "weld_p99_m": 0.0,
+      "signed_volume_m3": 0.015914954248133047,
+      "min_double_area_m2": 3.5622366362509776e-07
+    },
+    {
+      "frame": 287,
+      "max_weld_pose_error_m": 0.0,
+      "weld_p99_m": 0.0,
+      "signed_volume_m3": 0.015981471089381857,
+      "min_double_area_m2": 3.561463662292649e-07
+    },
+    {
+      "frame": 328,
+      "max_weld_pose_error_m": 0.0,
+      "weld_p99_m": 0.0,
+      "signed_volume_m3": 0.015985129352839435,
+      "min_double_area_m2": 3.562164156587471e-07
+    },
+    {
+      "frame": 369,
+      "max_weld_pose_error_m": 0.0,
+      "weld_p99_m": 0.0,
+      "signed_volume_m3": 0.015981549017510848,
+      "min_double_area_m2": 3.561694312345502e-07
+    },
+    {
+      "frame": 410,
+      "max_weld_pose_error_m": 0.0,
+      "weld_p99_m": 0.0,
+      "signed_volume_m3": 0.01597653528490686,
+      "min_double_area_m2": 3.5615314534788744e-07
+    },
+    {
+      "frame": 451,
+      "max_weld_pose_error_m": 0.0,
+      "weld_p99_m": 0.0,
+      "signed_volume_m3": 0.015971936249559417,
+      "min_double_area_m2": 3.561869795547938e-07
+    },
+    {
+      "frame": 493,
+      "max_weld_pose_error_m": 0.0,
+      "weld_p99_m": 0.0,
+      "signed_volume_m3": 0.01617977528084904,
+      "min_double_area_m2": 3.5613588741436245e-07
+    }
+  ],
+  "scope": "body component only, excludes two genuinely open visual patches, external fur and other skin geometry; no anatomy replacement"
+}
