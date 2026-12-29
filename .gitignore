@@ -1,0 +1,12 @@
+# Reconstructed outputs for split masters are not committed alongside their exact parts.
+*.temporary
+/models/ELBIO-T001-V02/ELBIO-T001-Age45-V04.blend
+/models/ELBIO-T002-V01/ELBIO-T002-field-maple-winter-scaffold-HOLD.blend
+/models/ELBIO-T008-V02/ELBIO-T008-V02-compact.blend
+/models/ELBIO-T014-V01/ELBIO-Wetland-T014-T015-4-Stages-V2.blend
+/models/ELBIO-T025-V02/East-London-Herbaceous-003x3-V2.blend
+/models/ELBIO-T080-V01/T080-V01-final.blend
+/models/ELBIO-T080-V02/T080-V02-final.blend
+/models/ELBIO-T083-V01/ELBIO-T083-V01-Honeybee-CT-Candidate-V2.blend
+/models/ELBIO-T088-V01/ELBIO-T088-V01-Peacock.blend
+/models/ELBIO-T089-V01/ELBIO-T089-V01-Small-Tortoiseshell-V3.blend

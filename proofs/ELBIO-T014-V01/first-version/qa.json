@@ -1,0 +1,213 @@
+{
+  "ELBIO-T014-V01 | Urtica dioica | vegetative shoot cluster": {
+    "id": "ELBIO-T014-V01",
+    "taxon": "ELBIO-T014",
+    "species": "Urtica dioica",
+    "stage": "vegetative shoot cluster",
+    "cohort_seed": 283012,
+    "organ_counts": {
+      "culm": 3,
+      "petiole": 30,
+      "leaf": 30,
+      "midrib": 30,
+      "lateral_vein": 360,
+      "leaf_hair": 480,
+      "stipule": 30,
+      "stem_hair": 45
+    },
+    "unique_organ_ids": 1008,
+    "organ_surface_counts": {
+      "n_stem": 1122,
+      "n_young": 22080,
+      "n_vein": 7590,
+      "n_hair": 3150,
+      "n_bud": 840
+    },
+    "mesh_objects": 5,
+    "polygon_faces": 34782,
+    "native_triangles": 69768,
+    "degenerate": 0,
+    "uv_degenerate": 0,
+    "nonmanifold_edges": 0,
+    "unbound": 0,
+    "geometry_sha256": "5f4cc4b11f894c533353c8d8b1a5c38416c0f7f08fc37e1072c657235f6d5a3e",
+    "bounds": [
+      [
+        -0.13931602239608765,
+        -0.16103549301624298,
+        -0.0003432798257563263
+      ],
+      [
+        0.13037167489528656,
+        0.09090075641870499,
+        0.26889631152153015
+      ]
+    ],
+    "native_page_counts": {
+      "67": 2388,
+      "66": 44160,
+      "68": 15240,
+      "70": 6300,
+      "71": 1680
+    }
+  },
+  "ELBIO-T014-V02 | Urtica dioica | female flowering clump": {
+    "id": "ELBIO-T014-V02",
+    "taxon": "ELBIO-T014",
+    "species": "Urtica dioica",
+    "stage": "female flowering clump",
+    "cohort_seed": 283012,
+    "organ_counts": {
+      "culm": 5,
+      "petiole": 88,
+      "leaf": 88,
+      "midrib": 88,
+      "lateral_vein": 1056,
+      "leaf_hair": 2360,
+      "stipule": 88,
+      "inflorescence_axis": 48,
+      "flowerlet_branch": 192,
+      "female_perianth": 768,
+      "stigma": 768,
+      "stem_hair": 170
+    },
+    "unique_organ_ids": 5719,
+    "organ_surface_counts": {
+      "n_stem": 7370,
+      "n_leaf": 50048,
+      "n_vein": 22264,
+      "n_hair": 19788,
+      "n_bud": 2464,
+      "n_flower2": 4032,
+      "n_flower": 6720,
+      "n_young": 14720
+    },
+    "mesh_objects": 8,
+    "polygon_faces": 127406,
+    "native_triangles": 258548,
+    "degenerate": 0,
+    "uv_degenerate": 0,
+    "nonmanifold_edges": 0,
+    "unbound": 0,
+    "geometry_sha256": "a1788b9edd13c1bac7a8885c4ba752c9bd99a94cf2921e30daf315bd571b3f07",
+    "bounds": [
+      [
+        -0.21944446861743927,
+        -0.19835621118545532,
+        -0.0002072353381663561
+      ],
+      [
+        0.16292627155780792,
+        0.22295428812503815,
+        0.8979808688163757
+      ]
+    ],
+    "native_page_counts": {
+      "67": 15228,
+      "66": 129536,
+      "68": 44704,
+      "70": 39576,
+      "71": 4928,
+      "69": 24576
+    }
+  },
+  "ELBIO-T015-V01 | Phragmites australis | vegetative shoot cluste": {
+    "id": "ELBIO-T015-V01",
+    "taxon": "ELBIO-T015",
+    "species": "Phragmites australis",
+    "stage": "vegetative shoot cluster",
+    "cohort_seed": 489212,
+    "organ_counts": {
+      "culm": 6,
+      "sheath": 36,
+      "blade": 36,
+      "midrib": 36
+    },
+    "unique_organ_ids": 114,
+    "organ_surface_counts": {
+      "r_stem": 984,
+      "r_sheath": 1728,
+      "r_leaf_young": 10512
+    },
+    "mesh_objects": 3,
+    "polygon_faces": 13224,
+    "native_triangles": 26796,
+    "degenerate": 0,
+    "uv_degenerate": 0,
+    "nonmanifold_edges": 0,
+    "unbound": 0,
+    "geometry_sha256": "0cbdf8a50352d098cf4f8c211b40c9dacde5af448d0fbd8a11e41998c2bb0c5e",
+    "bounds": [
+      [
+        -0.38061654567718506,
+        -0.2996579110622406,
+        -3.569733235053718e-05
+      ],
+      [
+        0.536142110824585,
+        0.4496837854385376,
+        1.2016569375991821
+      ]
+    ],
+    "native_page_counts": {
+      "73": 2028,
+      "74": 3744,
+      "72": 21024
+    }
+  },
+  "ELBIO-T015-V02 | Phragmites australis | late summer flowering r": {
+    "id": "ELBIO-T015-V02",
+    "taxon": "ELBIO-T015",
+    "species": "Phragmites australis",
+    "stage": "late summer flowering reed clump",
+    "cohort_seed": 489212,
+    "organ_counts": {
+      "culm": 8,
+      "sheath": 56,
+      "blade": 56,
+      "midrib": 56,
+      "panicle_axis": 7,
+      "primary_branch": 77,
+      "branchlet": 231,
+      "glume": 1848,
+      "silky_rachilla": 1848
+    },
+    "unique_organ_ids": 4187,
+    "organ_surface_counts": {
+      "r_stem": 1312,
+      "r_sheath": 4592,
+      "r_leaf": 11680,
+      "r_leaf_young": 4672,
+      "r_glume": 38654,
+      "r_glume2": 17248,
+      "r_silk": 18480
+    },
+    "mesh_objects": 7,
+    "polygon_faces": 96638,
+    "native_triangles": 194000,
+    "degenerate": 0,
+    "uv_degenerate": 0,
+    "nonmanifold_edges": 0,
+    "unbound": 0,
+    "geometry_sha256": "e5870bf00227b0320db3633f34d38ec3dfef0acc52ea0d4d9e6b96a36e9c227e",
+    "bounds": [
+      [
+        -0.4761292338371277,
+        -0.6707020998001099,
+        -4.904224624624476e-05
+      ],
+      [
+        0.6138445734977722,
+        0.5347872972488403,
+        2.472508192062378
+      ]
+    ],
+    "native_page_counts": {
+      "73": 2704,
+      "74": 9828,
+      "72": 32704,
+      "75": 111804,
+      "76": 36960
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "License.txt": {
+    "name": "License.txt",
+    "size": 18646,
+    "human_readable_size": "18.21 KiB",
+    "checksum": "83cc663721b1bbf538756b65cffb215226e8c6be0fcf4a19a5a29dbb12f0cd5c"
+  },
+  "original/CT scans/ETAIN_CT_SCAN_SAMPLES_TABLE.csv": {
+    "name": "original/CT scans/ETAIN_CT_SCAN_SAMPLES_TABLE.csv",
+    "size": 3071,
+    "human_readable_size": "3.0 KiB",
+    "checksum": "76d3fc9fcf196eaeaf864a94be8cd11d18d9165c87c3f53fa8880e5d05f98a5c"
+  },
+  "original/Stream 1/Honey_bee(Apis_mellifera)/Apis_mellifera_data.txt": {
+    "name": "original/Stream 1/Honey_bee(Apis_mellifera)/Apis_mellifera_data.txt",
+    "size": 442,
+    "human_readable_size": "442.0 B",
+    "checksum": "70b9bd59c8467adbe34ffed45acad9a679b9a1b68d5a9eb0086233f53b1b29ea"
+  },
+  "original/Stream 1/Honey_bee(Apis_mellifera)/Apis_mellifera.stl": {
+    "name": "original/Stream 1/Honey_bee(Apis_mellifera)/Apis_mellifera.stl",
+    "size": 51091784,
+    "human_readable_size": "48.72 MiB",
+    "checksum": "9a1ce371dacf42a1edb49915a8ad1b8948232de14be6174897383961b03fa059"
+  }
+}

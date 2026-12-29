@@ -1,0 +1,17 @@
+# ELBIO-T034-V01 — ELBIO-T034-V01-Mallard-HOLD.blend
+
+Canonical variant IDs: ELBIO-T034-V01
+
+Exact SHA256: 7574dd1fbf0ca9259ff7c9909cad060ea5ec90382cf79e40b4378607e9dd551a
+
+Bytes: 3067248
+
+Status: candidate/HOLD; not production-qualified.
+
+Licence and provenance: CC BY 4.0: EvieMarie (Yvonne DeBandi); exact archived donor
+
+# ELBIO T034/V01 — adult-form male mallard candidate (HOLD)
+Distinct source-derived editable exterior with original donor retained hidden and immutable in the Blender master. Source: Mallard Duck - Male, EvieMarie (Yvonne DeBandi), CC BY 4.0, https://sketchfab.com/3d-models/mallard-duck-male-8e460c98b5364c55b5ac4260ece97114 ; original public Objaverse snapshot https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-028/8e460c98b5364c55b5ac4260ece97114.glb . See exact archived metadata and donor. No purchase/sign-in bypass; download authorized by CC BY. Original is authored art, not a specimen scan. Species documented at Woodberry Wetlands by London Wildlife Trust https://www.wildlondon.org.uk/nature-reserves/woodberry-wetlands/wildlife ; adult 55–62cm length and plumage source https://www.wildlondon.org.uk/wildlife-explorer/mallard . Nominal 58cm inferred direct art landmark scale (extreme points of +X forward and -X aft); not measured specimen proportion.
+
+Revised actual geometry: position-seam weld 1542→1239 vertices, source 2358 faces preserved through weld, open edges 796→116; then one true Catmull–Clark refinement and triangulation, 7192v/14148T, 232 remaining open edges/0 nonmanifold, all 42444 metric UV loops bound and nondegenerate. Hidden source still matches fresh import exactly for local vertices, indices, UVs and colour. Original source texture resolution 512×512 and 32×32; packed. Four approximate optical roles (bill, feather, lower foot, eye source-material) are exterior art proxies, not calibrated biological optics, no complete volumes. Native stream 56592 triangles, planar four-way subdivision while preserving candidate geometry; sampled source texture times vertex color at triangle corners, no full per-pixel atlas or true feather iridescence. Isolated bank uses pages 74–77; existing 74 pages unchanged, production source bank untouched. Actual native RUGID Frame, paired two 1280×720 views with Luminar flag off/on, repeated RGB SHA exact, zero TexMat samples off, 140628/116043 samples on, 45534/39005 pixels changed. Corrupt bank rejected. Visual inspection: recognizable duck, still stylized/over-upright, poor feather granularity and painted eyes, open seams, no skeleton, biological volumes or propulsion. Therefore **candidate**, not SOTA, not installed, no lifecycle/gait/PS4. No stock placeholder restored. 
+Reproduce: Blender -b --python prepare.py then export.py then independent-audit.py. These scripts use the package directory. Export is a one-time refinement from prepare output (do not rescale final twice). Cook script uses a source bank SHA verified in optics.json. Compile probe with exact Graham/Mare native headers pinned in native-input-pins.sha256, g++ -std=gnu++17 -O2 -pthread -ffunction-sections -fdata-sections -Wl,--gc-sections -I<headers> probe.cpp -lz -o probe. Run TEEF_TEXMAT=1 TEEF_TEXMAT_BANK=<isolated bank> ./probe native.tri 0/1. Native output uses historical native Frame proof path, not latest title installation. Header dependency source: TEEF-Graham-Mare-Corner-Qualification-v2.zip (Library [private delivery reference omitted]); bank donor TEEF-Piccadilly-Statue-Lights-Revision.zip ([private delivery reference omitted]). 

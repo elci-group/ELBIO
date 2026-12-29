@@ -1,0 +1,42 @@
+{
+  "slot": "T080-V02",
+  "uid": "744c5a1c3a4d4a73aeed6c19fa94c4a0",
+  "raw_vertices": 2264570,
+  "raw_faces": 2579762,
+  "seam_weld_vertices": 1290182,
+  "seam_weld_faces": 2579760,
+  "editable_vertices": 130302,
+  "editable_faces": 260000,
+  "metric_dimensions": [
+    0.703155517578125,
+    0.12549245357513428,
+    0.21167714893817902
+  ],
+  "scale_factor": 0.029029097588558633,
+  "cube_edge_original_units": [
+    0.34448197484016413,
+    0.34448194503784174,
+    0.3444819152355195
+  ],
+  "calibration_cube_removed": 1,
+  "all_face_roles": {
+    "1": 178649,
+    "2": 80062,
+    "3": 1289
+  },
+  "role_policy": "coarse geometric masks incl eye candidate; unverified fine mucosa regions remain skin; no physiology claim",
+  "material_slots": 12,
+  "rig_bones": 8,
+  "max_abs_weight_error": 0.0,
+  "finite_uv_loops": 780000,
+  "degenerate_polys_le_1e-13m2": 0,
+  "boundary_edges": 0,
+  "nonmanifold_gt2_edges": 0,
+  "loose_edges": 0,
+  "archive_license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+  "attribution": "ffish.asia / floraZia.com (https://sketchfab.com/ffishAsia-and-floraZia)",
+  "source_url": "https://sketchfab.com/3d-models/carp-cyprinus-carpio-744c5a1c3a4d4a73aeed6c19fa94c4a0",
+  "raw_sha256": "cd728f7017747f5604be95761fdeac082198e03d5af0cbf7d02c80c79731de26",
+  "not_surveyed_live_pose": true,
+  "held": "Not anatomically certified or production-admitted; scan specimen pose and source artifacts preserved. Approximate optical/rig roles and caudal motion; no live behavior claim."
+}

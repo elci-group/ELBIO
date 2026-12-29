@@ -1,0 +1,31 @@
+{
+  "source_sha256": "78db014ba58e863dbf8b9caaeb818d7262e341e5c8b268b58edf10ffe38c23c1",
+  "isolated_sha256": "b36eeafd9864f1d5506efbe68f0062b60c3e46ddd19ffb2a239a1e4794db4e1f",
+  "roles": {
+    "74": {
+      "name": "bill art relief",
+      "roughness_art_proxy": 0.48,
+      "normal_amplitude_proxy": 0.012,
+      "sha256": "cf000f2e9c106772bf607c1e9bf634e692c58cde89586809581175ff8b0b2b18"
+    },
+    "75": {
+      "name": "feather art relief",
+      "roughness_art_proxy": 0.69,
+      "normal_amplitude_proxy": 0.04,
+      "sha256": "4802a70acbeb53a3f9327e60a3414f0f38e462bbedc5af6840649a5b2ab8159a"
+    },
+    "76": {
+      "name": "foot art relief",
+      "roughness_art_proxy": 0.61,
+      "normal_amplitude_proxy": 0.025,
+      "sha256": "7319dbfd875c8e9cde06300c0ba4bcb37531e9c32dee8ce1fe6b1e060ade42ca"
+    },
+    "77": {
+      "name": "eye optical proxy",
+      "roughness_art_proxy": 0.19,
+      "normal_amplitude_proxy": 0.001,
+      "sha256": "54b16c132529563dc4d39553b3795387bde17a3effdf7b67df31def4303227ac"
+    }
+  },
+  "unchanged_pages": 74
+}

@@ -1,0 +1,40 @@
+{
+  "wing_shells": {
+    "Hind.R layered membrane": {
+      "paired_vertices": 2857,
+      "thickness_mm_min": 0.04199997028121825,
+      "thickness_mm_max": 0.04200002843575852,
+      "mesh_vertices": 5714,
+      "attachment_bone": "Hind.R"
+    },
+    "Fore.R layered membrane": {
+      "paired_vertices": 2773,
+      "thickness_mm_min": 0.04199997028121825,
+      "thickness_mm_max": 0.04200008659021827,
+      "mesh_vertices": 5546,
+      "attachment_bone": "Fore.R"
+    },
+    "Hind.L layered membrane": {
+      "paired_vertices": 2857,
+      "thickness_mm_min": 0.04199997028121825,
+      "thickness_mm_max": 0.04200002843575852,
+      "mesh_vertices": 5714,
+      "attachment_bone": "Hind.L"
+    },
+    "Fore.L layered membrane": {
+      "paired_vertices": 2773,
+      "thickness_mm_min": 0.04199997028121825,
+      "thickness_mm_max": 0.04200008659021827,
+      "mesh_vertices": 5546,
+      "attachment_bone": "Fore.L"
+    }
+  },
+  "mesh_triangles": 64760,
+  "finite_uv_loops": 375640,
+  "degenerate_photoUV_triangles": 1016,
+  "degenerate_metricUV_triangles": 0,
+  "photoUV_degenerate_active_image_material_triangles": 0,
+  "unbound_faces": 0,
+  "nonmanifold_edges": 0,
+  "wingspan_mesh_mm": 68.9999982714653
+}

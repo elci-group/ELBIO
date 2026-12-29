@@ -1,0 +1,30 @@
+[
+  {
+    "label": "macro",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/20150510Bromus_sterilis1.jpg/960px-20150510Bromus_sterilis1.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:20150510Bromus_sterilis1.jpg",
+    "author": "AnRo0002",
+    "license": "CC0 1.0 2015-05-10",
+    "sha256": "1d248e53eb1b4e65bfab01936a97975d4beeee1ed0b461098c713bb9cecea833",
+    "bytes": 103474,
+    "dimensions": [
+      960,
+      720
+    ],
+    "status": 200
+  },
+  {
+    "label": "habit",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/20170430Bromus_sterilis2.jpg/960px-20170430Bromus_sterilis2.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:20170430Bromus_sterilis2.jpg",
+    "author": "AnRo0002",
+    "license": "CC0 1.0 2017-04-30",
+    "sha256": "6c3a5c143e0d27599b1fea18db7df2f9d2af4b3b1ba664c36d6acafdc3d377f6",
+    "bytes": 347053,
+    "dimensions": [
+      960,
+      720
+    ],
+    "status": 200
+  }
+]

@@ -1,0 +1,22 @@
+# ELBIO-T092-V01 — ELBIO-T092-V01-Red-Admiral.blend
+
+Canonical variant IDs: ELBIO-T092-V01
+
+Exact SHA256: d6b36f82000f6285ffac9869d994b82907db1bcf9e3838eb2b0bb6d6260be002
+
+Bytes: 1841563
+
+Status: candidate/HOLD; not production-qualified.
+
+Licence and provenance: Didier Descouens, Muséum de Toulouse, paired museum specimen photos and derivative art CC BY-SA4.0; exact credits and changes retained.
+
+# ELBIO-T092-V01 — Vanessa atalanta adult, HOLD
+One distinct adult reconstruction, not a 3D donor scan or new lifecycle stages. The paired museum photographs depict the same French specimen; their shared collection accession is also reused for other species, not a unique specimen ID. Sex unestablished. Didier Descouens, Muséum de Toulouse, MHNT CUT 2013 3 14, Grisolles, France, 10 June 2015. The exact dorsal and ventral files are independently named Vanessa atalanta. Both photographs CC BY-SA4.0; attribution and licence link must accompany redistribution. The derived model/art/materials and derived preview images are CC BY-SA4.0; maintain separately from unrelated historical engine source/bank. No endorsement. Changes: separately hand-traced dorsal and corresponding ventral wing contours, resampled cambered shells, texture mapping, inferred body, wings, segmented limbs and rig, render. Photos used as material references; no background, display pin or mounting geometry transferred deliberately. Source thumbnail bytes are included. No protected music/audio.
+
+Source pages: https://commons.wikimedia.org/wiki/File:Vanessa_atalanta_MHNT_CUT_2013_3_14_Grisolle_Dos.jpg ; https://commons.wikimedia.org/wiki/File:Vanessa_atalanta_MHNT_CUT_2013_3_14_Grisolle_ventre.jpg ; combined https://commons.wikimedia.org/wiki/File:Vanessa_atalanta_MHNT_CUT_2013_3_14_Grisolle.jpg ; licence https://creativecommons.org/licenses/by-sa/4.0/ . Local occurrence explicitly London Wildlife Trust Woodberry Wetlands wildlife list https://www.wildlondon.org.uk/nature-reserves/woodberry-wetlands/wildlife and species account https://www.wildlondon.org.uk/wildlife-explorer/invertebrates/butterflies/red-admiral . Adult span reference Royal Entomological Society https://www.royensoc.co.uk/wp-content/uploads/2022/03/British_Butterfly_Sample.pdf#page=2 (64–72mm males,70–78mm females). Source photo bar projected span about55.4mm; explicit design span68mm, actual67.728605mm after contour resampling. Not field-measured individual morphology nor a claim of local specimen provenance.
+
+Actual editable master separately supplied. 32 mesh components,27 bones,35,016 tris; four independent closed cambered wing shells38 micrometres nominal (assumed), six articulated legs with reduced forepair, paired compound-eye geometry, clubbed antennae, proboscis and 2500 individual rooted setae. Dual photograph and metric UVs. Independently reopened actual master: 197,824 finite UV loops, zero nonmanifold or unbound, zero metric and active-photo UV degeneracy, 980 inactive photo UV degeneracies on untextured faces. Five pose samples, edge drift <0.000004147mm; not calibrated live flight, collision clearance, walking, wing flex or spectral optics. Fold demonstration cropped at one angle. No SOTA, game admission or production.
+
+Native actual RUGID CPU Frame / Luminar / TexMat A/B, original exact P38 83-page renderer and only local candidate pages66–69 recooked. Native material color currently one photo sample per triangle; visible faceting/crop, schematic normals. Native x100 geometry display scale only; actual Blender metric. Two 1280×720 camera views repeated byte-for-byte; 373656/138588 pixels changed, 503412/187668 samples. First compile with wrong 78-page historical renderer correctly rejected bank; matching pinned 83-page renderer subsequently passed. Source banks unchanged. Native visual HOLD, no production or realtime GPU/PS4 claim. Photos and material optics not spectral/physically calibrated. No native game ecology or live locomotion.
+
+Reproduce with source thumbnails exact from supplied archive, build.py (Blender4.3.2). Reopen using geometry-qa.py and pose-qa.py. Native native.tri.gz uncompressed header WLTRI01; use matching P38 render.hpp and texmat.hpp (not base 78-page), historical native headers as pinned, local texmat-build.py, compile probe.cpp with g++ -std=c++17 -O2 -pthread -I/path/native -ldl -lz; TEEF_TEXMAT=1 and TEEF_TEXMAT_BANK=local bank, args0 and1. Master SHA supplied separately. Engine/bank unchanged and not licensed via this derivative. Native and Blender preview both explicitly HOLD.

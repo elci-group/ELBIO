@@ -1,0 +1,36 @@
+{
+  "source_sha256": "e93896087f9dc0a273647069d7d820774c7f03bf8e58c74f9352f15e2252a101",
+  "model_sha256": "e89ab8910cb43e6149979dc90d3db61be0624f84d5d9b28c02569c31d5904b2f",
+  "local_mesh_vertices": 18759,
+  "triangles": 32700,
+  "nondegenerate_faces": 32700,
+  "native_triangles": 130800,
+  "native_sha256": "7e06c83a038ca3ae12a1a0a28d22eb7fdfd0bba20ce493e19f69b41e536934b2",
+  "bounds_m": [
+    [
+      -0.07000001519918442,
+      -0.03201216459274292,
+      -2.6193447411060333e-10
+    ],
+    [
+      0.07000000774860382,
+      0.03201217204332352,
+      0.09231166541576385
+    ]
+  ],
+  "source_uv": "UVMap",
+  "source_image": "Image_0",
+  "source_image_size": [
+    1024,
+    1024
+  ],
+  "source_open_edges": 4346,
+  "source_nonmanifold_edges": 0,
+  "texmat_roles": {
+    "77": 15853,
+    "80": 16847
+  },
+  "pose": "unrigged standing source",
+  "source_atlas_sampling": "native UV vertex-sampled RGB; smooth original corner normals; no per-pixel source normal atlas",
+  "scale": 0.027090234538957314
+}

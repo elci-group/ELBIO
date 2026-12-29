@@ -1,0 +1,142 @@
+Blender 4.3.2
+Read blend: "/tmp/elbio-wetland-wave03/ELBIO-Wetland-T014-T015-4-Stages-V2.blend"
+Fra:1 Mem:95.68M (Peak 95.68M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ELBIO-T014-V02 | Urtica dioica | female flowering clump | n_you
+Fra:1 Mem:97.11M (Peak 97.11M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ELBIO-T014-V02 | Urtica dioica | female flowering clump | n_ste
+Fra:1 Mem:104.51M (Peak 105.86M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ELBIO-T014-V02 | Urtica dioica | female flowering clump | n
+Fra:1 Mem:111.34M (Peak 112.86M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ELBIO-T014-V02 | Urtica dioica | female flowering clump | n_flo
+Fra:1 Mem:123.11M (Peak 123.76M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ELBIO-T014-V02 | Urtica dioica | female flowering clump | n_lea
+Fra:1 Mem:188.26M (Peak 193.51M) | Time:00:00.63 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ELBIO-T014-V02 | Urtica dioica | female flowering clump | n_vei
+Fra:1 Mem:198.43M (Peak 200.71M) | Time:00:00.70 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ELBIO-T014-V02 | Urtica dioica | female flowering clump | n_hai
+Fra:1 Mem:210.48M (Peak 213.09M) | Time:00:00.90 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ELBIO-T014-V02 | Urtica dioica | female flowering clump | n_bud
+Fra:1 Mem:211.59M (Peak 223.60M) | Time:00:01.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:211.56M (Peak 223.60M) | Time:00:01.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading Flora-cooked-page69-ao
+Fra:1 Mem:211.56M (Peak 223.60M) | Time:00:01.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading Flora-cooked-page67-n
+Fra:1 Mem:211.60M (Peak 223.60M) | Time:00:01.08 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Images | Loading Flora-cooked-page67-r
+Fra:1 Mem:211.60M (Peak 223.60M) | Time:00:01.08 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Images | Loading Flora-cooked-page69-r
+Fra:1 Mem:211.63M (Peak 223.60M) | Time:00:01.08 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Images | Loading Flora-cooked-page69-n
+Fra:1 Mem:211.63M (Peak 223.60M) | Time:00:01.08 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Images | Loading Flora-cooked-page67-ao
+Fra:1 Mem:211.66M (Peak 223.60M) | Time:00:01.08 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Images | Loading Flora-cooked-page66-n
+Fra:1 Mem:211.68M (Peak 223.60M) | Time:00:01.08 | Mem:0.09M, Peak:0.09M | Scene, ViewLayer | Updating Images | Loading Flora-cooked-page71-ao
+Fra:1 Mem:211.74M (Peak 223.60M) | Time:00:01.08 | Mem:0.11M, Peak:0.11M | Scene, ViewLayer | Updating Images | Loading Flora-cooked-page71-r
+Fra:1 Mem:211.69M (Peak 223.60M) | Time:00:01.08 | Mem:0.12M, Peak:0.12M | Scene, ViewLayer | Updating Images | Loading Flora-cooked-page66-r
+Fra:1 Mem:211.73M (Peak 223.60M) | Time:00:01.08 | Mem:0.14M, Peak:0.14M | Scene, ViewLayer | Updating Images | Loading Flora-cooked-page66-ao
+Fra:1 Mem:211.73M (Peak 223.60M) | Time:00:01.08 | Mem:0.16M, Peak:0.16M | Scene, ViewLayer | Updating Images | Loading Flora-cooked-page71-n
+Fra:1 Mem:211.76M (Peak 223.60M) | Time:00:01.08 | Mem:0.17M, Peak:0.17M | Scene, ViewLayer | Updating Images | Loading Flora-cooked-page68-n
+Fra:1 Mem:211.77M (Peak 223.60M) | Time:00:01.08 | Mem:0.19M, Peak:0.19M | Scene, ViewLayer | Updating Images | Loading Flora-cooked-page70-ao
+Fra:1 Mem:211.79M (Peak 223.60M) | Time:00:01.08 | Mem:0.22M, Peak:0.22M | Scene, ViewLayer | Updating Images | Loading Flora-cooked-page70-r
+Fra:1 Mem:211.79M (Peak 223.60M) | Time:00:01.08 | Mem:0.22M, Peak:0.22M | Scene, ViewLayer | Updating Images | Loading Flora-cooked-page68-r
+Fra:1 Mem:211.82M (Peak 223.60M) | Time:00:01.08 | Mem:0.25M, Peak:0.25M | Scene, ViewLayer | Updating Images | Loading Flora-cooked-page70-n
+Fra:1 Mem:210.83M (Peak 223.60M) | Time:00:01.09 | Mem:0.28M, Peak:0.28M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:210.83M (Peak 223.60M) | Time:00:01.09 | Mem:0.28M, Peak:0.28M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:210.83M (Peak 223.60M) | Time:00:01.09 | Mem:0.28M, Peak:0.28M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:210.83M (Peak 223.60M) | Time:00:01.09 | Mem:0.28M, Peak:0.28M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:210.92M (Peak 223.60M) | Time:00:01.09 | Mem:0.29M, Peak:0.29M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:210.92M (Peak 223.60M) | Time:00:01.09 | Mem:0.29M, Peak:0.29M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:210.92M (Peak 223.60M) | Time:00:01.09 | Mem:0.29M, Peak:0.29M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:210.92M (Peak 223.60M) | Time:00:01.09 | Mem:0.29M, Peak:0.29M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:210.92M (Peak 223.60M) | Time:00:01.09 | Mem:0.29M, Peak:0.29M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:210.92M (Peak 223.60M) | Time:00:01.09 | Mem:0.29M, Peak:0.29M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:210.92M (Peak 223.60M) | Time:00:01.09 | Mem:0.29M, Peak:0.29M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:210.92M (Peak 223.60M) | Time:00:01.09 | Mem:0.29M, Peak:0.29M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:210.92M (Peak 223.60M) | Time:00:01.09 | Mem:0.29M, Peak:0.29M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:210.92M (Peak 223.60M) | Time:00:01.09 | Mem:0.29M, Peak:0.29M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:219.56M (Peak 223.60M) | Time:00:01.12 | Mem:0.29M, Peak:0.29M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:288.01M (Peak 288.01M) | Time:00:01.45 | Mem:0.29M, Peak:0.29M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:288.00M (Peak 288.01M) | Time:00:01.45 | Mem:68.73M, Peak:68.73M | Scene, ViewLayer | Updating Geometry BVH ELBIO-T014-V02 | Urtica dioica | female flowering clump | n_you 3/3 | Building BVH
+Fra:1 Mem:288.00M (Peak 288.01M) | Time:00:01.45 | Mem:68.73M, Peak:68.73M | Scene, ViewLayer | Updating Geometry BVH ELBIO-T014-V02 | Urtica dioica | female flowering clump | n_lea 1/3 | Building BVH
+Fra:1 Mem:288.00M (Peak 288.01M) | Time:00:01.45 | Mem:73.13M, Peak:73.13M | Scene, ViewLayer | Updating Geometry BVH ELBIO-T014-V02 | Urtica dioica | female flowering clump | n_lea 1/3 | Building BVH 0%
+Fra:1 Mem:288.00M (Peak 288.01M) | Time:00:01.51 | Mem:76.22M, Peak:76.75M | Scene, ViewLayer | Updating Geometry BVH ELBIO-T014-V02 | Urtica dioica | female flowering clump | n_hai 2/3 | Building BVH
+Fra:1 Mem:288.00M (Peak 288.01M) | Time:00:01.67 | Mem:81.29M, Peak:84.79M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:288.00M (Peak 288.01M) | Time:00:01.67 | Mem:81.29M, Peak:84.79M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:288.00M (Peak 288.01M) | Time:00:01.75 | Mem:93.60M, Peak:93.60M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:288.00M (Peak 288.01M) | Time:00:01.98 | Mem:105.72M, Peak:116.87M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:288.00M (Peak 288.01M) | Time:00:01.98 | Mem:105.72M, Peak:116.87M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:308.43M (Peak 308.43M) | Time:00:02.00 | Mem:105.72M, Peak:116.87M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:308.43M (Peak 308.43M) | Time:00:02.00 | Mem:126.16M, Peak:126.16M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:308.43M (Peak 308.43M) | Time:00:02.00 | Mem:126.16M, Peak:126.16M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:308.43M (Peak 308.43M) | Time:00:02.00 | Mem:126.16M, Peak:126.16M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:308.43M (Peak 308.43M) | Time:00:02.00 | Mem:126.16M, Peak:126.16M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:308.43M (Peak 308.43M) | Time:00:02.00 | Mem:126.16M, Peak:126.16M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:308.43M (Peak 308.43M) | Time:00:02.00 | Mem:126.24M, Peak:126.24M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:308.44M (Peak 308.44M) | Time:00:02.00 | Mem:126.24M, Peak:126.24M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:308.44M (Peak 308.44M) | Time:00:02.00 | Mem:126.24M, Peak:126.24M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:308.44M (Peak 308.44M) | Time:00:02.00 | Mem:126.24M, Peak:126.24M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:308.44M (Peak 308.44M) | Time:00:02.00 | Mem:126.16M, Peak:126.24M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:308.44M (Peak 308.44M) | Time:00:02.00 | Mem:126.24M, Peak:126.24M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:308.44M (Peak 308.44M) | Time:00:02.00 | Mem:126.24M, Peak:126.24M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:308.44M (Peak 308.44M) | Time:00:02.00 | Mem:126.24M, Peak:126.24M | Scene, ViewLayer | Sample 0/48
+Fra:1 Mem:327.73M (Peak 327.73M) | Time:00:04.07 | Remaining:01:37.25 | Mem:145.53M, Peak:145.53M | Scene, ViewLayer | Sample 1/48
+Fra:1 Mem:327.73M (Peak 327.73M) | Time:00:17.19 | Remaining:00:27.70 | Mem:145.53M, Peak:145.53M | Scene, ViewLayer | Sample 17/48
+Fra:1 Mem:336.30M (Peak 353.44M) | Time:00:45.30 | Mem:145.53M, Peak:145.53M | Scene, ViewLayer | Sample 48/48
+Fra:1 Mem:336.30M (Peak 353.44M) | Time:00:45.30 | Mem:145.53M, Peak:145.53M | Scene, ViewLayer | Finished
+Saved: '/tmp/elbio-wetland-wave03/ELBIO-T014-V02-pbr.jpg'
+Time: 00:45.94 (Saving: 00:00.62)
+
+Fra:1 Mem:116.43M (Peak 116.43M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ELBIO-T015-V02 | Phragmites australis | late summer floweri.005
+Fra:1 Mem:116.43M (Peak 116.43M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ELBIO-T015-V02 | Phragmites australis | late summer flowering r
+Fra:1 Mem:122.70M (Peak 122.70M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ELBIO-T015-V02 | Phragmites australis | late summer floweri
+Fra:1 Mem:127.58M (Peak 128.03M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ELBIO-T015-V02 | Phragmites australis | late summer floweri.001
+Fra:1 Mem:146.66M (Peak 147.73M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ELBIO-T015-V02 | Phragmites australis | late summer floweri.002
+Fra:1 Mem:148.54M (Peak 148.97M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ELBIO-T015-V02 | Phragmites australis | late summer floweri.003
+Fra:1 Mem:172.93M (Peak 178.01M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ELBIO-T015-V02 | Phragmites australis | late summer floweri.004
+Fra:1 Mem:183.99M (Peak 189.46M) | Time:00:00.30 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:183.96M (Peak 189.46M) | Time:00:00.30 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading Flora-cooked-page76-ao
+Fra:1 Mem:183.96M (Peak 189.46M) | Time:00:00.30 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading Flora-cooked-page73-n
+Fra:1 Mem:184.00M (Peak 189.46M) | Time:00:00.30 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Images | Loading Flora-cooked-page73-r
+Fra:1 Mem:184.00M (Peak 189.46M) | Time:00:00.30 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Images | Loading Flora-cooked-page76-r
+Fra:1 Mem:184.03M (Peak 189.46M) | Time:00:00.30 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Images | Loading Flora-cooked-page73-ao
+Fra:1 Mem:184.06M (Peak 189.46M) | Time:00:00.30 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Images | Loading Flora-cooked-page74-n
+Fra:1 Mem:184.08M (Peak 189.46M) | Time:00:00.30 | Mem:0.09M, Peak:0.09M | Scene, ViewLayer | Updating Images | Loading Flora-cooked-page75-ao
+Fra:1 Mem:184.10M (Peak 189.46M) | Time:00:00.30 | Mem:0.11M, Peak:0.11M | Scene, ViewLayer | Updating Images | Loading Flora-cooked-page74-r
+Fra:1 Mem:184.11M (Peak 189.46M) | Time:00:00.30 | Mem:0.12M, Peak:0.12M | Scene, ViewLayer | Updating Images | Loading Flora-cooked-page75-r
+Fra:1 Mem:184.13M (Peak 189.46M) | Time:00:00.30 | Mem:0.14M, Peak:0.14M | Scene, ViewLayer | Updating Images | Loading Flora-cooked-page74-ao
+Fra:1 Mem:184.14M (Peak 189.46M) | Time:00:00.30 | Mem:0.16M, Peak:0.16M | Scene, ViewLayer | Updating Images | Loading Flora-cooked-page72-n
+Fra:1 Mem:184.14M (Peak 189.46M) | Time:00:00.30 | Mem:0.17M, Peak:0.17M | Scene, ViewLayer | Updating Images | Loading Flora-cooked-page75-n
+Fra:1 Mem:184.17M (Peak 189.46M) | Time:00:00.30 | Mem:0.19M, Peak:0.19M | Scene, ViewLayer | Updating Images | Loading Flora-cooked-page72-r
+Fra:1 Mem:184.21M (Peak 189.46M) | Time:00:00.30 | Mem:0.20M, Peak:0.20M | Scene, ViewLayer | Updating Images | Loading Flora-cooked-page72-ao
+Fra:1 Mem:183.29M (Peak 189.46M) | Time:00:00.30 | Mem:0.23M, Peak:0.23M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:183.30M (Peak 189.46M) | Time:00:00.30 | Mem:0.23M, Peak:0.23M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:183.30M (Peak 189.46M) | Time:00:00.30 | Mem:0.23M, Peak:0.23M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:183.30M (Peak 189.46M) | Time:00:00.30 | Mem:0.23M, Peak:0.23M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:183.38M (Peak 189.46M) | Time:00:00.30 | Mem:0.24M, Peak:0.24M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:183.38M (Peak 189.46M) | Time:00:00.30 | Mem:0.24M, Peak:0.24M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:183.38M (Peak 189.46M) | Time:00:00.30 | Mem:0.24M, Peak:0.24M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:183.38M (Peak 189.46M) | Time:00:00.30 | Mem:0.24M, Peak:0.24M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:183.38M (Peak 189.46M) | Time:00:00.30 | Mem:0.24M, Peak:0.24M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:183.38M (Peak 189.46M) | Time:00:00.30 | Mem:0.24M, Peak:0.24M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:183.39M (Peak 189.46M) | Time:00:00.30 | Mem:0.24M, Peak:0.24M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:183.39M (Peak 189.46M) | Time:00:00.30 | Mem:0.24M, Peak:0.24M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:183.39M (Peak 189.46M) | Time:00:00.30 | Mem:0.24M, Peak:0.24M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:183.39M (Peak 189.46M) | Time:00:00.30 | Mem:0.24M, Peak:0.24M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:188.42M (Peak 189.46M) | Time:00:00.31 | Mem:0.24M, Peak:0.24M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:228.28M (Peak 228.28M) | Time:00:00.35 | Mem:0.24M, Peak:0.24M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:228.28M (Peak 228.28M) | Time:00:00.35 | Mem:40.10M, Peak:40.10M | Scene, ViewLayer | Updating Geometry BVH ELBIO-T015-V02 | Phragmites australis | late summer floweri.001 1/3 | Building BVH
+Fra:1 Mem:228.28M (Peak 228.28M) | Time:00:00.35 | Mem:40.10M, Peak:40.10M | Scene, ViewLayer | Updating Geometry BVH ELBIO-T015-V02 | Phragmites australis | late summer floweri.005 3/3 | Building BVH
+Fra:1 Mem:228.28M (Peak 228.28M) | Time:00:00.35 | Mem:44.20M, Peak:44.20M | Scene, ViewLayer | Updating Geometry BVH ELBIO-T015-V02 | Phragmites australis | late summer floweri.005 3/3 | Building BVH 0%
+Fra:1 Mem:228.28M (Peak 228.28M) | Time:00:00.36 | Mem:45.33M, Peak:46.04M | Scene, ViewLayer | Updating Geometry BVH ELBIO-T015-V02 | Phragmites australis | late summer floweri.002 2/3 | Building BVH
+Fra:1 Mem:228.28M (Peak 228.28M) | Time:00:00.39 | Mem:49.97M, Peak:53.35M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:228.28M (Peak 228.28M) | Time:00:00.39 | Mem:49.97M, Peak:53.35M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:228.28M (Peak 228.28M) | Time:00:00.45 | Mem:61.24M, Peak:66.93M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:228.28M (Peak 228.28M) | Time:00:00.45 | Mem:61.24M, Peak:66.93M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:240.20M (Peak 240.20M) | Time:00:00.45 | Mem:61.24M, Peak:66.93M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:240.20M (Peak 240.20M) | Time:00:00.45 | Mem:73.17M, Peak:73.17M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:240.20M (Peak 240.20M) | Time:00:00.45 | Mem:73.17M, Peak:73.17M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:240.20M (Peak 240.20M) | Time:00:00.45 | Mem:73.17M, Peak:73.17M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:240.20M (Peak 240.20M) | Time:00:00.45 | Mem:73.17M, Peak:73.17M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:240.20M (Peak 240.20M) | Time:00:00.45 | Mem:73.17M, Peak:73.17M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:240.20M (Peak 240.20M) | Time:00:00.45 | Mem:73.25M, Peak:73.25M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:240.20M (Peak 240.20M) | Time:00:00.45 | Mem:73.25M, Peak:73.25M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:240.20M (Peak 240.20M) | Time:00:00.45 | Mem:73.25M, Peak:73.25M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:240.20M (Peak 240.20M) | Time:00:00.45 | Mem:73.25M, Peak:73.25M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:240.21M (Peak 240.21M) | Time:00:00.45 | Mem:73.17M, Peak:73.25M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:240.21M (Peak 240.21M) | Time:00:00.45 | Mem:73.25M, Peak:73.25M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:240.21M (Peak 240.21M) | Time:00:00.45 | Mem:73.25M, Peak:73.25M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:240.21M (Peak 240.21M) | Time:00:00.45 | Mem:73.25M, Peak:73.25M | Scene, ViewLayer | Sample 0/48
+Fra:1 Mem:259.49M (Peak 259.49M) | Time:00:00.73 | Remaining:00:12.80 | Mem:92.55M, Peak:92.55M | Scene, ViewLayer | Sample 1/48
+Fra:1 Mem:268.07M (Peak 285.20M) | Time:00:09.75 | Mem:92.55M, Peak:92.55M | Scene, ViewLayer | Sample 48/48
+Fra:1 Mem:268.07M (Peak 285.20M) | Time:00:09.75 | Mem:92.55M, Peak:92.55M | Scene, ViewLayer | Finished
+Saved: '/tmp/elbio-wetland-wave03/ELBIO-T015-V02-pbr.jpg'
+Time: 00:09.84 (Saving: 00:00.07)
+
+
+Blender quit

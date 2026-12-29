@@ -1,0 +1,17 @@
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+Failed to create [private delivery reference omitted] for shader cache (Read-only file system)---disabling.
+Failed to create [private delivery reference omitted] for shader cache (Read-only file system)---disabling.
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+Blender 4.3.2
+Fra:1 Mem:205.26M (Peak 213.93M) | Time:00:50.48 | Rendering 1 / 64 samples
+Fra:1 Mem:205.26M (Peak 213.93M) | Time:01:01.24 | Rendering 25 / 64 samples
+Fra:1 Mem:205.26M (Peak 213.93M) | Time:01:11.00 | Rendering 50 / 64 samples
+Fra:1 Mem:205.26M (Peak 213.93M) | Time:01:16.97 | Rendering 64 / 64 samples
+Saved: '/tmp/elbio-wave13/maple-review.png'
+Time: 01:17.45 (Saving: 00:00.38)
+
+Info: Saved "ELBIO-T002-field-maple-winter-scaffold-HOLD.blend"
+paths 1400 tris 176188 maxshift 0.040000000000000015
+Failed to open dir (No such file or directory): [private delivery reference omitted]
+
+Blender quit

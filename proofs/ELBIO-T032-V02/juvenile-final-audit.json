@@ -1,0 +1,527 @@
+{
+  "all_adult_semantic_bone_names_and_parents_exact": true,
+  "bone_count": 32,
+  "objects": 52,
+  "vertices": 53468,
+  "triangles": 106728,
+  "TexMat_bound_faces": 54268,
+  "per_triangle_roles": {
+    "78": 26180,
+    "77": 26340,
+    "80": 8416,
+    "79": 15344,
+    "81": 2080,
+    "84": 10496,
+    "82": 14544,
+    "83": 3328
+  },
+  "degenerate_geometry": {},
+  "degenerate_metric_uv": {},
+  "non_normalized_weights": {},
+  "nonmanifold_edges_by_closed_part": {},
+  "packed_photo_images": {
+    "Contour photo-derived juvenile plumage": {
+      "image": "Juvenile source atlas refined (CC BY-SA4.0)",
+      "sha256": "dedbb0670779378c19dfdfd674039d28e0b7306eb71fdcad585bfbf1fadffb9f",
+      "size": [
+        2048,
+        1024
+      ]
+    },
+    "Fine white undertail feather": {
+      "image": "undertail-source.jpg",
+      "sha256": "0fa03170d0f65313d5537c1674cc7c75934de834979d998ac90ddbc3caf95430",
+      "size": [
+        512,
+        256
+      ]
+    },
+    "Olive digit/scute shadow": {
+      "image": "tarsus-source-dehighlighted.jpg",
+      "sha256": "27fb5c8ad39a707503554a2c1277773c5b9d93531f5d385688f60e93664635b0",
+      "size": [
+        256,
+        512
+      ]
+    },
+    "Olive tarsus scute source texture": {
+      "image": "tarsus-source-dehighlighted.jpg",
+      "sha256": "27fb5c8ad39a707503554a2c1277773c5b9d93531f5d385688f60e93664635b0",
+      "size": [
+        256,
+        512
+      ]
+    },
+    "Olive-brown folded covert photoatlas": {
+      "image": "Juvenile source atlas refined (CC BY-SA4.0)",
+      "sha256": "dedbb0670779378c19dfdfd674039d28e0b7306eb71fdcad585bfbf1fadffb9f",
+      "size": [
+        2048,
+        1024
+      ]
+    },
+    "Pale undertail tract photograph": {
+      "image": "Juvenile source atlas refined (CC BY-SA4.0)",
+      "sha256": "dedbb0670779378c19dfdfd674039d28e0b7306eb71fdcad585bfbf1fadffb9f",
+      "size": [
+        2048,
+        1024
+      ]
+    },
+    "Retained juvenile brown flight/tail feather": {
+      "image": "flight-vane-source.jpg",
+      "sha256": "a2e16f3d4a93e5a97918ca9c87ae65dbd45098ea1f6027baa1cbbf8c20b2ae47",
+      "size": [
+        512,
+        256
+      ]
+    }
+  },
+  "mesh_records": [
+    {
+      "name": "01 | continuous juvenile body neck and head",
+      "verts": 19298,
+      "triangles": 38592
+    },
+    {
+      "name": "02L | continuous folded wing tract",
+      "verts": 3640,
+      "triangles": 7276
+    },
+    {
+      "name": "02R | continuous folded wing tract",
+      "verts": 3640,
+      "triangles": 7276
+    },
+    {
+      "name": "03 | juvenile rectrix 01",
+      "verts": 450,
+      "triangles": 896
+    },
+    {
+      "name": "03 | juvenile rectrix 02",
+      "verts": 450,
+      "triangles": 896
+    },
+    {
+      "name": "03 | juvenile rectrix 03",
+      "verts": 450,
+      "triangles": 896
+    },
+    {
+      "name": "03 | juvenile rectrix 04",
+      "verts": 450,
+      "triangles": 896
+    },
+    {
+      "name": "03 | juvenile rectrix 05",
+      "verts": 450,
+      "triangles": 896
+    },
+    {
+      "name": "03 | juvenile rectrix 06",
+      "verts": 450,
+      "triangles": 896
+    },
+    {
+      "name": "03 | juvenile rectrix 07",
+      "verts": 450,
+      "triangles": 896
+    },
+    {
+      "name": "03 | juvenile rectrix 08",
+      "verts": 450,
+      "triangles": 896
+    },
+    {
+      "name": "03 | juvenile rectrix 09",
+      "verts": 450,
+      "triangles": 896
+    },
+    {
+      "name": "03 | juvenile rectrix 10",
+      "verts": 450,
+      "triangles": 896
+    },
+    {
+      "name": "03A | coherent folded rectrix feather bundle",
+      "verts": 3194,
+      "triangles": 6384
+    },
+    {
+      "name": "04L | white undertail covert 1",
+      "verts": 450,
+      "triangles": 896
+    },
+    {
+      "name": "04L | white undertail covert 2",
+      "verts": 450,
+      "triangles": 896
+    },
+    {
+      "name": "04L | white undertail covert 3",
+      "verts": 450,
+      "triangles": 896
+    },
+    {
+      "name": "04L | white undertail covert 4",
+      "verts": 450,
+      "triangles": 896
+    },
+    {
+      "name": "04R | white undertail covert 1",
+      "verts": 450,
+      "triangles": 896
+    },
+    {
+      "name": "04R | white undertail covert 2",
+      "verts": 450,
+      "triangles": 896
+    },
+    {
+      "name": "04R | white undertail covert 3",
+      "verts": 450,
+      "triangles": 896
+    },
+    {
+      "name": "04R | white undertail covert 4",
+      "verts": 450,
+      "triangles": 896
+    },
+    {
+      "name": "05 | lower mobile mandible",
+      "verts": 258,
+      "triangles": 512
+    },
+    {
+      "name": "05 | upper tapered bill keratin",
+      "verts": 258,
+      "triangles": 512
+    },
+    {
+      "name": "06L | close-fitting dull eye socket",
+      "verts": 762,
+      "triangles": 1520
+    },
+    {
+      "name": "06R | close-fitting dull eye socket",
+      "verts": 762,
+      "triangles": 1520
+    },
+    {
+      "name": "07L | grey-brown eye",
+      "verts": 1106,
+      "triangles": 2208
+    },
+    {
+      "name": "07R | grey-brown eye",
+      "verts": 1106,
+      "triangles": 2208
+    },
+    {
+      "name": "08L | pupil cornea",
+      "verts": 762,
+      "triangles": 1520
+    },
+    {
+      "name": "08R | pupil cornea",
+      "verts": 762,
+      "triangles": 1520
+    },
+    {
+      "name": "09L | small anterior naris",
+      "verts": 266,
+      "triangles": 528
+    },
+    {
+      "name": "09R | small anterior naris",
+      "verts": 266,
+      "triangles": 528
+    },
+    {
+      "name": "10L | sub-plumage tibial transition",
+      "verts": 410,
+      "triangles": 816
+    },
+    {
+      "name": "10R | sub-plumage tibial transition",
+      "verts": 410,
+      "triangles": 816
+    },
+    {
+      "name": "11L | continuous 50.1mm scaled tarsus",
+      "verts": 746,
+      "triangles": 1488
+    },
+    {
+      "name": "11R | continuous 50.1mm scaled tarsus",
+      "verts": 746,
+      "triangles": 1488
+    },
+    {
+      "name": "12L | long anisodactyl digit 1",
+      "verts": 662,
+      "triangles": 1320
+    },
+    {
+      "name": "12L | long anisodactyl digit 2",
+      "verts": 662,
+      "triangles": 1320
+    },
+    {
+      "name": "12L | long anisodactyl digit 3",
+      "verts": 662,
+      "triangles": 1320
+    },
+    {
+      "name": "12L | long anisodactyl digit 4",
+      "verts": 662,
+      "triangles": 1320
+    },
+    {
+      "name": "12R | long anisodactyl digit 1",
+      "verts": 662,
+      "triangles": 1320
+    },
+    {
+      "name": "12R | long anisodactyl digit 2",
+      "verts": 662,
+      "triangles": 1320
+    },
+    {
+      "name": "12R | long anisodactyl digit 3",
+      "verts": 662,
+      "triangles": 1320
+    },
+    {
+      "name": "12R | long anisodactyl digit 4",
+      "verts": 662,
+      "triangles": 1320
+    },
+    {
+      "name": "13L | curved horn claw 1",
+      "verts": 210,
+      "triangles": 416
+    },
+    {
+      "name": "13L | curved horn claw 2",
+      "verts": 210,
+      "triangles": 416
+    },
+    {
+      "name": "13L | curved horn claw 3",
+      "verts": 210,
+      "triangles": 416
+    },
+    {
+      "name": "13L | curved horn claw 4",
+      "verts": 210,
+      "triangles": 416
+    },
+    {
+      "name": "13R | curved horn claw 1",
+      "verts": 210,
+      "triangles": 416
+    },
+    {
+      "name": "13R | curved horn claw 2",
+      "verts": 210,
+      "triangles": 416
+    },
+    {
+      "name": "13R | curved horn claw 3",
+      "verts": 210,
+      "triangles": 416
+    },
+    {
+      "name": "13R | curved horn claw 4",
+      "verts": 210,
+      "triangles": 416
+    }
+  ],
+  "actual_pose_checks": [
+    {
+      "frame": 1,
+      "bounds_min_m": [
+        -0.15288031101226807,
+        -0.06141170486807823,
+        0.0006517500733025372
+      ],
+      "bounds_max_m": [
+        0.1510445475578308,
+        0.06141170859336853,
+        0.16987918317317963
+      ],
+      "minimum_sole_m": 0.0006517500733025372,
+      "head_centre_z_delta_m": 0.0,
+      "head_max_displacement_m": 1.5359765386647212e-08,
+      "tail_max_displacement_m": 1.5359765386647212e-08,
+      "stationary_foot_max_displacement_m": 8.172322425425167e-09,
+      "edge_ratio_min_p01_p50_p99_max": [
+        0.9996764825098924,
+        0.9999946491652123,
+        1.0,
+        1.000005336888012,
+        1.0003246280440867
+      ],
+      "selected_unintended_surface_pairs": {
+        "left_vs_right_legs_digits": 0,
+        "foot_vs_wings": 0,
+        "foot_vs_tail": 0,
+        "eyes_vs_bill": 0
+      },
+      "finite": true
+    },
+    {
+      "frame": 12,
+      "bounds_min_m": [
+        -0.1521889865398407,
+        -0.06141170486807823,
+        0.0006517500733025372
+      ],
+      "bounds_max_m": [
+        0.1515129804611206,
+        0.06141170859336853,
+        0.16987918317317963
+      ],
+      "minimum_sole_m": 0.0006517500733025372,
+      "head_centre_z_delta_m": 0.012959831012519157,
+      "head_max_displacement_m": 0.01449679249685024,
+      "tail_max_displacement_m": 0.005998494408347482,
+      "stationary_foot_max_displacement_m": 8.172322425425167e-09,
+      "edge_ratio_min_p01_p50_p99_max": [
+        0.8888914431242635,
+        0.968890982216722,
+        1.0,
+        1.0734045815938162,
+        1.2250382653235115
+      ],
+      "selected_unintended_surface_pairs": {
+        "left_vs_right_legs_digits": 0,
+        "foot_vs_wings": 0,
+        "foot_vs_tail": 0,
+        "eyes_vs_bill": 0
+      },
+      "finite": true
+    },
+    {
+      "frame": 24,
+      "bounds_min_m": [
+        -0.1530066579580307,
+        -0.06141170486807823,
+        0.0006517500733025372
+      ],
+      "bounds_max_m": [
+        0.14967858791351318,
+        0.06141170859336853,
+        0.16987918317317963
+      ],
+      "minimum_sole_m": 0.0006517500733025372,
+      "head_centre_z_delta_m": -0.004872889272840297,
+      "head_max_displacement_m": 0.005315911794532484,
+      "tail_max_displacement_m": 0.004799532295478294,
+      "stationary_foot_max_displacement_m": 8.172322425425167e-09,
+      "edge_ratio_min_p01_p50_p99_max": [
+        0.9187732162373999,
+        0.9741834384414795,
+        1.0,
+        1.0121442752799672,
+        1.0409261214139367
+      ],
+      "selected_unintended_surface_pairs": {
+        "left_vs_right_legs_digits": 0,
+        "foot_vs_wings": 0,
+        "foot_vs_tail": 0,
+        "eyes_vs_bill": 0
+      },
+      "finite": true
+    },
+    {
+      "frame": 36,
+      "bounds_min_m": [
+        -0.15288031101226807,
+        -0.06141170486807823,
+        0.0006517500733025372
+      ],
+      "bounds_max_m": [
+        0.1510445475578308,
+        0.06141170859336853,
+        0.16987918317317963
+      ],
+      "minimum_sole_m": 0.0006517500733025372,
+      "head_centre_z_delta_m": 0.0,
+      "head_max_displacement_m": 1.5359765386647212e-08,
+      "tail_max_displacement_m": 1.5359765386647212e-08,
+      "stationary_foot_max_displacement_m": 8.172322425425167e-09,
+      "edge_ratio_min_p01_p50_p99_max": [
+        0.9996764825098924,
+        0.9999946491652123,
+        1.0,
+        1.000005336888012,
+        1.0003246280440867
+      ],
+      "selected_unintended_surface_pairs": {
+        "left_vs_right_legs_digits": 0,
+        "foot_vs_wings": 0,
+        "foot_vs_tail": 0,
+        "eyes_vs_bill": 0
+      },
+      "finite": true
+    }
+  ],
+  "native_export_scope": "isolated complete static visual mesh with actual texture centroid samples; no runtime skin simulation, age transition, PS4, physical optics or SOTA",
+  "reference_authored_lengths_m": {
+    "Tarsus.L": 0.05010000616312027,
+    "Tarsus.R": 0.05010000616312027,
+    "WingWrist.L": 0.16899996995925903,
+    "WingWrist.R": 0.16899999976158142,
+    "Tail": 0.06200000271201134
+  },
+  "source_ankle_root_pose_m": [
+    [
+      -0.006000000052154064,
+      0.03099999949336052,
+      0.004800000227987766
+    ],
+    [
+      -0.032999999821186066,
+      -0.03099999949336052,
+      0.004800000227987766
+    ]
+  ],
+  "native_streams": [
+    {
+      "frame": 1,
+      "count": 106728,
+      "roles": {
+        "78": 26180,
+        "77": 26340,
+        "80": 8416,
+        "79": 15344,
+        "81": 2080,
+        "84": 10496,
+        "82": 14544,
+        "83": 3328
+      },
+      "identity_sha256": "6015c098f9e87feb8087400cbd90f0170962ae23a609baadb5a1240da9b3471f",
+      "raw_sha256": "bb8381d145bf7804cccd3b2d8574bfefe7be1c6912cb59bb10d5f848b35d9354"
+    },
+    {
+      "frame": 12,
+      "count": 106728,
+      "roles": {
+        "78": 26180,
+        "77": 26340,
+        "80": 8416,
+        "79": 15344,
+        "81": 2080,
+        "84": 10496,
+        "82": 14544,
+        "83": 3328
+      },
+      "identity_sha256": "6015c098f9e87feb8087400cbd90f0170962ae23a609baadb5a1240da9b3471f",
+      "raw_sha256": "8bb94c5d15edb13517baa8e7f329ccc959112c60660cb67100cc2dffc6944bdd"
+    }
+  ],
+  "master_sha256": "6dce11788da7cbbbd77e193da250f1c78272e030a47298fa63b94714dfcc5208"
+}

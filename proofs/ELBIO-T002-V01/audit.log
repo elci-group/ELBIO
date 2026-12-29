@@ -1,0 +1,35 @@
+{
+  "path_meshes": 1400,
+  "triangles": 176188,
+  "vertices": 90894,
+  "nonmanifold_edges": 0,
+  "degenerate_triangles": 0,
+  "metric_uv_degenerate_triangles": 0,
+  "unbound_faces": 0,
+  "reference_sources": {
+    "AceCam_BR01_P6T5_2019-07-05_q3_ALS-on": {
+      "points": 13876,
+      "max_abs_diff_m": 9.488525449796725e-07,
+      "hidden": true
+    },
+    "AceCam_BR01_P6T5_2019-09-12_q3_ULS-on": {
+      "points": 37371,
+      "max_abs_diff_m": 9.488525449796725e-07,
+      "hidden": true
+    },
+    "AceCam_BR01_P6T5_2019-12-04_q3_ULS-off": {
+      "points": 70100,
+      "max_abs_diff_m": 9.488525449796725e-07,
+      "hidden": true
+    },
+    "AceCam_BR01_P6T5_2020-03-27_q2_ULS-off": {
+      "points": 76394,
+      "max_abs_diff_m": 9.488525449796725e-07,
+      "hidden": true
+    }
+  }
+}
+Blender 4.3.2
+Read blend: "/tmp/elbio-wave13/ELBIO-T002-field-maple-winter-scaffold-HOLD.blend"
+
+Blender quit

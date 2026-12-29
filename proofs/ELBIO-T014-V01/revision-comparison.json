@@ -1,0 +1,26 @@
+{
+  "ELBIO-T014-V01 | Urtica dioica | vegetative shoot cluster": {
+    "v1_triangles": 69768,
+    "v2_triangles": 69768,
+    "geometry_equal": true,
+    "native_raw_equal": true
+  },
+  "ELBIO-T014-V02 | Urtica dioica | female flowering clump": {
+    "v1_triangles": 258548,
+    "v2_triangles": 566476,
+    "geometry_equal": false,
+    "native_raw_equal": false
+  },
+  "ELBIO-T015-V01 | Phragmites australis | vegetative shoot cluste": {
+    "v1_triangles": 26796,
+    "v2_triangles": 26796,
+    "geometry_equal": true,
+    "native_raw_equal": true
+  },
+  "ELBIO-T015-V02 | Phragmites australis | late summer flowering r": {
+    "v1_triangles": 194000,
+    "v2_triangles": 329828,
+    "geometry_equal": false,
+    "native_raw_equal": false
+  }
+}

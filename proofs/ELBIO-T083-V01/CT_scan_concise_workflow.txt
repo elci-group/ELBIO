@@ -1,0 +1,10 @@
+Condensed workflow:
+Step 1: download CT slice data
+Step 2: (optionally) crop CT slice data with CT_crop.py
+Step 3: stack CT slice data into single grid image with CT_grid_stack.py
+Step 4: to generate a mesh open Scan Data Visualizer.blend and load the grid into the GeometryNodes modifier:
+	Geonodes Volumes/Scan Geometrynodes Visualizer/GeometryNodes modifier
+Step 5: alternatively for rendering load the grid into the shading nodes via the node editor at:
+	Shader volumes/Scan Shader Visualizer
+
+for more info on the scan data visualizer see: https://www.youtube.com/watch?v=uigeio5-9aI

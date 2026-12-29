@@ -1,0 +1,25 @@
+{
+  "changed_original_meshes": {
+    "03 | juvenile rectrix 05": "central rectrices extend to nominal 62mm measured reference",
+    "03 | juvenile rectrix 06": "central rectrices extend to nominal 62mm measured reference",
+    "04L | white undertail covert 1": "short white undertail coverts seated, x extent reduced 22%",
+    "04L | white undertail covert 2": "short white undertail coverts seated, x extent reduced 22%",
+    "04L | white undertail covert 3": "short white undertail coverts seated, x extent reduced 22%",
+    "04L | white undertail covert 4": "short white undertail coverts seated, x extent reduced 22%",
+    "04R | white undertail covert 1": "short white undertail coverts seated, x extent reduced 22%",
+    "04R | white undertail covert 2": "short white undertail coverts seated, x extent reduced 22%",
+    "04R | white undertail covert 3": "short white undertail coverts seated, x extent reduced 22%",
+    "04R | white undertail covert 4": "short white undertail coverts seated, x extent reduced 22%",
+    "06L | close-fitting dull eye socket": "lateral eye envelope reduced 0.85mm and thickness 22%",
+    "07L | grey-brown eye": "lateral eye envelope reduced 0.85mm and thickness 22%",
+    "08L | pupil cornea": "lateral eye envelope reduced 0.85mm and thickness 22%",
+    "06R | close-fitting dull eye socket": "lateral eye envelope reduced 0.85mm and thickness 22%",
+    "07R | grey-brown eye": "lateral eye envelope reduced 0.85mm and thickness 22%",
+    "08R | pupil cornea": "lateral eye envelope reduced 0.85mm and thickness 22%"
+  },
+  "new_mesh": "03A | coherent folded rectrix feather bundle",
+  "reason": "real reference shows continuous tapered folded tail, not separated protruding spikes; closed base envelope and inner vanes, not hidden anatomy claim",
+  "source_atlas_sha256": "dedbb0670779378c19dfdfd674039d28e0b7306eb71fdcad585bfbf1fadffb9f",
+  "texture_leg_sha256": "27fb5c8ad39a707503554a2c1277773c5b9d93531f5d385688f60e93664635b0",
+  "pose": "explicit world-lateral axis head raise/tail flick; no walking or flight qualification"
+}

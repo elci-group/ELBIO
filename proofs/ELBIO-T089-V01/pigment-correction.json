@@ -1,0 +1,252 @@
+{
+  "prior": "ELBIO-T089-V01-Small-Tortoiseshell-V2.blend",
+  "prior_sha": "fd51274257b850da38e643ca47f6449377975445542493e861b3116e2e7c1af9",
+  "scope": "Only photo/fringe Pigment changed; all geometry/UV/material roles/rig retained. sRGB byte source verified (203,128,45) corresponds loaded nonlinear normalized values. Decode exactly once.",
+  "records": {
+    "Fore.L independently trace-derived layered wing": {
+      "srgb_decoded": true,
+      "corner_count": 61128,
+      "changed_corner_count": 61122,
+      "before_sha": "a94c5076f336c75e0f35e3bdf9e5c1450b84723b67b59a52cc89d415444773a5",
+      "after_sha": "8e8e9c20bfeb30540d99347e66a9795282b4dff0be8007b85c05847657ee2dc1"
+    },
+    "Fore.R independently trace-derived layered wing": {
+      "srgb_decoded": true,
+      "corner_count": 59760,
+      "changed_corner_count": 59748,
+      "before_sha": "b8f020139c224a490ee342cbae32dd176c55f55bc2654427200864671219e4bb",
+      "after_sha": "df0629f56ae3bfe39b6a1a47a184a41f06187b57aaa8d872b4b281e9513394f3"
+    },
+    "Hind.L independently trace-derived layered wing": {
+      "srgb_decoded": true,
+      "corner_count": 70572,
+      "changed_corner_count": 70572,
+      "before_sha": "564149bcb1520420ea77e66a49b8179c2fb1e9350920de3896ad81bf7c918eab",
+      "after_sha": "5546bd626c8930a6383aefa49038ae527989d765208998b0375c68b23d6a2f0e"
+    },
+    "Hind.R independently trace-derived layered wing": {
+      "srgb_decoded": true,
+      "corner_count": 69924,
+      "changed_corner_count": 69924,
+      "before_sha": "692da19d4c759c3327ae26149b881b48d23b1b3327909f4c084a4fdd1dd12369",
+      "after_sha": "37b03795f7f6a75f7b6d32ed2de90a5cc84f68d505f82bfb7cb75cef16dbcead"
+    },
+    "Head actual projected asymmetric body profile": {
+      "srgb_decoded": true,
+      "corner_count": 1512,
+      "changed_corner_count": 1512,
+      "before_sha": "ecd520ca32d76bfa1c051c4462a1311b8775f19b4d0411e45c5c5f0aaf3fd6f7",
+      "after_sha": "a74835db5316d333c874a73e7bbf3f7bda29257e25f8c63600c888542963796c"
+    },
+    "Thorax actual projected asymmetric body profile": {
+      "srgb_decoded": true,
+      "corner_count": 2376,
+      "changed_corner_count": 2376,
+      "before_sha": "fae67110e98ac257c81a0996d6c80f908ccc364b6b810e2659d1e98e9e4a8d1a",
+      "after_sha": "8053bf72197e989659a976d2393e50dbaee08aa212515720912f44c032174595"
+    },
+    "Abdomen actual projected asymmetric body profile": {
+      "srgb_decoded": true,
+      "corner_count": 4104,
+      "changed_corner_count": 4104,
+      "before_sha": "3964e158d6dddc33012b10c3bdfe277cdb9bf7a8837b5075694be05e16eaa902",
+      "after_sha": "527c93da5b794c6d8628e25ac45bb798578bd12818372896b10b734d4fd4d660"
+    },
+    "Compound eye L": {
+      "srgb_decoded": false,
+      "corner_count": 1872,
+      "changed_corner_count": 0,
+      "before_sha": "e131f29d0593520ed32674a6589116604d807089e5c94019d48bbe829c229e71",
+      "after_sha": "e131f29d0593520ed32674a6589116604d807089e5c94019d48bbe829c229e71"
+    },
+    "Compound eye R": {
+      "srgb_decoded": false,
+      "corner_count": 1872,
+      "changed_corner_count": 0,
+      "before_sha": "e131f29d0593520ed32674a6589116604d807089e5c94019d48bbe829c229e71",
+      "after_sha": "e131f29d0593520ed32674a6589116604d807089e5c94019d48bbe829c229e71"
+    },
+    "Curved source-projected clubbed antenna L": {
+      "srgb_decoded": false,
+      "corner_count": 864,
+      "changed_corner_count": 0,
+      "before_sha": "1d8653aae1449e1890cceb1ff873cbfa447a20c8945308ed23cb669f0e604594",
+      "after_sha": "1d8653aae1449e1890cceb1ff873cbfa447a20c8945308ed23cb669f0e604594"
+    },
+    "Source-projected labial palp L": {
+      "srgb_decoded": false,
+      "corner_count": 180,
+      "changed_corner_count": 0,
+      "before_sha": "c2e8d70da2452deab68d4fa10d42df2c61e45a04ecadf1bac63c56224174e9d3",
+      "after_sha": "c2e8d70da2452deab68d4fa10d42df2c61e45a04ecadf1bac63c56224174e9d3"
+    },
+    "Curved source-projected clubbed antenna R": {
+      "srgb_decoded": false,
+      "corner_count": 864,
+      "changed_corner_count": 0,
+      "before_sha": "1d8653aae1449e1890cceb1ff873cbfa447a20c8945308ed23cb669f0e604594",
+      "after_sha": "1d8653aae1449e1890cceb1ff873cbfa447a20c8945308ed23cb669f0e604594"
+    },
+    "Source-projected labial palp R": {
+      "srgb_decoded": false,
+      "corner_count": 180,
+      "changed_corner_count": 0,
+      "before_sha": "c2e8d70da2452deab68d4fa10d42df2c61e45a04ecadf1bac63c56224174e9d3",
+      "after_sha": "c2e8d70da2452deab68d4fa10d42df2c61e45a04ecadf1bac63c56224174e9d3"
+    },
+    "Coiled proboscis under head": {
+      "srgb_decoded": false,
+      "corner_count": 1920,
+      "changed_corner_count": 0,
+      "before_sha": "c679fbbdf3490a73e8ff99e76e25d2cc7fae231839a1157623aed620b0939ee9",
+      "after_sha": "c679fbbdf3490a73e8ff99e76e25d2cc7fae231839a1157623aed620b0939ee9"
+    },
+    "Leg.Reduced.L reduced brush foreleg": {
+      "srgb_decoded": false,
+      "corner_count": 240,
+      "changed_corner_count": 0,
+      "before_sha": "248c4daed833e1419e5582d32dc680bd02f29ecf0c53626a9ae9a630488073a5",
+      "after_sha": "248c4daed833e1419e5582d32dc680bd02f29ecf0c53626a9ae9a630488073a5"
+    },
+    "Leg.Middle.L.Femur source-projected segmented cuticle": {
+      "srgb_decoded": false,
+      "corner_count": 180,
+      "changed_corner_count": 0,
+      "before_sha": "f3bbfd2e844a85852e12ac2f7c504c60182bed674825b6e7d5fef18880fa9775",
+      "after_sha": "f3bbfd2e844a85852e12ac2f7c504c60182bed674825b6e7d5fef18880fa9775"
+    },
+    "Leg.Middle.L.Tibia source-projected segmented cuticle": {
+      "srgb_decoded": false,
+      "corner_count": 180,
+      "changed_corner_count": 0,
+      "before_sha": "f3bbfd2e844a85852e12ac2f7c504c60182bed674825b6e7d5fef18880fa9775",
+      "after_sha": "f3bbfd2e844a85852e12ac2f7c504c60182bed674825b6e7d5fef18880fa9775"
+    },
+    "Leg.Middle.L.Tarsus source-projected segmented cuticle": {
+      "srgb_decoded": false,
+      "corner_count": 120,
+      "changed_corner_count": 0,
+      "before_sha": "5fad6f0511ab277da0db6bbc5f811858c6d61da970677509c51b0d9dc7def1cc",
+      "after_sha": "5fad6f0511ab277da0db6bbc5f811858c6d61da970677509c51b0d9dc7def1cc"
+    },
+    "Leg.Hind.L.Femur source-projected segmented cuticle": {
+      "srgb_decoded": false,
+      "corner_count": 180,
+      "changed_corner_count": 0,
+      "before_sha": "f3bbfd2e844a85852e12ac2f7c504c60182bed674825b6e7d5fef18880fa9775",
+      "after_sha": "f3bbfd2e844a85852e12ac2f7c504c60182bed674825b6e7d5fef18880fa9775"
+    },
+    "Leg.Hind.L.Tibia source-projected segmented cuticle": {
+      "srgb_decoded": false,
+      "corner_count": 180,
+      "changed_corner_count": 0,
+      "before_sha": "f3bbfd2e844a85852e12ac2f7c504c60182bed674825b6e7d5fef18880fa9775",
+      "after_sha": "f3bbfd2e844a85852e12ac2f7c504c60182bed674825b6e7d5fef18880fa9775"
+    },
+    "Leg.Hind.L.Tarsus source-projected segmented cuticle": {
+      "srgb_decoded": false,
+      "corner_count": 120,
+      "changed_corner_count": 0,
+      "before_sha": "5fad6f0511ab277da0db6bbc5f811858c6d61da970677509c51b0d9dc7def1cc",
+      "after_sha": "5fad6f0511ab277da0db6bbc5f811858c6d61da970677509c51b0d9dc7def1cc"
+    },
+    "Leg.Reduced.R reduced brush foreleg": {
+      "srgb_decoded": false,
+      "corner_count": 240,
+      "changed_corner_count": 0,
+      "before_sha": "248c4daed833e1419e5582d32dc680bd02f29ecf0c53626a9ae9a630488073a5",
+      "after_sha": "248c4daed833e1419e5582d32dc680bd02f29ecf0c53626a9ae9a630488073a5"
+    },
+    "Leg.Middle.R.Femur source-projected segmented cuticle": {
+      "srgb_decoded": false,
+      "corner_count": 180,
+      "changed_corner_count": 0,
+      "before_sha": "f3bbfd2e844a85852e12ac2f7c504c60182bed674825b6e7d5fef18880fa9775",
+      "after_sha": "f3bbfd2e844a85852e12ac2f7c504c60182bed674825b6e7d5fef18880fa9775"
+    },
+    "Leg.Middle.R.Tibia source-projected segmented cuticle": {
+      "srgb_decoded": false,
+      "corner_count": 180,
+      "changed_corner_count": 0,
+      "before_sha": "f3bbfd2e844a85852e12ac2f7c504c60182bed674825b6e7d5fef18880fa9775",
+      "after_sha": "f3bbfd2e844a85852e12ac2f7c504c60182bed674825b6e7d5fef18880fa9775"
+    },
+    "Leg.Middle.R.Tarsus source-projected segmented cuticle": {
+      "srgb_decoded": false,
+      "corner_count": 120,
+      "changed_corner_count": 0,
+      "before_sha": "5fad6f0511ab277da0db6bbc5f811858c6d61da970677509c51b0d9dc7def1cc",
+      "after_sha": "5fad6f0511ab277da0db6bbc5f811858c6d61da970677509c51b0d9dc7def1cc"
+    },
+    "Leg.Hind.R.Femur source-projected segmented cuticle": {
+      "srgb_decoded": false,
+      "corner_count": 180,
+      "changed_corner_count": 0,
+      "before_sha": "f3bbfd2e844a85852e12ac2f7c504c60182bed674825b6e7d5fef18880fa9775",
+      "after_sha": "f3bbfd2e844a85852e12ac2f7c504c60182bed674825b6e7d5fef18880fa9775"
+    },
+    "Leg.Hind.R.Tibia source-projected segmented cuticle": {
+      "srgb_decoded": false,
+      "corner_count": 180,
+      "changed_corner_count": 0,
+      "before_sha": "f3bbfd2e844a85852e12ac2f7c504c60182bed674825b6e7d5fef18880fa9775",
+      "after_sha": "f3bbfd2e844a85852e12ac2f7c504c60182bed674825b6e7d5fef18880fa9775"
+    },
+    "Leg.Hind.R.Tarsus source-projected segmented cuticle": {
+      "srgb_decoded": false,
+      "corner_count": 120,
+      "changed_corner_count": 0,
+      "before_sha": "5fad6f0511ab277da0db6bbc5f811858c6d61da970677509c51b0d9dc7def1cc",
+      "after_sha": "5fad6f0511ab277da0db6bbc5f811858c6d61da970677509c51b0d9dc7def1cc"
+    },
+    "Head physically rooted brown-gray scales/setae": {
+      "srgb_decoded": false,
+      "corner_count": 19800,
+      "changed_corner_count": 0,
+      "before_sha": "7e92bbe5f55c2c67e05accae9594be7c3c1c3fbfb5bc9ada6c463caecf9721ce",
+      "after_sha": "7e92bbe5f55c2c67e05accae9594be7c3c1c3fbfb5bc9ada6c463caecf9721ce"
+    },
+    "Thorax physically rooted brown-gray scales/setae": {
+      "srgb_decoded": false,
+      "corner_count": 87000,
+      "changed_corner_count": 0,
+      "before_sha": "73afd1cf54db1ae0330cbba35421241029d0c0c8e8392a2d69a9d6ce26dcf313",
+      "after_sha": "73afd1cf54db1ae0330cbba35421241029d0c0c8e8392a2d69a9d6ce26dcf313"
+    },
+    "Abdomen physically rooted brown-gray scales/setae": {
+      "srgb_decoded": false,
+      "corner_count": 42000,
+      "changed_corner_count": 0,
+      "before_sha": "09dceb068fdfecbe18862107f9176efd401bc01bf1ded13c63c40c1e49ff79d6",
+      "after_sha": "09dceb068fdfecbe18862107f9176efd401bc01bf1ded13c63c40c1e49ff79d6"
+    },
+    "Fore.L actual-contour fine scale fringe": {
+      "srgb_decoded": true,
+      "corner_count": 14220,
+      "changed_corner_count": 14220,
+      "before_sha": "0ffb6c6c34e6660f81282e88901aaed4f933fef6907ebad8262662135072935e",
+      "after_sha": "ecfe796a062f345a2cf1ec39a848eb86d52b1b69d1e76b2814e89a8de3e71e12"
+    },
+    "Fore.R actual-contour fine scale fringe": {
+      "srgb_decoded": true,
+      "corner_count": 14070,
+      "changed_corner_count": 14070,
+      "before_sha": "962e3dd0cc9b9259a8792b8147418a6f594dfb1ec3c3ddd34c014c0386904dc4",
+      "after_sha": "42636e66a15a9d7f2f2ea08a7aedba38478cfe3f1022316d5862dac5217a0fce"
+    },
+    "Hind.L actual-contour fine scale fringe": {
+      "srgb_decoded": true,
+      "corner_count": 11730,
+      "changed_corner_count": 11730,
+      "before_sha": "cf5938fec228495f86854a05e4d28157dc70bb4b67edd812003904d29ff08c20",
+      "after_sha": "1a20dc8bb76bf41d2e0de4030df0310fd658f6920ac538031330c758414eb0ab"
+    },
+    "Hind.R actual-contour fine scale fringe": {
+      "srgb_decoded": true,
+      "corner_count": 11310,
+      "changed_corner_count": 11310,
+      "before_sha": "fdf32652dac5ffa3173a76324e42a940b29739ae7fc2dae266564be591f8df37",
+      "after_sha": "315e6f2e16287149ea07cd4a7fc6ec0990bd38ed567bba9916b56a27e42976b0"
+    }
+  }
+}

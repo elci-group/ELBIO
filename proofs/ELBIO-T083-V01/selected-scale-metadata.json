@@ -1,0 +1,32 @@
+[
+  {
+    "name": "original/Folder_structure.txt",
+    "size": 1786,
+    "human_readable_size": "1.74 KiB",
+    "checksum": "e74fc09d3a43b9ee24e1485038b9b8f74cbbe97303c9508107842ab574c3dcad"
+  },
+  {
+    "name": "original/scripts/CT_grid_stack.py",
+    "size": 3645,
+    "human_readable_size": "3.56 KiB",
+    "checksum": "685ba220a3380d6d852b4bbd6821001b7ec2206fe78c99568e25d8820680ec60"
+  },
+  {
+    "name": "original/Stream 1/Honey_bee(Apis_mellifera)/CT_Scan_Raw/06e315d2-d82e-4c82-9011-ae4cbc9df291.rec.1.xml",
+    "size": 5987,
+    "human_readable_size": "5.85 KiB",
+    "checksum": "2ecfa1d5a01e5e3bc6451fc8d9b41f5d1ed0d1761eb5fbc12cc7cd19a4758096"
+  },
+  {
+    "name": "original/Stream 1/Honey_bee(Apis_mellifera)/CT_Scan_Raw/06e315d2-d82e-4c82-9011-ae4cbc9df291.vis.2.xml",
+    "size": 1290,
+    "human_readable_size": "1.26 KiB",
+    "checksum": "68f0cf7f124ebbc465db83962c7f54dc0e6176608f04f82a628c422a076099fe"
+  },
+  {
+    "name": "original/Stream 1/Honey_bee(Apis_mellifera)/CT_Scan_Raw/file info.txt",
+    "size": 66,
+    "human_readable_size": "66.0 B",
+    "checksum": "fb4f2a71230d501f89e630bc558be207895fac83cbcaa8839928c8e1d10d9d69"
+  }
+]

@@ -1,0 +1,650 @@
+[
+  {
+    "asset_ids": [
+      "ELBIO-T001-V01"
+    ],
+    "path": "models/ELBIO-T001-V01/Black-Poplar-PN001-Age9.blend",
+    "name": "Black-Poplar-PN001-Age9.blend",
+    "sha256": "b9fad870f18ba80339ad5cce8740ff126092d657727d9778eac6c30c5639d7d9",
+    "size": 2727377,
+    "license_field": "",
+    "proof_path": "proofs/ELBIO-T001-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "MIT",
+    "license_note": "Original authored ELBIO geometry/optical art. Reference photos, if any, are not relicensed or included as copied image pixels.",
+    "storage": "direct",
+    "published_path": "models/ELBIO-T001-V01/Black-Poplar-PN001-Age9.blend"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T001-V02"
+    ],
+    "path": "models/ELBIO-T001-V02/ELBIO-T001-Age45-V04.blend",
+    "name": "ELBIO-T001-Age45-V04.blend",
+    "sha256": "52eae52e7e7340a913bc05db7f1d03de287a5d5ed203d5a1f8f7800ec826e881",
+    "size": 36239604,
+    "license_field": "",
+    "proof_path": "proofs/ELBIO-T001-V02",
+    "status": "candidate/HOLD",
+    "distribution_license": "MIT",
+    "license_note": "Original authored ELBIO geometry/optical art. Reference photos, if any, are not relicensed or included as copied image pixels.",
+    "storage": "split-exact",
+    "parts": [
+      {
+        "path": "models/ELBIO-T001-V02/ELBIO-T001-Age45-V04.blend.parts/part-000.bin",
+        "size": 10000000,
+        "sha256": "c06a2a235e29acf6bcd1ac4d3e2961e572d1bd687448ff4583cc2d708ff95a1f"
+      },
+      {
+        "path": "models/ELBIO-T001-V02/ELBIO-T001-Age45-V04.blend.parts/part-001.bin",
+        "size": 10000000,
+        "sha256": "bff8f71e45b0a1cf3739a547a694c72e60fd4ca2d9c582b16de868f1f05dd9cd"
+      },
+      {
+        "path": "models/ELBIO-T001-V02/ELBIO-T001-Age45-V04.blend.parts/part-002.bin",
+        "size": 10000000,
+        "sha256": "e1d2b982d066d237bb22f19208be712cd1e3041089d14e433f897240942cf0c7"
+      },
+      {
+        "path": "models/ELBIO-T001-V02/ELBIO-T001-Age45-V04.blend.parts/part-003.bin",
+        "size": 6239604,
+        "sha256": "2ff8180eba10952e83e11bcc8aae879d3bde9cb1a30b41485d6d7f5aeb025f10"
+      }
+    ],
+    "published_path": "models/ELBIO-T001-V02/ELBIO-T001-Age45-V04.blend.parts"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T002-V01"
+    ],
+    "path": "models/ELBIO-T002-V01/ELBIO-T002-field-maple-winter-scaffold-HOLD.blend",
+    "name": "ELBIO-T002-field-maple-winter-scaffold-HOLD.blend",
+    "sha256": "43343280a24cc3b6877473b8d6702c6fea06b7ab405e4bde51fc9446f4299bfa",
+    "size": 19299576,
+    "license_field": "CC BY-SA 4.0: Weiser et al. 2022 PANGAEA.942856; separately licensed derivative",
+    "proof_path": "proofs/ELBIO-T002-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "CC-BY-SA-4.0",
+    "license_note": "Field maple source scan-derived art: Weiser et al., PANGAEA.942856, derivative retains CC BY-SA 4.0.",
+    "storage": "split-exact",
+    "parts": [
+      {
+        "path": "models/ELBIO-T002-V01/ELBIO-T002-field-maple-winter-scaffold-HOLD.blend.parts/part-000.bin",
+        "size": 10000000,
+        "sha256": "0c9d4fa7b953e6e7f69a0e853d852ac0016c8ca8171435e292854beb3b38a2af"
+      },
+      {
+        "path": "models/ELBIO-T002-V01/ELBIO-T002-field-maple-winter-scaffold-HOLD.blend.parts/part-001.bin",
+        "size": 9299576,
+        "sha256": "da0450541944b93d8e42dd33cd1a24b4a636cfdc0b6f64661acd77fb71e4942c"
+      }
+    ],
+    "published_path": "models/ELBIO-T002-V01/ELBIO-T002-field-maple-winter-scaffold-HOLD.blend.parts"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T008-V01"
+    ],
+    "path": "models/ELBIO-T008-V01/ELBIO-T008-V01-r2.blend",
+    "name": "ELBIO-T008-V01-r2.blend",
+    "sha256": "101aac04b0aced1f0704e93105db5aa4cdfefff0a26159197b241ef8305df516",
+    "size": 7752390,
+    "license_field": "",
+    "proof_path": "proofs/ELBIO-T008-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "MIT",
+    "license_note": "Original authored ELBIO geometry/optical art. Reference photos, if any, are not relicensed or included as copied image pixels.",
+    "storage": "direct",
+    "published_path": "models/ELBIO-T008-V01/ELBIO-T008-V01-r2.blend"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T008-V02"
+    ],
+    "path": "models/ELBIO-T008-V02/ELBIO-T008-V02-compact.blend",
+    "name": "ELBIO-T008-V02-compact.blend",
+    "sha256": "3a7af03b53710010e8888bed01fdaa277f6428a887394ac3e2f6cca46c40cac2",
+    "size": 75253542,
+    "license_field": "",
+    "proof_path": "proofs/ELBIO-T008-V02",
+    "status": "candidate/HOLD",
+    "distribution_license": "MIT",
+    "license_note": "Original authored ELBIO geometry/optical art. Reference photos, if any, are not relicensed or included as copied image pixels.",
+    "storage": "split-exact",
+    "parts": [
+      {
+        "path": "models/ELBIO-T008-V02/ELBIO-T008-V02-compact.blend.parts/part-000.bin",
+        "size": 10000000,
+        "sha256": "8e1c353ad58ad93d1015bb0a3d76203c6f11c9cc94d92deaf95be1d57fffe9b9"
+      },
+      {
+        "path": "models/ELBIO-T008-V02/ELBIO-T008-V02-compact.blend.parts/part-001.bin",
+        "size": 10000000,
+        "sha256": "e37a4c3469141fbb517f5c4690f228a7a53c06a1463427a5be6796db695d55ff"
+      },
+      {
+        "path": "models/ELBIO-T008-V02/ELBIO-T008-V02-compact.blend.parts/part-002.bin",
+        "size": 10000000,
+        "sha256": "e577b930cab9eca04e6f0276f576c26f990bceeb576e004ea9824213151f8f90"
+      },
+      {
+        "path": "models/ELBIO-T008-V02/ELBIO-T008-V02-compact.blend.parts/part-003.bin",
+        "size": 10000000,
+        "sha256": "803bcd297aae6fbe0fb0f2bd4ab06bfeaea736ef95739e2afac7096b2bf0b55b"
+      },
+      {
+        "path": "models/ELBIO-T008-V02/ELBIO-T008-V02-compact.blend.parts/part-004.bin",
+        "size": 10000000,
+        "sha256": "28cad10950e832ded2644432599bc2b2d1fb77db774fb7544def2513715ec4b7"
+      },
+      {
+        "path": "models/ELBIO-T008-V02/ELBIO-T008-V02-compact.blend.parts/part-005.bin",
+        "size": 10000000,
+        "sha256": "736d64cee6925532dcc01bb9d81439a5eff24e56f9b12a57cae28a28d00855c0"
+      },
+      {
+        "path": "models/ELBIO-T008-V02/ELBIO-T008-V02-compact.blend.parts/part-006.bin",
+        "size": 10000000,
+        "sha256": "6cf57db8a7113a6cd8e93247294550ac296094f0ee6075c9058041bd3509bfb5"
+      },
+      {
+        "path": "models/ELBIO-T008-V02/ELBIO-T008-V02-compact.blend.parts/part-007.bin",
+        "size": 5253542,
+        "sha256": "fe6448c901995f301664e8a046098785c86d91741a7768000729b23bcd7aab34"
+      }
+    ],
+    "published_path": "models/ELBIO-T008-V02/ELBIO-T008-V02-compact.blend.parts"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T013-V01"
+    ],
+    "path": "models/ELBIO-T013-V01/ELBIO-T013-V01.blend",
+    "name": "ELBIO-T013-V01.blend",
+    "sha256": "20bca4dbf6c31c8e987f7d15ac42b1545343b8f7e31f9dd9ce2c437abecc1188",
+    "size": 4994077,
+    "license_field": "original authored study; visual references PD Sturm 1796, Show_ryu CC BY-SA 3.0 and Cornell CC BY 2.0; reference pixels not distributed",
+    "proof_path": "proofs/ELBIO-T013-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "MIT",
+    "license_note": "Original authored ELBIO geometry/optical art. Reference photos, if any, are not relicensed or included as copied image pixels.",
+    "storage": "direct",
+    "published_path": "models/ELBIO-T013-V01/ELBIO-T013-V01.blend"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T014-V01",
+      "ELBIO-T015-V01",
+      "ELBIO-T015-V02"
+    ],
+    "path": "models/ELBIO-T014-V01/ELBIO-Wetland-T014-T015-4-Stages-V2.blend",
+    "name": "ELBIO-Wetland-T014-T015-4-Stages-V2.blend",
+    "sha256": "f822689b0e733dd675ac3cea7c40a31b330eed039aa07be654dc952554a7b2a1",
+    "size": 30748656,
+    "license_field": "",
+    "proof_path": "proofs/ELBIO-T014-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "MIT",
+    "license_note": "Original authored ELBIO geometry/optical art. Reference photos, if any, are not relicensed or included as copied image pixels.",
+    "storage": "split-exact",
+    "parts": [
+      {
+        "path": "models/ELBIO-T014-V01/ELBIO-Wetland-T014-T015-4-Stages-V2.blend.parts/part-000.bin",
+        "size": 10000000,
+        "sha256": "83b9400d65894204ca07d1dcda960da8116b336f226a012a54ef6244e27ad03e"
+      },
+      {
+        "path": "models/ELBIO-T014-V01/ELBIO-Wetland-T014-T015-4-Stages-V2.blend.parts/part-001.bin",
+        "size": 10000000,
+        "sha256": "acb186f6582ed192dd0f9c54b74d08274542585e52e4c3ac0e3b6ed2885160cf"
+      },
+      {
+        "path": "models/ELBIO-T014-V01/ELBIO-Wetland-T014-T015-4-Stages-V2.blend.parts/part-002.bin",
+        "size": 10000000,
+        "sha256": "7c893e311be0aedd62c5daae5f5f61830936e28954c557b593c7672130d3579b"
+      },
+      {
+        "path": "models/ELBIO-T014-V01/ELBIO-Wetland-T014-T015-4-Stages-V2.blend.parts/part-003.bin",
+        "size": 748656,
+        "sha256": "3041567af6a63f34f36d2cfc9462579164c6ed67565c57a21b6d0ce1d8bb56ba"
+      }
+    ],
+    "published_path": "models/ELBIO-T014-V01/ELBIO-Wetland-T014-T015-4-Stages-V2.blend.parts"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T014-V02"
+    ],
+    "path": "models/ELBIO-T014-V02/ELBIO-T014-V02.blend",
+    "name": "ELBIO-T014-V02.blend",
+    "sha256": "ed1260d89412abff27bf7a9cf8b5f54a674437e58459768c9b0e6975260324b0",
+    "size": 4620181,
+    "license_field": "Original morphology study from PD Thom\u00e9 1885 and Robert Flogaus-Faust 2012 CC BY 4.0 reference; no source pixels distributed",
+    "proof_path": "proofs/ELBIO-T014-V02",
+    "status": "candidate/HOLD",
+    "distribution_license": "MIT",
+    "license_note": "Original authored ELBIO geometry/optical art. Reference photos, if any, are not relicensed or included as copied image pixels.",
+    "storage": "direct",
+    "published_path": "models/ELBIO-T014-V02/ELBIO-T014-V02.blend"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T016-V01"
+    ],
+    "path": "models/ELBIO-T016-V01/ELBIO-T016-V01.blend",
+    "name": "ELBIO-T016-V01.blend",
+    "sha256": "45b7a7a787bb7e942a65917a00d61f146b9b820258129f9b97273e5c56415cc1",
+    "size": 7281343,
+    "license_field": "Original morphology study from PD Sturm and Krzysztof Ziarnek Kenraiz CC BY-SA 4.0 reference; no reference pixels distributed",
+    "proof_path": "proofs/ELBIO-T016-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "MIT",
+    "license_note": "Original authored ELBIO geometry/optical art. Reference photos, if any, are not relicensed or included as copied image pixels.",
+    "storage": "direct",
+    "published_path": "models/ELBIO-T016-V01/ELBIO-T016-V01.blend"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T017-V01"
+    ],
+    "path": "models/ELBIO-T017-V01/ELBIO-T017-V01.blend",
+    "name": "ELBIO-T017-V01.blend",
+    "sha256": "dc272331688c907644512343af7725b6be892c356bd0c6a3b2a4360eaed3638d",
+    "size": 1091565,
+    "license_field": "Original morphology study; CC0 AnRo0002 2015 and 2017 photographs inspected, no source pixels distributed",
+    "proof_path": "proofs/ELBIO-T017-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "MIT",
+    "license_note": "Original authored ELBIO geometry/optical art. Reference photos, if any, are not relicensed or included as copied image pixels.",
+    "storage": "direct",
+    "published_path": "models/ELBIO-T017-V01/ELBIO-T017-V01.blend"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T019-V01"
+    ],
+    "path": "models/ELBIO-T019-V01/ELBIO-T019-V01.blend",
+    "name": "ELBIO-T019-V01.blend",
+    "sha256": "ca6272dfc57d8414b256eee6c1c1895371e6be2078e5004aa6a249d456591a28",
+    "size": 5136880,
+    "license_field": "Original morphology study; Sten Porse CC BY-SA3.0; Stefan.lefnaer CC BY-SA4.0 references inspected, no source pixels distributed",
+    "proof_path": "proofs/ELBIO-T019-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "MIT",
+    "license_note": "Original authored ELBIO geometry/optical art. Reference photos, if any, are not relicensed or included as copied image pixels.",
+    "storage": "direct",
+    "published_path": "models/ELBIO-T019-V01/ELBIO-T019-V01.blend"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T025-V01",
+      "ELBIO-T025-V03",
+      "ELBIO-T029-V01",
+      "ELBIO-T029-V03",
+      "ELBIO-T030-V01",
+      "ELBIO-T030-V03"
+    ],
+    "path": "models/ELBIO-T025-V01/East-London-Herbaceous-003x3.blend",
+    "name": "East-London-Herbaceous-003x3.blend",
+    "sha256": "b5bc4dabe4abbd29a34953e0f4f1cb1d1a58fc64155a195c7390d96545533d58",
+    "size": 2810263,
+    "license_field": "",
+    "proof_path": "proofs/ELBIO-T025-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "MIT",
+    "license_note": "Original authored ELBIO geometry/optical art. Reference photos, if any, are not relicensed or included as copied image pixels.",
+    "storage": "direct",
+    "published_path": "models/ELBIO-T025-V01/East-London-Herbaceous-003x3.blend"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T025-V02",
+      "ELBIO-T029-V02",
+      "ELBIO-T030-V02"
+    ],
+    "path": "models/ELBIO-T025-V02/East-London-Herbaceous-003x3-V2.blend",
+    "name": "East-London-Herbaceous-003x3-V2.blend",
+    "sha256": "4e155d16b2180cc04da5d3135563ebdeb91c8ff63defd7f49c90803ea9511846",
+    "size": 17076359,
+    "license_field": "",
+    "proof_path": "proofs/ELBIO-T025-V02",
+    "status": "candidate/HOLD",
+    "distribution_license": "MIT",
+    "license_note": "Original authored ELBIO geometry/optical art. Reference photos, if any, are not relicensed or included as copied image pixels.",
+    "storage": "split-exact",
+    "parts": [
+      {
+        "path": "models/ELBIO-T025-V02/East-London-Herbaceous-003x3-V2.blend.parts/part-000.bin",
+        "size": 10000000,
+        "sha256": "586231709773f63ae228a5e94ba6348d7c92f7bc47f6b14104e15f8df41c5d36"
+      },
+      {
+        "path": "models/ELBIO-T025-V02/East-London-Herbaceous-003x3-V2.blend.parts/part-001.bin",
+        "size": 7076359,
+        "sha256": "a681f30c89aebe5c60c7bec77b9089db38edfc2e1778868b9581df7072989a23"
+      }
+    ],
+    "published_path": "models/ELBIO-T025-V02/East-London-Herbaceous-003x3-V2.blend.parts"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T026-V01"
+    ],
+    "path": "models/ELBIO-T026-V01/ELBIO-T026-V01.blend",
+    "name": "ELBIO-T026-V01.blend",
+    "sha256": "4c9bfa613648c10bbf71f3ea28e86a4cd5d361cc5316b5f57827ce39c03dff79",
+    "size": 3416876,
+    "license_field": "Original authored mesh; visual reference only (Thomas Moore 1857 public domain; Ben Mitchell CC BY 4.0; no reference image redistributed)",
+    "proof_path": "proofs/ELBIO-T026-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "MIT",
+    "license_note": "Original authored ELBIO geometry/optical art. Reference photos, if any, are not relicensed or included as copied image pixels.",
+    "storage": "direct",
+    "published_path": "models/ELBIO-T026-V01/ELBIO-T026-V01.blend"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T027-V01"
+    ],
+    "path": "models/ELBIO-T027-V01/ELBIO-T027-V01.blend",
+    "name": "ELBIO-T027-V01.blend",
+    "sha256": "91861b21eac6260e4b39be8541173d5fcb0fddf6c16631325f6ffffb01988921",
+    "size": 2373719,
+    "license_field": "Original authored mesh; reference only (Show_ryu PD, W.carter CC0, Stefan.lefnaer CC BY-SA 4.0; no source image pixels redistributed or applied as texture)",
+    "proof_path": "proofs/ELBIO-T027-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "MIT",
+    "license_note": "Original authored ELBIO geometry/optical art. Reference photos, if any, are not relicensed or included as copied image pixels.",
+    "storage": "direct",
+    "published_path": "models/ELBIO-T027-V01/ELBIO-T027-V01.blend"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T028-V01"
+    ],
+    "path": "models/ELBIO-T028-V01/ELBIO-T028-V01.blend",
+    "name": "ELBIO-T028-V01.blend",
+    "sha256": "0b6466a0af21b4c29b1ef454932ce72c2ccf69454932be1c3f24550425c25411",
+    "size": 941510,
+    "license_field": "Original authored geometry; reference only (University of Washington FMIB public domain and Christian Fischer CC BY-SA3.0; no source photo pixels redistributed or texture copied)",
+    "proof_path": "proofs/ELBIO-T028-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "MIT",
+    "license_note": "Original authored ELBIO geometry/optical art. Reference photos, if any, are not relicensed or included as copied image pixels.",
+    "storage": "direct",
+    "published_path": "models/ELBIO-T028-V01/ELBIO-T028-V01.blend"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T032-V01"
+    ],
+    "path": "models/ELBIO-T032-V01/Adult-Moorhen.blend",
+    "name": "Adult-Moorhen.blend",
+    "sha256": "99d3ae6ef1825c3d950b8487f5b061e57e3d7cf25c91b4103dd632d5b440e570",
+    "size": 1260729,
+    "license_field": "",
+    "proof_path": "proofs/ELBIO-T032-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "MIT",
+    "license_note": "Original authored ELBIO geometry/optical art. Reference photos, if any, are not relicensed or included as copied image pixels.",
+    "storage": "direct",
+    "published_path": "models/ELBIO-T032-V01/Adult-Moorhen.blend"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T032-V02"
+    ],
+    "path": "models/ELBIO-T032-V02/ELBIO-T032-V02-Juvenile-Moorhen-final.blend",
+    "name": "ELBIO-T032-V02-Juvenile-Moorhen-final.blend",
+    "sha256": "6dce11788da7cbbbd77e193da250f1c78272e030a47298fa63b94714dfcc5208",
+    "size": 3046184,
+    "license_field": "Art and derivatives CC BY-SA 4.0; source photograph Francis C. Franklin, Young moorhen, 21 Sep 2014; source/atlas changes in archive",
+    "proof_path": "proofs/ELBIO-T032-V02",
+    "status": "candidate/HOLD",
+    "distribution_license": "CC-BY-SA-4.0",
+    "license_note": "Francis C. Franklin juvenile moorhen reference and derivative visual art; preserve CC BY-SA 4.0.",
+    "storage": "direct",
+    "published_path": "models/ELBIO-T032-V02/ELBIO-T032-V02-Juvenile-Moorhen-final.blend"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T034-V01"
+    ],
+    "path": "models/ELBIO-T034-V01/ELBIO-T034-V01-Mallard-HOLD.blend",
+    "name": "ELBIO-T034-V01-Mallard-HOLD.blend",
+    "sha256": "7574dd1fbf0ca9259ff7c9909cad060ea5ec90382cf79e40b4378607e9dd551a",
+    "size": 3067248,
+    "license_field": "CC BY 4.0: EvieMarie (Yvonne DeBandi); exact archived donor",
+    "proof_path": "proofs/ELBIO-T034-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "CC-BY-4.0",
+    "license_note": "EvieMarie (Yvonne DeBandi) mallard donor; preserve CC BY 4.0 attribution.",
+    "storage": "direct",
+    "published_path": "models/ELBIO-T034-V01/ELBIO-T034-V01-Mallard-HOLD.blend"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T047-V01"
+    ],
+    "path": "models/ELBIO-T047-V01/ELBIO-T047-V01-Robin.blend",
+    "name": "ELBIO-T047-V01-Robin.blend",
+    "sha256": "e89ab8910cb43e6149979dc90d3db61be0624f84d5d9b28c02569c31d5904b2f",
+    "size": 6463662,
+    "license_field": "SDPM Esare, High-Per Realistic Europen Robin, CC BY 4.0; exact public Objaverse snapshot, changes documented.",
+    "proof_path": "proofs/ELBIO-T047-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "CC-BY-4.0",
+    "license_note": "SDPM Esare robin donor; preserve CC BY 4.0 attribution and change notice.",
+    "storage": "direct",
+    "published_path": "models/ELBIO-T047-V01/ELBIO-T047-V01-Robin.blend"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T061-V01"
+    ],
+    "path": "models/ELBIO-T061-V01/ELBIO-T061-V01-RedFox-V2.blend",
+    "name": "ELBIO-T061-V01-RedFox-V2.blend",
+    "sha256": "8d56239fa1102969539dc05eb74d51ca69a885a094597dc5c47f1d55370cb6e8",
+    "size": 8889883,
+    "license_field": "Alexei Ostapenko, Fox, CC BY 4.0. Original public Objaverse snapshot exact; adapted under same licence, credits and change notice retained.",
+    "proof_path": "proofs/ELBIO-T061-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "CC-BY-4.0",
+    "license_note": "Alexei Ostapenko fox donor; preserve CC BY 4.0 attribution and change notice.",
+    "storage": "direct",
+    "published_path": "models/ELBIO-T061-V01/ELBIO-T061-V01-RedFox-V2.blend"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T073-V01"
+    ],
+    "path": "models/ELBIO-T073-V01/EL-AMP-001-Bufo-bufo-adult.blend",
+    "name": "EL-AMP-001-Bufo-bufo-adult.blend",
+    "sha256": "da53f586d82d92936bf9d11c43c11e773b9cd91b097569ded6011e2ca05ec7cb",
+    "size": 1327339,
+    "license_field": "",
+    "proof_path": "proofs/ELBIO-T073-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "CC0-1.0 + MIT original additions",
+    "license_note": "Mint CC0 model and embedded source maps; original ELBIO modifications only MIT as applicable.",
+    "storage": "direct",
+    "published_path": "models/ELBIO-T073-V01/EL-AMP-001-Bufo-bufo-adult.blend"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T080-V01"
+    ],
+    "path": "models/ELBIO-T080-V01/T080-V01-final.blend",
+    "name": "T080-V01-final.blend",
+    "sha256": "5fb5eb2c8d404996e3011e7c7c456b3d911d6ca564c865490b3d803053b903d2",
+    "size": 17331564,
+    "license_field": "",
+    "proof_path": "proofs/ELBIO-T080-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "CC-BY-4.0 source / CC0 current original",
+    "license_note": "ffish.asia / floraZia.com (Yuichi Kano), specimen QUYK-11928; archived GLB CC BY4, original profile CC0, preserve attribution.",
+    "storage": "split-exact",
+    "parts": [
+      {
+        "path": "models/ELBIO-T080-V01/T080-V01-final.blend.parts/part-000.bin",
+        "size": 10000000,
+        "sha256": "b0c9e82a77ee5dbd1e4569e870dfbd0708ace443a09864b1e68a0c2906caa726"
+      },
+      {
+        "path": "models/ELBIO-T080-V01/T080-V01-final.blend.parts/part-001.bin",
+        "size": 7331564,
+        "sha256": "2359151a8b28d2d7926caec0e9ee1fadc561921430d7daaea55a1deaabecc65c"
+      }
+    ],
+    "published_path": "models/ELBIO-T080-V01/T080-V01-final.blend.parts"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T080-V02"
+    ],
+    "path": "models/ELBIO-T080-V02/T080-V02-final.blend",
+    "name": "T080-V02-final.blend",
+    "sha256": "b644a01d237723baa90e315df470899476286f3f25c2c1893ed91ba61a3764bd",
+    "size": 18941389,
+    "license_field": "",
+    "proof_path": "proofs/ELBIO-T080-V02",
+    "status": "candidate/HOLD",
+    "distribution_license": "CC-BY-4.0 source / CC0 current original",
+    "license_note": "ffish.asia / floraZia.com (Yuichi Kano), specimen QUYK-11541; archived GLB CC BY4, original profile CC0, preserve attribution.",
+    "storage": "split-exact",
+    "parts": [
+      {
+        "path": "models/ELBIO-T080-V02/T080-V02-final.blend.parts/part-000.bin",
+        "size": 10000000,
+        "sha256": "3f89274945f2632ac82f5869230d5e422a892cb0ecfa2e62ae484fc1cc347fc7"
+      },
+      {
+        "path": "models/ELBIO-T080-V02/T080-V02-final.blend.parts/part-001.bin",
+        "size": 8941389,
+        "sha256": "f2a938df35fcd71dfafcbf54e3c25f6f0f6ea3d826c02eafc6afef2c399728c8"
+      }
+    ],
+    "published_path": "models/ELBIO-T080-V02/T080-V02-final.blend.parts"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T083-V01"
+    ],
+    "path": "models/ELBIO-T083-V01/ELBIO-T083-V01-Honeybee-CT-Candidate-V2.blend",
+    "name": "ELBIO-T083-V01-Honeybee-CT-Candidate-V2.blend",
+    "sha256": "b93c415e1b3e2493598db00ef3accfb5398c2308f598ee6e8e861aa0624b1ed5",
+    "size": 20334348,
+    "license_field": "ETAIN scientific source and derivative CC BY 4.0, Felipe Oliveira Ribas et al. Utrecht University, DOI10.24416/UU01-VAOS2I; optical references separate PD/CC BY2/CC BY4; see archive credits.",
+    "proof_path": "proofs/ELBIO-T083-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "CC-BY-4.0",
+    "license_note": "ETAIN insect models / Felipe Oliveira Ribas et al., Utrecht University, DOI 10.24416/UU01-VAOS2I; source and derivative CC BY4.",
+    "storage": "split-exact",
+    "parts": [
+      {
+        "path": "models/ELBIO-T083-V01/ELBIO-T083-V01-Honeybee-CT-Candidate-V2.blend.parts/part-000.bin",
+        "size": 10000000,
+        "sha256": "85efe035ddc592d633a2e7fcf09f0c1f69053e33b6ac15f7a05b82677ae4e2f3"
+      },
+      {
+        "path": "models/ELBIO-T083-V01/ELBIO-T083-V01-Honeybee-CT-Candidate-V2.blend.parts/part-001.bin",
+        "size": 10000000,
+        "sha256": "78e14344a3248537617bd0721c4395ee8feafae801319c74db5af270f6698e61"
+      },
+      {
+        "path": "models/ELBIO-T083-V01/ELBIO-T083-V01-Honeybee-CT-Candidate-V2.blend.parts/part-002.bin",
+        "size": 334348,
+        "sha256": "f99e58f0b4219514f33413ae019971e224d324b4253fe57698db31816870a94f"
+      }
+    ],
+    "published_path": "models/ELBIO-T083-V01/ELBIO-T083-V01-Honeybee-CT-Candidate-V2.blend.parts"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T086-V01"
+    ],
+    "path": "models/ELBIO-T086-V01/ELBIO-T086-V01-Chaser.blend",
+    "name": "ELBIO-T086-V01-Chaser.blend",
+    "sha256": "9e172a3fea31530a0b7fc9b6973221a6641276cf25d21c42c1efdaaf1ef26c6d",
+    "size": 9026354,
+    "license_field": "",
+    "proof_path": "proofs/ELBIO-T086-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "CC-BY-SA-4.0",
+    "license_note": "Source photograph-derived wing/body art; attribution and share-alike preserved in retained model proof.",
+    "storage": "direct",
+    "published_path": "models/ELBIO-T086-V01/ELBIO-T086-V01-Chaser.blend"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T088-V01"
+    ],
+    "path": "models/ELBIO-T088-V01/ELBIO-T088-V01-Peacock.blend",
+    "name": "ELBIO-T088-V01-Peacock.blend",
+    "sha256": "5e37ca5e137b709a6c4ff0e669a285539e72bc90118b3a363907aefde053ed91",
+    "size": 10638476,
+    "license_field": "",
+    "proof_path": "proofs/ELBIO-T088-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "CC-BY-SA-4.0",
+    "license_note": "Didier Descouens, Mus\u00e9um de Toulouse; source-derived wing/texture art.",
+    "storage": "split-exact",
+    "parts": [
+      {
+        "path": "models/ELBIO-T088-V01/ELBIO-T088-V01-Peacock.blend.parts/part-000.bin",
+        "size": 10000000,
+        "sha256": "9fa4bd080d12179e188d06a7956820212f96532014d0bb31d85e1c583c5f5e60"
+      },
+      {
+        "path": "models/ELBIO-T088-V01/ELBIO-T088-V01-Peacock.blend.parts/part-001.bin",
+        "size": 638476,
+        "sha256": "40ee1c57df288e832cc67b76c601f58384da5b9ea77ee81782f0e770c2f010ce"
+      }
+    ],
+    "published_path": "models/ELBIO-T088-V01/ELBIO-T088-V01-Peacock.blend.parts"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T089-V01"
+    ],
+    "path": "models/ELBIO-T089-V01/ELBIO-T089-V01-Small-Tortoiseshell-V3.blend",
+    "name": "ELBIO-T089-V01-Small-Tortoiseshell-V3.blend",
+    "sha256": "1289035e066b6945ebdef82bb1a91fd4f77b168b99ee07b404828b2394691bbd",
+    "size": 10568665,
+    "license_field": "Didier Descouens, Mus\u00e9um de Toulouse, paired museum specimen dorsal/ventral photos and derivative art CC BY-SA4.0; original credits and exact changes retained.",
+    "proof_path": "proofs/ELBIO-T089-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "CC-BY-SA-4.0",
+    "license_note": "Didier Descouens, Mus\u00e9um de Toulouse; source-derived wing/texture art.",
+    "storage": "split-exact",
+    "parts": [
+      {
+        "path": "models/ELBIO-T089-V01/ELBIO-T089-V01-Small-Tortoiseshell-V3.blend.parts/part-000.bin",
+        "size": 10000000,
+        "sha256": "3f026c8ed2f84c7bfd35eb7d4b20c005d4f455acf5b6fe32d77310c91a89497e"
+      },
+      {
+        "path": "models/ELBIO-T089-V01/ELBIO-T089-V01-Small-Tortoiseshell-V3.blend.parts/part-001.bin",
+        "size": 568665,
+        "sha256": "9c0502f3ed02b114322f9c0cdce38b34e4a6901f9e75f69c68d422d846c35ae7"
+      }
+    ],
+    "published_path": "models/ELBIO-T089-V01/ELBIO-T089-V01-Small-Tortoiseshell-V3.blend.parts"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T092-V01"
+    ],
+    "path": "models/ELBIO-T092-V01/ELBIO-T092-V01-Red-Admiral.blend",
+    "name": "ELBIO-T092-V01-Red-Admiral.blend",
+    "sha256": "d6b36f82000f6285ffac9869d994b82907db1bcf9e3838eb2b0bb6d6260be002",
+    "size": 1841563,
+    "license_field": "Didier Descouens, Mus\u00e9um de Toulouse, paired museum specimen photos and derivative art CC BY-SA4.0; exact credits and changes retained.",
+    "proof_path": "proofs/ELBIO-T092-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "CC-BY-SA-4.0",
+    "license_note": "Didier Descouens, Mus\u00e9um de Toulouse; source-derived wing/texture art.",
+    "storage": "direct",
+    "published_path": "models/ELBIO-T092-V01/ELBIO-T092-V01-Red-Admiral.blend"
+  }
+]

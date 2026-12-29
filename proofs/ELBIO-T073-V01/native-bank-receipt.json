@@ -1,0 +1,19 @@
+{
+  "source_sha256": "68baf78004630adc97ba1f17be135807938c550b842f70d6d3a4f4c655ae6a39",
+  "isolated_bank_sha256": "aa6bced48d9aa357cbe3b27c3d428fda6b475cf9a8ea3395f01a49b770574683",
+  "pages": {
+    "73": {
+      "name": "Illustrative dry toad epidermis",
+      "proxy_roughness": 0.8,
+      "sha256": "3cb848ee8322cb3e4fe1c56754b9f3deb256af2dfcad0ed5d245ac6d4180eca4"
+    },
+    "76": {
+      "name": "Illustrative moist cornea",
+      "proxy_roughness": 0.15,
+      "sha256": "75c4f30c2b59afe62b2675a42fec0d70fac4d664298a1b1174d86db85dce91be"
+    }
+  },
+  "all_other_pages_exact": true,
+  "not_measured_materials": true,
+  "production_unchanged": true
+}

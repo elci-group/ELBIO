@@ -1,0 +1,20 @@
+c272635069b49c668e42abc9446296d094c2388e382f63c2583482777d8dd771  fern.tri
+TEEF TexMat v1: on (75 cooked pages, 1703832 bytes resident)
+Luminar=0 triangles=195168 submitted=192898 visible=27847 changed=0 samples=0 ms=177.30
+role[71]=0 role[72]=0 role[73]=0 role[74]=0 role[75]=0 role[76]=0 role[77]=0 
+Luminar=1 triangles=195168 submitted=192898 visible=27847 changed=10351 samples=52398 ms=210.96
+role[71]=5177 role[72]=3301 role[73]=31884 role[74]=8826 role[75]=1962 role[76]=1043 role[77]=205 
+6537367fdb0952ef9d7e3e5862eed2f8d0f3af3b407afc80e97108f419c99473  final0/off.ppm
+db3dfa75fba0041f11d0e5adf1bc55a6607886fa1f657d58026db22da9b19ed9  final0/on.ppm
+6537367fdb0952ef9d7e3e5862eed2f8d0f3af3b407afc80e97108f419c99473  final0repeat/off.ppm
+db3dfa75fba0041f11d0e5adf1bc55a6607886fa1f657d58026db22da9b19ed9  final0repeat/on.ppm
+TEEF TexMat v1: on (75 cooked pages, 1703832 bytes resident)
+Luminar=0 triangles=195168 submitted=163129 visible=168841 changed=0 samples=0 ms=198.37
+role[71]=0 role[72]=0 role[73]=0 role[74]=0 role[75]=0 role[76]=0 role[77]=0 
+Luminar=1 triangles=195168 submitted=163129 visible=168841 changed=24321 samples=405414 ms=78.97
+role[71]=31787 role[72]=17766 role[73]=183074 role[74]=160940 role[75]=7762 role[76]=2816 role[77]=1269 
+8de20fc34aeb3bf8e5f1641317114d88035f8a6d81de0a92b72d37510442fe44  final1/off.ppm
+f64ffdaba1bd4bab88cc2b5bc9daa384e9f8c5ab3d403f8d51657d009d825eb6  final1/on.ppm
+8de20fc34aeb3bf8e5f1641317114d88035f8a6d81de0a92b72d37510442fe44  final1repeat/off.ppm
+f64ffdaba1bd4bab88cc2b5bc9daa384e9f8c5ab3d403f8d51657d009d825eb6  final1repeat/on.ppm
+bad exit=134

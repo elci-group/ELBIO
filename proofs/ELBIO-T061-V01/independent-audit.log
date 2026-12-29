@@ -1,0 +1,270 @@
+09:03:25 | INFO: Data are loaded, start creating Blender stuff
+09:03:25 | INFO: Blender create Mesh node SK_Fox.001_M_Fox_0
+09:03:25 | INFO: Blender create Mesh node SK_Fox.001_M_FoxFur_0
+09:03:26 | INFO: glTF import finished in 1.39s
+{
+  "source_glb_sha256": "30ce08713a81aef6f7974943e93b33fe2150bee4754ee4ece658e263fb9a6833",
+  "master_sha256": "8d56239fa1102969539dc05eb74d51ca69a885a094597dc5c47f1d55370cb6e8",
+  "mapped_source_exact_fingerprints": {
+    "Object_48": {
+      "vertex": "4f245b95b7d5d5c944395d77659e971164aab286d80636f6187b29dbb10566bc",
+      "triangles": "f07d7f53e3e3371ae5f992c201e73c49e3f7741065b2dcd89963800a07adf63d",
+      "loops": "c209237f6e3ae28403916c34b4320e5a4e97da3aeb1a21cf4a5a22f6543a284f",
+      "UVs": {
+        "UVMap": "b97ca489e0f8b8b08804b93ba76794bc57a7da4001071333a089d43d79fe0030",
+        "UVMap.001": "b97ca489e0f8b8b08804b93ba76794bc57a7da4001071333a089d43d79fe0030"
+      },
+      "weights": "4c2e7705d47b9938ee3094aa8ee6b1fa4553c3a2179abcc6d380faf9d13628ce",
+      "normals": "6f71a83eb20ba671a6271ceffb0a13156ccd30e3811c7e08cc67c0c67e2865ed"
+    },
+    "Object_49": {
+      "vertex": "1042cf9037eebd0e0f78207b14b0743f5223d79d72eb5ac942f8360edc6f3320",
+      "triangles": "784973602a3b911eaf65e3cfa522c6c1d213433b56abc40c6cc734533cb8b758",
+      "loops": "cfed6c812fc83312d387ff83a003d8feb83677cd616a7b3b33ff213c963e546e",
+      "UVs": {
+        "UVMap": "e3cd8902459819dc72119cdcf7a819495001e32bcb767e86cd438cc6858d2882",
+        "UVMap.001": "e3cd8902459819dc72119cdcf7a819495001e32bcb767e86cd438cc6858d2882"
+      },
+      "weights": "6930f1388bc84ec13a1ab4a9cef5962d1ccd26d43efb864424f5235f1ac8ed12",
+      "normals": "074ead24c2c2cbd58d9fcf503f00ae3bf1715fc304b624ba1392c8d849d51e4a"
+    }
+  },
+  "source_bones_exact_sha": "19f909722b1d863a7a80a0388766b8fbdd9e237cd6a63cf4b0bbfb339968affd",
+  "source_action_exact_sha": "5b076158115c10ce1a3b3a831fee27e9750109e14fcb38853e61432fc312ba6f",
+  "packed_texture_exact_sha": {
+    "Image_0": {
+      "packed_sha": "eb5fb14e2c404d8cf8deb017010f5b405c7bcd90511d427d554186f0f689329f",
+      "size": [
+        1024,
+        1024
+      ],
+      "color_space": "sRGB"
+    },
+    "Image_1": {
+      "packed_sha": "37e0e0d3354d56e1024ce2a6bb2fdb24492aa7cf418e0b73c6bba04589e7ec55",
+      "size": [
+        1024,
+        1024
+      ],
+      "color_space": "Non-Color"
+    },
+    "Image_2": {
+      "packed_sha": "b18f3002cac9b7bef83a6d673def44bf1245f34a643c1b88fefd340cea0226b5",
+      "size": [
+        1024,
+        1024
+      ],
+      "color_space": "Non-Color"
+    }
+  },
+  "max_source_pose_delta_m": 2.841540743742872e-07,
+  "all_pose_samples": [
+    {
+      "frame": 0,
+      "max_source_pose_delta_m": 1.8613655603399559e-07
+    },
+    {
+      "frame": 41,
+      "max_source_pose_delta_m": 1.8338471794787116e-07
+    },
+    {
+      "frame": 82,
+      "max_source_pose_delta_m": 1.9126258326552678e-07
+    },
+    {
+      "frame": 123,
+      "max_source_pose_delta_m": 2.1646780754744903e-07
+    },
+    {
+      "frame": 164,
+      "max_source_pose_delta_m": 2.1633991047212643e-07
+    },
+    {
+      "frame": 205,
+      "max_source_pose_delta_m": 1.946892125078595e-07
+    },
+    {
+      "frame": 246,
+      "max_source_pose_delta_m": 2.4511249468537787e-07
+    },
+    {
+      "frame": 287,
+      "max_source_pose_delta_m": 2.2691823839309283e-07
+    },
+    {
+      "frame": 328,
+      "max_source_pose_delta_m": 2.328793687980868e-07
+    },
+    {
+      "frame": 369,
+      "max_source_pose_delta_m": 2.3670052179631418e-07
+    },
+    {
+      "frame": 410,
+      "max_source_pose_delta_m": 2.841540743742872e-07
+    },
+    {
+      "frame": 451,
+      "max_source_pose_delta_m": 2.4885095356976547e-07
+    },
+    {
+      "frame": 493,
+      "max_source_pose_delta_m": 1.912558524516225e-07
+    }
+  ],
+  "source_triangle_count": 9274,
+  "new_groom_triangle_count": 35070,
+  "total_editable_triangles": 44344,
+  "all_face_texmat_roles": {
+    "77": 738,
+    "79": 1790,
+    "81": 830,
+    "78": 328,
+    "80": 1928,
+    "82": 3660,
+    "83": 35070
+  },
+  "metric_uv_loops": 133032,
+  "degenerate_source_triangles": 0,
+  "degenerate_metric_uv": 0,
+  "parts": {
+    "Object_48": {
+      "vertices": 3370,
+      "triangles": 5614,
+      "edge_boundary_raw": 1094,
+      "edge_nonmanifold_gt2": 0,
+      "weight_sum_range": [
+        0.9999999273568392,
+        1.0000000912696123
+      ],
+      "metric_uv_loops": 16842,
+      "roles": {
+        "77": 738,
+        "79": 1790,
+        "81": 830,
+        "78": 328,
+        "80": 1928
+      },
+      "finite_geometry": true,
+      "nondegenerate_triangles": true,
+      "all_texmat_bound": true
+    },
+    "Object_49": {
+      "vertices": 2288,
+      "triangles": 3660,
+      "edge_boundary_raw": 884,
+      "edge_nonmanifold_gt2": 0,
+      "weight_sum_range": [
+        0.9999999403953552,
+        1.0000000931322575
+      ],
+      "metric_uv_loops": 10980,
+      "roles": {
+        "82": 3660
+      },
+      "finite_geometry": true,
+      "nondegenerate_triangles": true,
+      "all_texmat_bound": true
+    },
+    "T061 GROOM | source-rooted guard fibers": {
+      "vertices": 24549,
+      "triangles": 35070,
+      "edge_boundary_raw": 0,
+      "edge_nonmanifold_gt2": 0,
+      "weight_sum_range": [
+        0.9999999590218067,
+        1.0000000414438546
+      ],
+      "metric_uv_loops": 105210,
+      "roles": {
+        "83": 35070
+      },
+      "finite_geometry": true,
+      "nondegenerate_triangles": true,
+      "all_texmat_bound": true
+    }
+  },
+  "groom_sampled_root_deviation": [
+    {
+      "frame": 0,
+      "max_m": 0.0008990633795615239,
+      "p95_m": 0.0008006640035631506
+    },
+    {
+      "frame": 41,
+      "max_m": 0.0008990602873060906,
+      "p95_m": 0.0007996063450612908
+    },
+    {
+      "frame": 82,
+      "max_m": 0.0008990455727881099,
+      "p95_m": 0.000797692613486876
+    },
+    {
+      "frame": 123,
+      "max_m": 0.0008990333186871776,
+      "p95_m": 0.0007383580573645462
+    },
+    {
+      "frame": 164,
+      "max_m": 0.0008997664873992406,
+      "p95_m": 0.0007633907082042911
+    },
+    {
+      "frame": 205,
+      "max_m": 0.0008983013621415122,
+      "p95_m": 0.0007493440894869892
+    },
+    {
+      "frame": 246,
+      "max_m": 0.00086994785465669,
+      "p95_m": 0.0005447123082801046
+    },
+    {
+      "frame": 287,
+      "max_m": 0.0008939108604388937,
+      "p95_m": 0.0006062166837463061
+    },
+    {
+      "frame": 328,
+      "max_m": 0.0008881561949734418,
+      "p95_m": 0.0005460332537990387
+    },
+    {
+      "frame": 369,
+      "max_m": 0.0008812519940502516,
+      "p95_m": 0.0005452482923705762
+    },
+    {
+      "frame": 410,
+      "max_m": 0.0008849467344549461,
+      "p95_m": 0.000537503440402216
+    },
+    {
+      "frame": 451,
+      "max_m": 0.000877656453434355,
+      "p95_m": 0.0005363405620121555
+    },
+    {
+      "frame": 493,
+      "max_m": 0.0008994579676161038,
+      "p95_m": 0.0007492887303139544
+    }
+  ],
+  "native_triangle_stream_sha256": "c785534f307b937f846ee716de152aec479d47df17ee5bc8378fb9d8306541c3",
+  "native_static_triangle_count": 118536,
+  "native_roles": {
+    "77": 6642,
+    "79": 16110,
+    "81": 7470,
+    "78": 2952,
+    "80": 17352,
+    "82": 32940,
+    "83": 35070
+  },
+  "native_subdivision": "Each original source surface triangle barycentrically split into 9 planar triangles for actual source UV atlas color sampling only; no new anatomy or asset count. Groom actual undivided posed geometry."
+}
+Blender 4.3.2
+Read blend: "/tmp/elbio-fox-wave08/ELBIO-T061-V01-RedFox-V2.blend"
+
+Blender quit

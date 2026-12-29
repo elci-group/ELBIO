@@ -1,0 +1,44 @@
+{
+  "asset_id": "ELBIO-T008-V02",
+  "stage": "mature",
+  "collection": "ELBIO-T008-V02 \u00b7 Euonymus europaeus Red Cascade \u00b7 mature",
+  "organ_count": 22077,
+  "branches": 2199,
+  "leaves": 17524,
+  "capsules": 1856,
+  "pairs": 8762,
+  "height_m": 2.542083263397217,
+  "width_xy_bound_m": 2.5401244163513184,
+  "mesh_stats": {
+    "Spindle \u00b7 grey woody stems and angular young shoots": {
+      "vertices": 125244,
+      "faces": 111726,
+      "triangles": 241356,
+      "degenerate": 0
+    },
+    "Spindle \u00b7 actual serrated laminae": {
+      "vertices": 2400788,
+      "faces": 1962688,
+      "triangles": 3785184,
+      "degenerate": 0
+    },
+    "Spindle \u00b7 petioles and fruit pedicels": {
+      "vertices": 357804,
+      "faces": 278292,
+      "triangles": 636096,
+      "degenerate": 0
+    },
+    "Spindle \u00b7 raised pinnate veins": {
+      "vertices": 1331824,
+      "faces": 332956,
+      "triangles": 665912,
+      "degenerate": 0
+    },
+    "Spindle \u00b7 four-lobed capsules and orange arils": {
+      "vertices": 659740,
+      "faces": 695008,
+      "triangles": 1255680,
+      "degenerate": 0
+    }
+  }
+}

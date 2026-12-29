@@ -1,0 +1,22 @@
+{
+  "0": {
+    "raw_sha256": {
+      "on": "6f0e8beee9f8c5a9629ca2e9954936f8995019c0e277592c475d5607a35e4973",
+      "off": "fb80cf1834279438147e024b91208a304ccb093e3c0632ef658b371f9a963fd0"
+    },
+    "repeat_exact": true,
+    "changed_pixels": 5533,
+    "max_channel": 4,
+    "native_logs": "TEEF TexMat v1: on (80 cooked pages, 1813052 bytes resident)\nLuminar=0 input=3536 submitted=3533 visible=6669 changed=0 texmat_samples=0\nLuminar=1 input=3536 submitted=3533 visible=6669 changed=5533 texmat_samples=7377"
+  },
+  "1": {
+    "raw_sha256": {
+      "on": "8e1d36c638f11f14c989385c97c1cbd009d6a8941665c4333a211dd68f63d533",
+      "off": "8e4ff10c8676754c26a44983cbb4864b66b90516997b5ff1b0696d050dfaa33b"
+    },
+    "repeat_exact": true,
+    "changed_pixels": 4865,
+    "max_channel": 5,
+    "native_logs": "TEEF TexMat v1: on (80 cooked pages, 1813052 bytes resident)\nLuminar=0 input=3536 submitted=3531 visible=5947 changed=0 texmat_samples=0\nLuminar=1 input=3536 submitted=3531 visible=5947 changed=4865 texmat_samples=6633"
+  }
+}

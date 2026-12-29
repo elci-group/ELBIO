@@ -1,0 +1,209 @@
+{
+  "asset_id": "ELBIO-T092-V01",
+  "model_objects": 32,
+  "bones": 27,
+  "source_wingspan_mm_approx": 55.4,
+  "target_normalized_wingspan_mm": 68.0,
+  "geometry": "four distinct closed cambered shells, 38 micrometre nominal thickness; all measurements provisional except scale normalized span",
+  "components": {
+    "Hind.R layered membrane": {
+      "triangles": 4992,
+      "vertices": 2498,
+      "nonmanifold_edges": 0,
+      "bone": "Hind.R"
+    },
+    "Fore.R layered membrane": {
+      "triangles": 4992,
+      "vertices": 2498,
+      "nonmanifold_edges": 0,
+      "bone": "Fore.R"
+    },
+    "Hind.L layered membrane": {
+      "triangles": 4992,
+      "vertices": 2498,
+      "nonmanifold_edges": 0,
+      "bone": "Hind.L"
+    },
+    "Fore.L layered membrane": {
+      "triangles": 4992,
+      "vertices": 2498,
+      "nonmanifold_edges": 0,
+      "bone": "Fore.L"
+    },
+    "Thorax \u00b7 tapered meso/metathorax": {
+      "triangles": 500,
+      "vertices": 252,
+      "nonmanifold_edges": 0,
+      "bone": "thorax"
+    },
+    "Abdomen \u00b7 segmented tapered cuticle": {
+      "triangles": 932,
+      "vertices": 468,
+      "nonmanifold_edges": 0,
+      "bone": "abdomen"
+    },
+    "Head \u00b7 distinct head capsule": {
+      "triangles": 356,
+      "vertices": 180,
+      "nonmanifold_edges": 0,
+      "bone": "head"
+    },
+    "Compound eye R": {
+      "triangles": 720,
+      "vertices": 362,
+      "nonmanifold_edges": 0,
+      "bone": "head"
+    },
+    "Clubbed antenna R": {
+      "triangles": 156,
+      "vertices": 80,
+      "nonmanifold_edges": 0,
+      "bone": "antenna.R"
+    },
+    "Coxa/femur leg0.R": {
+      "triangles": 56,
+      "vertices": 30,
+      "nonmanifold_edges": 0,
+      "bone": "leg0.R"
+    },
+    "Tibia leg0.R": {
+      "triangles": 56,
+      "vertices": 30,
+      "nonmanifold_edges": 0,
+      "bone": "leg0.R.tibia"
+    },
+    "Tarsi + claws leg0.R": {
+      "triangles": 60,
+      "vertices": 32,
+      "nonmanifold_edges": 0,
+      "bone": "leg0.R.tarsus"
+    },
+    "Coxa/femur leg1.R": {
+      "triangles": 56,
+      "vertices": 30,
+      "nonmanifold_edges": 0,
+      "bone": "leg1.R"
+    },
+    "Tibia leg1.R": {
+      "triangles": 56,
+      "vertices": 30,
+      "nonmanifold_edges": 0,
+      "bone": "leg1.R.tibia"
+    },
+    "Tarsi + claws leg1.R": {
+      "triangles": 60,
+      "vertices": 32,
+      "nonmanifold_edges": 0,
+      "bone": "leg1.R.tarsus"
+    },
+    "Coxa/femur leg2.R": {
+      "triangles": 56,
+      "vertices": 30,
+      "nonmanifold_edges": 0,
+      "bone": "leg2.R"
+    },
+    "Tibia leg2.R": {
+      "triangles": 56,
+      "vertices": 30,
+      "nonmanifold_edges": 0,
+      "bone": "leg2.R.tibia"
+    },
+    "Tarsi + claws leg2.R": {
+      "triangles": 60,
+      "vertices": 32,
+      "nonmanifold_edges": 0,
+      "bone": "leg2.R.tarsus"
+    },
+    "Compound eye L": {
+      "triangles": 720,
+      "vertices": 362,
+      "nonmanifold_edges": 0,
+      "bone": "head"
+    },
+    "Clubbed antenna L": {
+      "triangles": 156,
+      "vertices": 80,
+      "nonmanifold_edges": 0,
+      "bone": "antenna.L"
+    },
+    "Coxa/femur leg0.L": {
+      "triangles": 56,
+      "vertices": 30,
+      "nonmanifold_edges": 0,
+      "bone": "leg0.L"
+    },
+    "Tibia leg0.L": {
+      "triangles": 56,
+      "vertices": 30,
+      "nonmanifold_edges": 0,
+      "bone": "leg0.L.tibia"
+    },
+    "Tarsi + claws leg0.L": {
+      "triangles": 60,
+      "vertices": 32,
+      "nonmanifold_edges": 0,
+      "bone": "leg0.L.tarsus"
+    },
+    "Coxa/femur leg1.L": {
+      "triangles": 56,
+      "vertices": 30,
+      "nonmanifold_edges": 0,
+      "bone": "leg1.L"
+    },
+    "Tibia leg1.L": {
+      "triangles": 56,
+      "vertices": 30,
+      "nonmanifold_edges": 0,
+      "bone": "leg1.L.tibia"
+    },
+    "Tarsi + claws leg1.L": {
+      "triangles": 60,
+      "vertices": 32,
+      "nonmanifold_edges": 0,
+      "bone": "leg1.L.tarsus"
+    },
+    "Coxa/femur leg2.L": {
+      "triangles": 56,
+      "vertices": 30,
+      "nonmanifold_edges": 0,
+      "bone": "leg2.L"
+    },
+    "Tibia leg2.L": {
+      "triangles": 56,
+      "vertices": 30,
+      "nonmanifold_edges": 0,
+      "bone": "leg2.L.tibia"
+    },
+    "Tarsi + claws leg2.L": {
+      "triangles": 60,
+      "vertices": 32,
+      "nonmanifold_edges": 0,
+      "bone": "leg2.L.tarsus"
+    },
+    "Coiled proboscis": {
+      "triangles": 476,
+      "vertices": 240,
+      "nonmanifold_edges": 0,
+      "bone": "head"
+    },
+    "Densely rooted thorax setae": {
+      "triangles": 7200,
+      "vertices": 7200,
+      "nonmanifold_edges": 0,
+      "bone": "thorax"
+    },
+    "Fine abdomen setae": {
+      "triangles": 2800,
+      "vertices": 2800,
+      "nonmanifold_edges": 0,
+      "bone": "abdomen"
+    }
+  },
+  "source_photo_derivative_license": "CC BY-SA 4.0",
+  "working_copy_scaled_images": [
+    "1280x1046",
+    "1280x1082"
+  ],
+  "native_triangles": 35016,
+  "texmat_binding_failures": 0
+}

@@ -1,0 +1,162 @@
+{
+  "uri": "https://api.sketchfab.com/v3/models/8e460c98b5364c55b5ac4260ece97114",
+  "uid": "8e460c98b5364c55b5ac4260ece97114",
+  "name": "Mallard Duck - Male",
+  "staffpickedAt": null,
+  "viewCount": 559,
+  "likeCount": 10,
+  "animationCount": 0,
+  "viewerUrl": "https://sketchfab.com/3d-models/8e460c98b5364c55b5ac4260ece97114",
+  "embedUrl": "https://sketchfab.com/models/8e460c98b5364c55b5ac4260ece97114/embed",
+  "commentCount": 0,
+  "isDownloadable": true,
+  "publishedAt": "2021-03-17T22:16:00.440030",
+  "tags": [
+    {
+      "name": "bird",
+      "slug": "bird",
+      "uri": "https://api.sketchfab.com/v3/tags/bird"
+    },
+    {
+      "name": "duck",
+      "slug": "duck",
+      "uri": "https://api.sketchfab.com/v3/tags/duck"
+    },
+    {
+      "name": "mallard",
+      "slug": "mallard",
+      "uri": "https://api.sketchfab.com/v3/tags/mallard"
+    },
+    {
+      "name": "fowl",
+      "slug": "fowl",
+      "uri": "https://api.sketchfab.com/v3/tags/fowl"
+    },
+    {
+      "name": "male",
+      "slug": "male",
+      "uri": "https://api.sketchfab.com/v3/tags/male"
+    }
+  ],
+  "categories": [
+    {
+      "name": "animals-pets"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "b72364b16a9b4959b51d44ee9394d497",
+        "size": 55115,
+        "width": 1920,
+        "url": "https://media.sketchfab.com/models/8e460c98b5364c55b5ac4260ece97114/thumbnails/f229ea645e76432c94546e1f541040fe/8db13e55915f45b29ee1c8cc0f66e3b8.jpeg",
+        "height": 1080
+      },
+      {
+        "uid": "60dbc4397ead4f479b68cf7320a160d3",
+        "size": 18477,
+        "width": 1024,
+        "url": "https://media.sketchfab.com/models/8e460c98b5364c55b5ac4260ece97114/thumbnails/f229ea645e76432c94546e1f541040fe/3c6a076f3e3c4c5c8a02eeee651cf615.jpeg",
+        "height": 576
+      },
+      {
+        "uid": "1f0860923f8f464bae23553491718b2a",
+        "size": 10735,
+        "width": 720,
+        "url": "https://media.sketchfab.com/models/8e460c98b5364c55b5ac4260ece97114/thumbnails/f229ea645e76432c94546e1f541040fe/5694250b3148404e869529a434213b5e.jpeg",
+        "height": 405
+      },
+      {
+        "uid": "99e02aa6094549c795da7d7a796407df",
+        "size": 2499,
+        "width": 256,
+        "url": "https://media.sketchfab.com/models/8e460c98b5364c55b5ac4260ece97114/thumbnails/f229ea645e76432c94546e1f541040fe/18561f1f2b56453e9ebe4142e1eea041.jpeg",
+        "height": 144
+      },
+      {
+        "uid": "4d44e2327f9d412581125423f8cc7508",
+        "size": 868,
+        "width": 64,
+        "url": "https://media.sketchfab.com/models/8e460c98b5364c55b5ac4260ece97114/thumbnails/f229ea645e76432c94546e1f541040fe/352674c53ded43f9900fa07414090d7f.jpeg",
+        "height": 36
+      }
+    ]
+  },
+  "user": {
+    "uid": "3b4bbe8bab554cd5b4175efbbe038df4",
+    "username": "yvonne.debandi",
+    "displayName": "EvieMarie",
+    "profileUrl": "https://sketchfab.com/yvonne.debandi",
+    "account": "basic",
+    "avatar": {
+      "uri": "https://api.sketchfab.com/v3/avatars/f49e3b0182374f2081be3c802e2a33dc",
+      "images": [
+        {
+          "size": 2747,
+          "width": 32,
+          "url": "https://media.sketchfab.com/avatars/f49e3b0182374f2081be3c802e2a33dc/eeb824352b0d4a908ff08b8bd11b6f61.png",
+          "height": 32
+        },
+        {
+          "size": 5757,
+          "width": 48,
+          "url": "https://media.sketchfab.com/avatars/f49e3b0182374f2081be3c802e2a33dc/13a7607bf7e540ebba93718d87eebf43.png",
+          "height": 48
+        },
+        {
+          "size": 18468,
+          "width": 90,
+          "url": "https://media.sketchfab.com/avatars/f49e3b0182374f2081be3c802e2a33dc/1eba9988d303414f91864075b00493b1.png",
+          "height": 90
+        },
+        {
+          "size": 22363,
+          "width": 100,
+          "url": "https://media.sketchfab.com/avatars/f49e3b0182374f2081be3c802e2a33dc/0fa5e82111b14e1c88c54f3fbc41c1fb.png",
+          "height": 100
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/3b4bbe8bab554cd5b4175efbbe038df4"
+  },
+  "description": "Duck, Mallard, Male, Bird, Standing Position, Green",
+  "faceCount": 2358,
+  "createdAt": "2021-03-17T22:09:49.417012",
+  "vertexCount": 1248,
+  "isAgeRestricted": false,
+  "archives": {
+    "glb": {
+      "textureCount": 2,
+      "size": 178484,
+      "type": "glb",
+      "textureMaxResolution": 512,
+      "faceCount": 2358,
+      "vertexCount": 1542
+    },
+    "gltf": {
+      "textureCount": 2,
+      "size": 111351,
+      "type": "gltf",
+      "textureMaxResolution": 512,
+      "faceCount": 2358,
+      "vertexCount": 1542
+    },
+    "source": {
+      "textureCount": null,
+      "size": 199498,
+      "type": "source",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    },
+    "usdz": {
+      "textureCount": null,
+      "size": 121636,
+      "type": "usdz",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    }
+  },
+  "license": "by"
+}

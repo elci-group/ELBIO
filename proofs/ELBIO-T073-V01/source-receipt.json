@@ -1,0 +1,36 @@
+{
+  "asset_id": "EL-AMP-001",
+  "species_candidate": "Bufo bufo",
+  "stage": "adult",
+  "sex": "unspecified",
+  "local_evidence": {
+    "source": "London Wildlife Trust",
+    "url": "https://www.wildlondon.org.uk/nature-reserves/woodberry-wetlands/wildlife",
+    "basis": "healthy local common toad populations at Woodberry Wetlands; no individual animal or coordinates claimed"
+  },
+  "donor": {
+    "maker": "Mint Modeler",
+    "source_page": "https://mint.gg/free-3d-models/common-toad",
+    "direct_public_download": "https://cdn.mint.gg/owned-artifacts/fbe76f9b954a5e7a5d65bb552e6ab832d87e45594266daa096ddc70359104150",
+    "source_creation_date": "2026-12-03",
+    "license": "CC0 1.0 Universal",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "maker_statement_basis": "maker explicitly released both mesh and 3 texture maps CC0; existing generated donor, not a field scan or generated for this request, no account/payment",
+    "source_bytes": 1798436,
+    "source_sha256": "b4f435420055d27bf661a5abbb994cbff505c1a6235b05d4abef9260ca579191"
+  },
+  "anatomy_sources": [
+    "https://www.wildlondon.org.uk/wildlife-explorer/amphibians/common-toad",
+    "https://www.arc-trust.org/common-toad",
+    "https://www.froglife.org/info-advice/frequently-asked-questions/frogs-toads-identification/",
+    "https://www.froglife.org/wp-content/uploads/2013/06/Urban-tails-2014-compressed.pdf#page=9"
+  ],
+  "edited_master": {
+    "path": "v2/EL-AMP-001-Bufo-bufo-adult.blend",
+    "bytes": 1327339,
+    "sha256": "da53f586d82d92936bf9d11c43c11e773b9cd91b097569ded6011e2ca05ec7cb"
+  },
+  "original_source_preserved": true,
+  "source_photographs_copied": false,
+  "quality": "HOLD; one staged editable reference-informed candidate, SOTA count zero"
+}

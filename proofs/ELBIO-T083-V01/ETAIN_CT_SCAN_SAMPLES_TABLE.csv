@@ -1,0 +1,29 @@
+ID,Stream,Species name,Sex,Stage,Notes,Conservation,Resolution,Number of images,Format
+3_E,1,Bombus terrestris,Unknown,Adult,-,Ethanol 80%,1920x1920,744,TIF
+Ag_Georg,1,Megachile cypricola,Female,Adult,-,Ethanol 80%,1320x1320,801,TIF
+E1,1,Apis mellifera,Female,Adult,-,Ethanol 80%,1320x1320,688,TIF
+E2,1,Apis mellifera,Female,Adult,-,Ethanol 80%,1320x1320,681,TIF
+F3,1,Osmia bicornis,Female,Adult,-,Ethanol 80%,1320x1320,481,TIF
+F4,1,Osmia bicornis,Female,Adult,-,Ethanol 80%,1320x1320,681,TIF
+F10,1,Osmia bicornis,Female,Adult,-,Ethanol 80%,1320x1320,471,TIF
+F11,1,Osmia bicornis,Female,Adult,-,Ethanol 80%,1320x1320,501,TIF
+KRA_8M,1,Xylocopa violacea,Female,Adult,-,Ethanol 80%,1920x1920,1169,TIF
+KRA_S,1,Anthidium sp,Female,Adult,-,Ethanol 80%,1320x1320,501,TIF
+L2,1,Bombus terrestris,Female,Adult,-,Ethanol 80%,1920x1920,1441,TIF
+M3,1,Osmia bicornis,Male,Adult,-,Ethanol 80%,1320x1320,481,TIF
+M4,1,Osmia bicornis,Male,Adult,-,Ethanol 80%,1320x1320,621,TIF
+M8,1,Osmia bicornis,Male,Adult,-,Ethanol 80%,1320x1320,581,TIF
+M9,1,Osmia bicornis,Male,Adult,-,Ethanol 80%,1320x1320,461,TIF
+Pot 1,1,Osmia bicornis ,Unknown,Unknown,"Group scan: 1 Osmia bicornis male adult, 1 Osmia bicornis female adult, 1 Osmia bicornis male cocoon, 1 Osmia bicornis female cocoon",Gel,2256x2256,1711,TIF
+Pot 2,1,Apis mellifera,Unknown,Unknown,"Group scan: 2 Honeybee drone adults, 1 Honeybee larvae, 1 Honeybee egg.",Gel,2256x2256,1531,TIF
+Pot 3,1,Osmia bicornis ,Unknown,Unknown,"Group scan: 28_Pupa_White_Eyes, 29_Pupa_Pink_Eyes, 30_Pupa_purple_Eyes, 31_Pupa_Dark_Purple_Eyes",Gel,2256x2256,1641,TIF
+Pot 4,1,Apis mellifera,Unknown,Unknown,"Group scan: 32_Pupa_DarkPurpleBrown_Eyes, 33_Pupa_Almost_Adult, 46_Adult_Worker_Honeybee",Gel,2256x2256,1581,TIF
+A3_A8,2,Unknown (Beatle),Unknown,Unknown,-,Ethanol 80%,1920x1920,531,TIF
+A9_AM_1,2,Cicada,Unknown,Unknown,-,Ethanol 80%,1920x1920,521,TIF
+A9_AM_2,2,Cicada,Unknown,Unknown,-,Ethanol 80%,1920x1920,581,TIF
+A9_AM_3,2,Cicada,Unknown,Unknown,-,Ethanol 80%,1920x1920,1151,TIF
+Pot 5,2,"Pseudovadonia livida, Cardiophorus disciallis, Tachyporus, Psopsocus pulchripennis",Unknown,Unknown,"Group scan: 1_Pseudovadonia_livida, 2_Cardiophorus_disciallis, 3_Tachyporus, 4_Psopsocus_pulchripennis",Gel,2256x2256,1381,TIF
+Pot 6,2,"Caelifera, Sciaridae, Sciaridae, Scaptomysza",Unknown,Unknown,"Group scan: 5_Caelifera, 6_Sciaridae, 7_Sciaridae, 8_Scaptomysza",Gel,2256x2256,1631,TIF
+Pot 7,2,"Chironomidae, Phyllodromica marginata, Mantidade, Heterobatmiina",Unknown,Unknown,"Group scan: 9_Chironomidae,10_Phyllodromica_marginata,11_Mantidade, 12_Heterobatmiina",Gel,2256x2256,1421,TIF
+Pot 8,2,"Aphididae, Lepyronia coleoptrata, Zyginia pulluloe, Zelus renardii",Unknown,Unknown,"Group scan: 13_Aphididae,14_Lepyronia_coleoptrata,15_Zyginia_pulluloe, 16_Zelus_renardii",Gel,2256x2256,2011,TIF
+Pot 9,2,"Lepisiota frauenfeldi, Leuxevania splendidula, Tetramorium , Pheidole pallidula",Unknown,Unknown,"Group scan: 17_Lepisiota_frauenfeldi, 18_Leuxevania_splendidula, 19_Tetramorium ,20_Pheidole_pallidula",Gel,2256x2256,1491,TIF

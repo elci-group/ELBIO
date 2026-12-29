@@ -1,0 +1,30 @@
+counts 2199 17524 1856 height 2.542083263397217 minz -0.010118819773197174 extent 1.2700622081756592 {'Spindle · grey woody stems and angular young shoots': {'vertices': 125244, 'faces': 111726, 'triangles': 241356, 'degenerate': 0}, 'Spindle · actual serrated laminae': {'vertices': 2400788, 'faces': 1962688, 'triangles': 3785184, 'degenerate': 0}, 'Spindle · petioles and fruit pedicels': {'vertices': 357804, 'faces': 278292, 'triangles': 636096, 'degenerate': 0}, 'Spindle · raised pinnate veins': {'vertices': 1331824, 'faces': 332956, 'triangles': 665912, 'degenerate': 0}, 'Spindle · four-lobed capsules and orange arils': {'vertices': 659740, 'faces': 695008, 'triangles': 1255680, 'degenerate': 0}}
+Blender 4.3.2
+Fra:1 Mem:466.17M (Peak 466.17M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Review floor only
+Fra:1 Mem:466.17M (Peak 466.17M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Spindle · four-lobed capsules and orange arils
+Fra:1 Mem:466.17M (Peak 466.17M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Spindle · grey woody stems and angular young shoots
+Fra:1 Mem:530.14M (Peak 532.05M) | Time:00:00.14 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Spindle · actual serrated laminae
+Fra:1 Mem:722.25M (Peak 732.32M) | Time:00:00.43 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Spindle · raised pinnate veins
+Fra:1 Mem:891.81M (Peak 912.14M) | Time:00:00.88 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Spindle · petioles and fruit pedicels
+Fra:1 Mem:985.20M (Peak 1021.83M) | Time:00:01.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:983.65M (Peak 1021.83M) | Time:00:01.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Failed to denoise, build has no OpenImageDenoise support
+Fra:1 Mem:983.65M (Peak 1021.83M) | Time:00:01.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:983.65M (Peak 1021.83M) | Time:00:01.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:983.65M (Peak 1021.83M) | Time:00:01.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:983.81M (Peak 1021.83M) | Time:00:01.22 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:983.81M (Peak 1021.83M) | Time:00:01.22 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Failed to denoise, build has no OpenImageDenoise support
+Traceback (most recent call last):
+  File "/tmp/elbio-spindle-wave03/build.py", line 243, in <module>
+    bpy.ops.render.render(write_still=True)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/share/blender/scripts/modules/bpy/ops.py", line 109, in __call__
+    ret = _op_call(self.idname_py(), kw)
+RuntimeError: Error: Failed to denoise, build has no OpenImageDenoise support
+Error: Failed to denoise, build has no OpenImageDenoise support
+
+Info: Saved "ELBIO-T008-V02.blend"
+Error: Failed to denoise, build has no OpenImageDenoise support
+Error: Failed to denoise, build has no OpenImageDenoise support
+
+Blender quit

@@ -1,0 +1,727 @@
+{
+  "master_sha256": "1289035e066b6945ebdef82bb1a91fd4f77b168b99ee07b404828b2394691bbd",
+  "actual_objects": 35,
+  "actual_bones": 24,
+  "triangles": 159886,
+  "metric_uv_loops": 479658,
+  "all_texmat_faces": {
+    "77": 41643,
+    "78": 41643,
+    "79": 3842,
+    "80": 2664,
+    "81": 1248,
+    "82": 2136,
+    "83": 66710
+  },
+  "native_raw_sha256": "97d8f47d9801f6ffb89377cbdb6cb48d3f756f1c42ea49d1c3666b38160e2262",
+  "actual_wing_projection_span_mm": 46.45712487399578,
+  "objects": {
+    "Fore.L independently trace-derived layered wing": {
+      "triangles": 20376,
+      "vertices": 10190,
+      "metric_uv_loops": 61128,
+      "page_roles": {
+        "77": 9704,
+        "78": 9704,
+        "79": 968
+      },
+      "edge_face_counts": {
+        "2": 30564
+      },
+      "signed_volume_m3": 7.491648249543384e-09,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.0009082323813345283
+    },
+    "Fore.R independently trace-derived layered wing": {
+      "triangles": 19920,
+      "vertices": 9962,
+      "metric_uv_loops": 59760,
+      "page_roles": {
+        "77": 9486,
+        "78": 9486,
+        "79": 948
+      },
+      "edge_face_counts": {
+        "2": 29880
+      },
+      "signed_volume_m3": 7.310304810291667e-09,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.0014421174637391232
+    },
+    "Hind.L independently trace-derived layered wing": {
+      "triangles": 23524,
+      "vertices": 11764,
+      "metric_uv_loops": 70572,
+      "page_roles": {
+        "77": 11274,
+        "78": 11274,
+        "79": 976
+      },
+      "edge_face_counts": {
+        "2": 35286
+      },
+      "signed_volume_m3": 9.287641000368835e-09,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.0012537199045254965
+    },
+    "Hind.R independently trace-derived layered wing": {
+      "triangles": 23308,
+      "vertices": 11656,
+      "metric_uv_loops": 69924,
+      "page_roles": {
+        "77": 11179,
+        "78": 11179,
+        "79": 950
+      },
+      "edge_face_counts": {
+        "2": 34962
+      },
+      "signed_volume_m3": 9.201958831654905e-09,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.0003318992457934655
+    },
+    "Head actual projected asymmetric body profile": {
+      "triangles": 504,
+      "vertices": 254,
+      "metric_uv_loops": 1512,
+      "page_roles": {
+        "80": 504
+      },
+      "edge_face_counts": {
+        "2": 756
+      },
+      "signed_volume_m3": 8.836840864396478e-09,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 54,
+      "minimum_metric_uv_double_area": 0.0640834426864556
+    },
+    "Thorax actual projected asymmetric body profile": {
+      "triangles": 792,
+      "vertices": 398,
+      "metric_uv_loops": 2376,
+      "page_roles": {
+        "80": 792
+      },
+      "edge_face_counts": {
+        "2": 1188
+      },
+      "signed_volume_m3": 6.038490294589671e-08,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 99,
+      "minimum_metric_uv_double_area": 0.09843826013275248
+    },
+    "Abdomen actual projected asymmetric body profile": {
+      "triangles": 1368,
+      "vertices": 686,
+      "metric_uv_loops": 4104,
+      "page_roles": {
+        "80": 1368
+      },
+      "edge_face_counts": {
+        "2": 2052
+      },
+      "signed_volume_m3": 2.8454760486954648e-08,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.010653254252249944
+    },
+    "Compound eye L": {
+      "triangles": 624,
+      "vertices": 314,
+      "metric_uv_loops": 1872,
+      "page_roles": {
+        "81": 624
+      },
+      "edge_face_counts": {
+        "2": 936
+      },
+      "signed_volume_m3": 7.357601613200068e-10,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.01390625094745701
+    },
+    "Compound eye R": {
+      "triangles": 624,
+      "vertices": 314,
+      "metric_uv_loops": 1872,
+      "page_roles": {
+        "81": 624
+      },
+      "edge_face_counts": {
+        "2": 936
+      },
+      "signed_volume_m3": 7.357602061651184e-10,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.01390625094745701
+    },
+    "Curved source-projected clubbed antenna L": {
+      "triangles": 288,
+      "vertices": 146,
+      "metric_uv_loops": 864,
+      "page_roles": {
+        "82": 288
+      },
+      "edge_face_counts": {
+        "2": 432
+      },
+      "signed_volume_m3": 2.2967543337904328e-10,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.013018022586020805
+    },
+    "Source-projected labial palp L": {
+      "triangles": 60,
+      "vertices": 32,
+      "metric_uv_loops": 180,
+      "page_roles": {
+        "82": 60
+      },
+      "edge_face_counts": {
+        "2": 90
+      },
+      "signed_volume_m3": 1.578809912404266e-10,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.00282015133554836
+    },
+    "Curved source-projected clubbed antenna R": {
+      "triangles": 288,
+      "vertices": 146,
+      "metric_uv_loops": 864,
+      "page_roles": {
+        "82": 288
+      },
+      "edge_face_counts": {
+        "2": 432
+      },
+      "signed_volume_m3": 2.3348148633915997e-10,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.012951289735688931
+    },
+    "Source-projected labial palp R": {
+      "triangles": 60,
+      "vertices": 32,
+      "metric_uv_loops": 180,
+      "page_roles": {
+        "82": 60
+      },
+      "edge_face_counts": {
+        "2": 90
+      },
+      "signed_volume_m3": 1.5808213848576455e-10,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.0028163298740793152
+    },
+    "Coiled proboscis under head": {
+      "triangles": 640,
+      "vertices": 322,
+      "metric_uv_loops": 1920,
+      "page_roles": {
+        "82": 640
+      },
+      "edge_face_counts": {
+        "2": 960
+      },
+      "signed_volume_m3": 4.445709692049979e-11,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.003216271175755736
+    },
+    "Leg.Reduced.L reduced brush foreleg": {
+      "triangles": 80,
+      "vertices": 42,
+      "metric_uv_loops": 240,
+      "page_roles": {
+        "82": 80
+      },
+      "edge_face_counts": {
+        "2": 120
+      },
+      "signed_volume_m3": 9.654737684517797e-11,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.008262541010196855
+    },
+    "Leg.Middle.L.Femur source-projected segmented cuticle": {
+      "triangles": 60,
+      "vertices": 32,
+      "metric_uv_loops": 180,
+      "page_roles": {
+        "82": 60
+      },
+      "edge_face_counts": {
+        "2": 90
+      },
+      "signed_volume_m3": 2.9690248196143896e-10,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.047433520818231045
+    },
+    "Leg.Middle.L.Tibia source-projected segmented cuticle": {
+      "triangles": 60,
+      "vertices": 32,
+      "metric_uv_loops": 180,
+      "page_roles": {
+        "82": 60
+      },
+      "edge_face_counts": {
+        "2": 90
+      },
+      "signed_volume_m3": 1.6331519536568317e-10,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.010353794823316775
+    },
+    "Leg.Middle.L.Tarsus source-projected segmented cuticle": {
+      "triangles": 40,
+      "vertices": 22,
+      "metric_uv_loops": 120,
+      "page_roles": {
+        "82": 40
+      },
+      "edge_face_counts": {
+        "2": 60
+      },
+      "signed_volume_m3": 1.8603851333245248e-11,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.0012111311925764312
+    },
+    "Leg.Hind.L.Femur source-projected segmented cuticle": {
+      "triangles": 60,
+      "vertices": 32,
+      "metric_uv_loops": 180,
+      "page_roles": {
+        "82": 60
+      },
+      "edge_face_counts": {
+        "2": 90
+      },
+      "signed_volume_m3": 3.4453265198233975e-10,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.040650555755519235
+    },
+    "Leg.Hind.L.Tibia source-projected segmented cuticle": {
+      "triangles": 60,
+      "vertices": 32,
+      "metric_uv_loops": 180,
+      "page_roles": {
+        "82": 60
+      },
+      "edge_face_counts": {
+        "2": 90
+      },
+      "signed_volume_m3": 6.489371900335777e-11,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.008759939571518771
+    },
+    "Leg.Hind.L.Tarsus source-projected segmented cuticle": {
+      "triangles": 40,
+      "vertices": 22,
+      "metric_uv_loops": 120,
+      "page_roles": {
+        "82": 40
+      },
+      "edge_face_counts": {
+        "2": 60
+      },
+      "signed_volume_m3": 2.879231692934669e-12,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.0014329712739709066
+    },
+    "Leg.Reduced.R reduced brush foreleg": {
+      "triangles": 80,
+      "vertices": 42,
+      "metric_uv_loops": 240,
+      "page_roles": {
+        "82": 80
+      },
+      "edge_face_counts": {
+        "2": 120
+      },
+      "signed_volume_m3": 9.249281436859172e-11,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.008107128064409608
+    },
+    "Leg.Middle.R.Femur source-projected segmented cuticle": {
+      "triangles": 60,
+      "vertices": 32,
+      "metric_uv_loops": 180,
+      "page_roles": {
+        "82": 60
+      },
+      "edge_face_counts": {
+        "2": 90
+      },
+      "signed_volume_m3": 2.8860326276140254e-10,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.045486235177861545
+    },
+    "Leg.Middle.R.Tibia source-projected segmented cuticle": {
+      "triangles": 60,
+      "vertices": 32,
+      "metric_uv_loops": 180,
+      "page_roles": {
+        "82": 60
+      },
+      "edge_face_counts": {
+        "2": 90
+      },
+      "signed_volume_m3": 1.4428385672230651e-10,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.00809888266485359
+    },
+    "Leg.Middle.R.Tarsus source-projected segmented cuticle": {
+      "triangles": 40,
+      "vertices": 22,
+      "metric_uv_loops": 120,
+      "page_roles": {
+        "82": 40
+      },
+      "edge_face_counts": {
+        "2": 60
+      },
+      "signed_volume_m3": 1.3576238739259858e-11,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.0011173298667017662
+    },
+    "Leg.Hind.R.Femur source-projected segmented cuticle": {
+      "triangles": 60,
+      "vertices": 32,
+      "metric_uv_loops": 180,
+      "page_roles": {
+        "82": 60
+      },
+      "edge_face_counts": {
+        "2": 90
+      },
+      "signed_volume_m3": 2.8256569801136786e-10,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.04328121095204551
+    },
+    "Leg.Hind.R.Tibia source-projected segmented cuticle": {
+      "triangles": 60,
+      "vertices": 32,
+      "metric_uv_loops": 180,
+      "page_roles": {
+        "82": 60
+      },
+      "edge_face_counts": {
+        "2": 90
+      },
+      "signed_volume_m3": 9.916279160616736e-11,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.009437851544589648
+    },
+    "Leg.Hind.R.Tarsus source-projected segmented cuticle": {
+      "triangles": 40,
+      "vertices": 22,
+      "metric_uv_loops": 120,
+      "page_roles": {
+        "82": 40
+      },
+      "edge_face_counts": {
+        "2": 60
+      },
+      "signed_volume_m3": 2.879244961271184e-12,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.001253846421604976
+    },
+    "Head physically rooted brown-gray scales/setae": {
+      "triangles": 6600,
+      "vertices": 4620,
+      "metric_uv_loops": 19800,
+      "page_roles": {
+        "83": 6600
+      },
+      "edge_face_counts": {
+        "2": 9900
+      },
+      "signed_volume_m3": 1.502525571773362e-11,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.00048262428356338205
+    },
+    "Thorax physically rooted brown-gray scales/setae": {
+      "triangles": 29000,
+      "vertices": 20300,
+      "metric_uv_loops": 87000,
+      "page_roles": {
+        "83": 29000
+      },
+      "edge_face_counts": {
+        "2": 43500
+      },
+      "signed_volume_m3": 9.013474230313237e-11,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.00048294818710559184
+    },
+    "Abdomen physically rooted brown-gray scales/setae": {
+      "triangles": 14000,
+      "vertices": 9800,
+      "metric_uv_loops": 42000,
+      "page_roles": {
+        "83": 14000
+      },
+      "edge_face_counts": {
+        "2": 21000
+      },
+      "signed_volume_m3": 3.264628161255494e-11,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.0004756611899665586
+    },
+    "Fore.L actual-contour fine scale fringe": {
+      "triangles": 4740,
+      "vertices": 3318,
+      "metric_uv_loops": 14220,
+      "page_roles": {
+        "83": 4740
+      },
+      "edge_face_counts": {
+        "2": 7110
+      },
+      "signed_volume_m3": 1.7703208529576577e-12,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.0002549965614662142
+    },
+    "Fore.R actual-contour fine scale fringe": {
+      "triangles": 4690,
+      "vertices": 3283,
+      "metric_uv_loops": 14070,
+      "page_roles": {
+        "83": 4690
+      },
+      "edge_face_counts": {
+        "2": 7035
+      },
+      "signed_volume_m3": 1.7335522915397249e-12,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.00025965636558566985
+    },
+    "Hind.L actual-contour fine scale fringe": {
+      "triangles": 3910,
+      "vertices": 2737,
+      "metric_uv_loops": 11730,
+      "page_roles": {
+        "83": 3910
+      },
+      "edge_face_counts": {
+        "2": 5865
+      },
+      "signed_volume_m3": 1.4539423435061204e-12,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.000282711727777496
+    },
+    "Hind.R actual-contour fine scale fringe": {
+      "triangles": 3770,
+      "vertices": 2639,
+      "metric_uv_loops": 11310,
+      "page_roles": {
+        "83": 3770
+      },
+      "edge_face_counts": {
+        "2": 5655
+      },
+      "signed_volume_m3": 1.3476085605728329e-12,
+      "winding_errors": 0,
+      "photo_uv_outside_unit_square_corner_count": 0,
+      "minimum_metric_uv_double_area": 0.0002774710919695167
+    }
+  },
+  "raised_pose_exact_edge_check": {
+    "edges": 239829,
+    "maximum_edge_length_delta_m": 3.252138019548944e-09,
+    "objects": {
+      "Fore.L independently trace-derived layered wing": {
+        "maximum_edge_length_change_m": 3.252138019548944e-09,
+        "max_vertex_displacement_m": 0.012993826323013224
+      },
+      "Fore.R independently trace-derived layered wing": {
+        "maximum_edge_length_change_m": 3.152775689200778e-09,
+        "max_vertex_displacement_m": 0.01246150753806918
+      },
+      "Hind.L independently trace-derived layered wing": {
+        "maximum_edge_length_change_m": 3.1461358608109776e-09,
+        "max_vertex_displacement_m": 0.009251219428653952
+      },
+      "Hind.R independently trace-derived layered wing": {
+        "maximum_edge_length_change_m": 2.918575899783348e-09,
+        "max_vertex_displacement_m": 0.009085762133478574
+      },
+      "Head actual projected asymmetric body profile": {
+        "maximum_edge_length_change_m": 0.0,
+        "max_vertex_displacement_m": 0.0
+      },
+      "Thorax actual projected asymmetric body profile": {
+        "maximum_edge_length_change_m": 0.0,
+        "max_vertex_displacement_m": 0.0
+      },
+      "Abdomen actual projected asymmetric body profile": {
+        "maximum_edge_length_change_m": 0.0,
+        "max_vertex_displacement_m": 0.0
+      },
+      "Compound eye L": {
+        "maximum_edge_length_change_m": 0.0,
+        "max_vertex_displacement_m": 0.0
+      },
+      "Compound eye R": {
+        "maximum_edge_length_change_m": 0.0,
+        "max_vertex_displacement_m": 0.0
+      },
+      "Curved source-projected clubbed antenna L": {
+        "maximum_edge_length_change_m": 0.0,
+        "max_vertex_displacement_m": 0.0
+      },
+      "Source-projected labial palp L": {
+        "maximum_edge_length_change_m": 0.0,
+        "max_vertex_displacement_m": 0.0
+      },
+      "Curved source-projected clubbed antenna R": {
+        "maximum_edge_length_change_m": 0.0,
+        "max_vertex_displacement_m": 0.0
+      },
+      "Source-projected labial palp R": {
+        "maximum_edge_length_change_m": 0.0,
+        "max_vertex_displacement_m": 0.0
+      },
+      "Coiled proboscis under head": {
+        "maximum_edge_length_change_m": 0.0,
+        "max_vertex_displacement_m": 0.0
+      },
+      "Leg.Reduced.L reduced brush foreleg": {
+        "maximum_edge_length_change_m": 0.0,
+        "max_vertex_displacement_m": 0.0
+      },
+      "Leg.Middle.L.Femur source-projected segmented cuticle": {
+        "maximum_edge_length_change_m": 0.0,
+        "max_vertex_displacement_m": 0.0
+      },
+      "Leg.Middle.L.Tibia source-projected segmented cuticle": {
+        "maximum_edge_length_change_m": 0.0,
+        "max_vertex_displacement_m": 0.0
+      },
+      "Leg.Middle.L.Tarsus source-projected segmented cuticle": {
+        "maximum_edge_length_change_m": 0.0,
+        "max_vertex_displacement_m": 0.0
+      },
+      "Leg.Hind.L.Femur source-projected segmented cuticle": {
+        "maximum_edge_length_change_m": 0.0,
+        "max_vertex_displacement_m": 0.0
+      },
+      "Leg.Hind.L.Tibia source-projected segmented cuticle": {
+        "maximum_edge_length_change_m": 0.0,
+        "max_vertex_displacement_m": 0.0
+      },
+      "Leg.Hind.L.Tarsus source-projected segmented cuticle": {
+        "maximum_edge_length_change_m": 0.0,
+        "max_vertex_displacement_m": 0.0
+      },
+      "Leg.Reduced.R reduced brush foreleg": {
+        "maximum_edge_length_change_m": 0.0,
+        "max_vertex_displacement_m": 0.0
+      },
+      "Leg.Middle.R.Femur source-projected segmented cuticle": {
+        "maximum_edge_length_change_m": 0.0,
+        "max_vertex_displacement_m": 0.0
+      },
+      "Leg.Middle.R.Tibia source-projected segmented cuticle": {
+        "maximum_edge_length_change_m": 0.0,
+        "max_vertex_displacement_m": 0.0
+      },
+      "Leg.Middle.R.Tarsus source-projected segmented cuticle": {
+        "maximum_edge_length_change_m": 0.0,
+        "max_vertex_displacement_m": 0.0
+      },
+      "Leg.Hind.R.Femur source-projected segmented cuticle": {
+        "maximum_edge_length_change_m": 0.0,
+        "max_vertex_displacement_m": 0.0
+      },
+      "Leg.Hind.R.Tibia source-projected segmented cuticle": {
+        "maximum_edge_length_change_m": 0.0,
+        "max_vertex_displacement_m": 0.0
+      },
+      "Leg.Hind.R.Tarsus source-projected segmented cuticle": {
+        "maximum_edge_length_change_m": 0.0,
+        "max_vertex_displacement_m": 0.0
+      },
+      "Head physically rooted brown-gray scales/setae": {
+        "maximum_edge_length_change_m": 0.0,
+        "max_vertex_displacement_m": 0.0
+      },
+      "Thorax physically rooted brown-gray scales/setae": {
+        "maximum_edge_length_change_m": 0.0,
+        "max_vertex_displacement_m": 0.0
+      },
+      "Abdomen physically rooted brown-gray scales/setae": {
+        "maximum_edge_length_change_m": 0.0,
+        "max_vertex_displacement_m": 0.0
+      },
+      "Fore.L actual-contour fine scale fringe": {
+        "maximum_edge_length_change_m": 2.689088090453173e-09,
+        "max_vertex_displacement_m": 0.013049346540382792
+      },
+      "Fore.R actual-contour fine scale fringe": {
+        "maximum_edge_length_change_m": 2.9076393795629573e-09,
+        "max_vertex_displacement_m": 0.012517036916534956
+      },
+      "Hind.L actual-contour fine scale fringe": {
+        "maximum_edge_length_change_m": 2.2373587046898517e-09,
+        "max_vertex_displacement_m": 0.00929864998615052
+      },
+      "Hind.R actual-contour fine scale fringe": {
+        "maximum_edge_length_change_m": 2.787562180539763e-09,
+        "max_vertex_displacement_m": 0.009138235905173278
+      }
+    },
+    "scope": "Bounded manually authored static pose, not observed flight or complete clearance."
+  },
+  "wing_root_distance_check": {
+    "Fore.L": {
+      "min_near_root_surface_distance_m": 2.124837465089513e-06,
+      "bone_head_min_vertex_distance_m": 1.714029349428697e-05,
+      "scope": "distance observation only, intended biological overlap/attachment; no motion clearance certification"
+    },
+    "Fore.R": {
+      "min_near_root_surface_distance_m": 2.1172747437958606e-05,
+      "bone_head_min_vertex_distance_m": 1.613493077456951e-05,
+      "scope": "distance observation only, intended biological overlap/attachment; no motion clearance certification"
+    },
+    "Hind.L": {
+      "min_near_root_surface_distance_m": 4.6833729356876574e-06,
+      "bone_head_min_vertex_distance_m": 1.1999996787036144e-05,
+      "scope": "distance observation only, intended biological overlap/attachment; no motion clearance certification"
+    },
+    "Hind.R": {
+      "min_near_root_surface_distance_m": 3.868691419484094e-05,
+      "bone_head_min_vertex_distance_m": 1.1999996787036144e-05,
+      "scope": "distance observation only, intended biological overlap/attachment; no motion clearance certification"
+    }
+  },
+  "nonfinite": 0,
+  "degenerate_geometry": 0,
+  "degenerate_metric_uv": 0,
+  "nonmanifold_edges": 0,
+  "skin_weights": "all one exact normalized weight to existing bone; no implied live motion"
+}

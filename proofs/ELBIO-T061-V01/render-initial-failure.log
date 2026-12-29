@@ -1,0 +1,30 @@
+Blender 4.3.2
+Read blend: "/tmp/elbio-fox-wave08/ELBIO-T061-V01-RedFox-V2.blend"
+Fra:369 Mem:62.82M (Peak 62.82M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Object_49
+Fra:369 Mem:64.84M (Peak 64.84M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Object_48
+Fra:369 Mem:66.84M (Peak 66.84M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:369 Mem:66.02M (Peak 66.84M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading Image_2
+Fra:369 Mem:66.02M (Peak 66.84M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading Image_0
+Fra:369 Mem:74.03M (Peak 82.03M) | Time:00:00.14 | Mem:4.00M, Peak:4.00M | Scene, ViewLayer | Updating Images | Loading Image_1
+Fra:369 Mem:64.16M (Peak 86.04M) | Time:00:00.18 | Mem:12.00M, Peak:12.00M | Scene, ViewLayer | Waiting for render to start
+Failed to denoise, build has no OpenImageDenoise support
+Fra:369 Mem:64.17M (Peak 86.04M) | Time:00:00.18 | Mem:12.00M, Peak:12.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:369 Mem:64.17M (Peak 86.04M) | Time:00:00.18 | Mem:12.00M, Peak:12.00M | Scene, ViewLayer | Updating Scene
+Fra:369 Mem:64.17M (Peak 86.04M) | Time:00:00.18 | Mem:12.00M, Peak:12.00M | Scene, ViewLayer | Updating Shaders
+Fra:369 Mem:64.25M (Peak 86.04M) | Time:00:00.19 | Mem:12.01M, Peak:12.01M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:369 Mem:64.25M (Peak 86.04M) | Time:00:00.19 | Mem:12.01M, Peak:12.01M | Scene, ViewLayer | Failed to denoise, build has no OpenImageDenoise support
+Traceback (most recent call last):
+  File "/tmp/elbio-fox-wave08/render-fox.py", line 13, in <module>
+    hair.hide_render=not include;s.render.filepath=str(D/('v2-groom-'+('on'if include else'off')+'-'+k+'.jpg'));bpy.ops.render.render(write_still=True)
+                                                                                                                ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/share/blender/scripts/modules/bpy/ops.py", line 109, in __call__
+    ret = _op_call(self.idname_py(), kw)
+RuntimeError: Error: Failed to denoise, build has no OpenImageDenoise support
+Error: Failed to denoise, build has no OpenImageDenoise support
+
+
+Error: script failed, file: 'render-fox.py', exiting.
+Error: Failed to denoise, build has no OpenImageDenoise support
+Error: Failed to denoise, build has no OpenImageDenoise support
+
+Blender quit

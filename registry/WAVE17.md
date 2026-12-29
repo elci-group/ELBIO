@@ -1,0 +1,2 @@
+# ELBIO Wave17
+34 physical candidates / 966 planned / 0 production-qualified. T028-V01 fruiting fennel pondweed, 39 branches, 162 leaves and annular sheaths, 60 fruits, 28 roots; 56,768 native triangles, 518 closed components. Same native depth, 10,230/40,811 TexMat writes, 2,506/12,191 changed RGB. Original source-backed art, not scan or placement. Asset [private delivery reference omitted] SHA 598437b6c0d5a654553b8592019e3ddbbc64f8321f2abb26ea32fc212ca2ae37. Other999 rows exact.

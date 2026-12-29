@@ -1,0 +1,11 @@
+{
+  "v3": {
+    "top70_green_proxy_pixels": 48644,
+    "fraction": 0.09524592731829574
+  },
+  "v4": {
+    "top70_green_proxy_pixels": 87292,
+    "fraction": 0.17091948621553885
+  },
+  "warning": "Same approximate front camera and asset lighting, sample count changed 32 to28; JPEG simple green mask not physical canopy coverage/LAI."
+}

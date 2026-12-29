@@ -1,0 +1,16 @@
+[
+  {
+    "file": "botanical.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/FMIB_37586_Fennel-leaved_pondweed_%28Potamogeton_pectinatus%29.jpeg",
+    "bytes": 69493,
+    "sha256": "d1fccbe92364aa6d97f50bcb6b2a39d13e8649926c2a90882ddc6cec48e7a101",
+    "http": 200
+  },
+  {
+    "file": "shoot.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/PotamogetonPectinatus2.jpg",
+    "bytes": 1506876,
+    "sha256": "e5785d8f47397be97c46c425f2bcefe297287a85676f8e5fd851a118351526ce",
+    "http": 200
+  }
+]

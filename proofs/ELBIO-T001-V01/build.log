@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/tmp/black-poplar-1235/build.py", line 129, in <module>
+    bpy.ops.wm.save_as_mainfile(filepath=str(P/'Black-Poplar-PN001-Two-Stages.blend'),compress=True)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/share/blender/scripts/modules/bpy/ops.py", line 109, in __call__
+    ret = _op_call(self.idname_py(), kw)
+RuntimeError: Error: No space left on device
+
+Error: No space left on device
+Blender 4.3.2
+
+Blender quit

@@ -1,0 +1,98 @@
+{
+  "source_sha256": "9a1ce371dacf42a1edb49915a8ad1b8948232de14be6174897383961b03fa059",
+  "original_imported_vertices": 511711,
+  "original_imported_triangles": 1021760,
+  "raw_original_bounds": [
+    [
+      -2.755089521408081,
+      -4.211381912231445,
+      -0.05316972732543945
+    ],
+    [
+      2.4324088096618652,
+      4.008240222930908,
+      5.492094993591309
+    ]
+  ],
+  "original_source_edge_histogram": {
+    "2": 1532529,
+    "1": 222
+  },
+  "reduced_vertices": 123414,
+  "reduced_triangles": 245221,
+  "reduced_edge_histogram": {
+    "2": 367803,
+    "1": 57,
+    "0": 55
+  },
+  "nominal_bounds_m": [
+    [
+      -0.004053291864693165,
+      -0.002636752789840102,
+      -0.0035774935968220234
+    ],
+    [
+      0.003820166690275073,
+      0.002947333035990596,
+      0.00294951512478292
+    ]
+  ],
+  "nominal_scale_mm_per_raw_unit": 1.0,
+  "source_units_exactly_documented": false,
+  "source_rotation_columns": [
+    [
+      0.006107241555115156,
+      -0.9542311405685938,
+      0.29900774566848276
+    ],
+    [
+      0.9870133718888681,
+      0.053751357152658386,
+      0.15137831851627537
+    ],
+    [
+      -0.16052197766397902,
+      0.2942001393157521,
+      0.9421671681360146
+    ]
+  ],
+  "source_centre": [
+    -0.19533634185791016,
+    0.10076522827148438,
+    2.783018112182617
+  ],
+  "geometry_surface_deviation": {
+    "source_to_reduced": {
+      "n": 8733,
+      "nearest_surface_original_stl_units_quantile_0_50_95_99_100": [
+        0.0,
+        8.337537292391062e-05,
+        0.0002650905575137585,
+        0.0003718232607934628,
+        0.0006586916861124337
+      ]
+    },
+    "reduced_to_source": {
+      "n": 4021,
+      "nearest_surface_original_stl_units_quantile_0_50_95_99_100": [
+        0.0,
+        0.000111938345071394,
+        0.0003139370237477124,
+        0.0004148416570387781,
+        0.0006165504455566406
+      ]
+    }
+  },
+  "material_counts": {
+    "80": 95453,
+    "78": 27684,
+    "81": 78473,
+    "77": 32246,
+    "83": 6111,
+    "79": 5254
+  },
+  "source_rooted_hairs": 7200,
+  "hair_vertices": 113152,
+  "hair_triangles": 191488,
+  "scope": "Actual CT externally processed homogeneous specimen. Geometry original source reduction, synthetic pigment/hair materials, not optical measurement or live animal, role masks provisional."
+}

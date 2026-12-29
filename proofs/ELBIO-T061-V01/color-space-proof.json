@@ -1,0 +1,19 @@
+{
+  "source_png_top_left_pixel_xy": [
+    377,
+    495
+  ],
+  "independent_png_rgb_8bit": [
+    184,
+    110,
+    46
+  ],
+  "actual_blender_bottom_origin_pixel": [
+    0.7215686440467834,
+    0.43137258291244507,
+    0.18039216101169586
+  ],
+  "source_color_space": "sRGB",
+  "difference_max": 3.389283720345304e-08,
+  "scope": "Source image pixels are nonlinear sRGB; guard Pigment decoded to linear once; native Source Point RGB stored as sRGB sample; native linear groom Pigment encoded once."
+}

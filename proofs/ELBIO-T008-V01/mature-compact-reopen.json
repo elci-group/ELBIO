@@ -1,0 +1,29 @@
+{
+  "actual_reopened_leaf_instances": 17524,
+  "exact_canonical_point_ids": 17524,
+  "max_position_error_m": 0.0,
+  "max_scale_error_m": 0.0,
+  "max_matrix_entry_error": 4.470348358154297e-08,
+  "other_mesh_count_match": {
+    "Spindle \u00b7 grey woody stems and angular young shoots": {
+      "vertices": 125244,
+      "faces": 111726,
+      "triangles": 241356
+    },
+    "Spindle \u00b7 petioles and fruit pedicels": {
+      "vertices": 357804,
+      "faces": 278292,
+      "triangles": 636096
+    },
+    "Spindle \u00b7 raised pinnate veins": {
+      "vertices": 1331824,
+      "faces": 332956,
+      "triangles": 665912
+    },
+    "Spindle \u00b7 four-lobed capsules and orange arils": {
+      "vertices": 659740,
+      "faces": 695008,
+      "triangles": 1255680
+    }
+  }
+}

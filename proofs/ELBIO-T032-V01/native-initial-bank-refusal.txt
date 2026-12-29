@@ -1,0 +1,1 @@
+Initial isolated bank loader refusal: constructed second occupancy bitmask incorrectly (12 bits, needed 14 including stock 64/65); fixed header construction, never changed stock or bypassed loader.

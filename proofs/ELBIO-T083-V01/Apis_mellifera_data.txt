@@ -1,0 +1,10 @@
+Order: Hymenoptera 
+Family: Apidae 
+Species: Apis mellifera 
+Stage: adult 
+Origin: Ghent University, October 2022 
+Classification: October 2022 by Ellen Danneels, Ghent University
+Preservation: In 70% ethanol in Falcon tube 
+Scanning: Scanned using micro CT imaging at the Centre for X-ray Tomography of Ghent University (Ghent, Belgium). 
+Post-Processing: Model processed by Felipe Ribas using Blender. 
+Publication Date: 28/03/2024

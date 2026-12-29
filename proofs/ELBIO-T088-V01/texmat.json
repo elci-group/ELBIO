@@ -1,0 +1,31 @@
+{
+  "isolation": "local optical bank copy only; no user bank mutation",
+  "pages": [
+    {
+      "page": 66,
+      "role": "wing scales",
+      "roughness_assumed": 0.73,
+      "sha256": "ac00cda311e5bc42674de8ada616cdf1883f50e04ba65114bad040d69ec92966"
+    },
+    {
+      "page": 67,
+      "role": "cuticle",
+      "roughness_assumed": 0.48,
+      "sha256": "a12c3a8e008e8f810d6d840e27a0dd788ed19388b0f9a0c6b06a17c078f1f10d"
+    },
+    {
+      "page": 68,
+      "role": "compound eye",
+      "roughness_assumed": 0.31,
+      "sha256": "1805ad3b03a59a4041c21b6bb492a14e9bb6bc8545bb89c858df3ed55211f2a6"
+    },
+    {
+      "page": 69,
+      "role": "setae",
+      "roughness_assumed": 0.84,
+      "sha256": "b54d68c361b7a5192e45df92e6d2585f387f5c8eeec3f97451348da87ac7ee48"
+    }
+  ],
+  "bank_sha256": "fb47252481eba5b71cb6eefd6205ecb54d2cd3933f6c4973337b396a88b81d70",
+  "source_bank_sha256": "e539144e6c148f17718b9939fdfc750dc1f8a39dc957a7b7506763e0d854d9a3"
+}

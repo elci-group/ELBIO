@@ -1,0 +1,53 @@
+Blender 4.3.2
+Fra:1 Mem:30.77M (Peak 31.76M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PN age 45 • coherent swept wood paths
+Fra:1 Mem:44.40M (Peak 44.40M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | P. nigra leaf blade • metric scale parameter
+Fra:1 Mem:44.81M (Peak 45.69M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PN age 45 • lamina point instances
+Fra:1 Mem:45.17M (Peak 45.69M) | Time:00:00.33 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Poplar flattened petiole • normalized geometry
+Fra:1 Mem:45.17M (Peak 45.69M) | Time:00:00.33 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PN age 45 • exact woody attachment petioles
+Fra:1 Mem:38.34M (Peak 45.69M) | Time:00:00.55 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:33.36M (Peak 45.69M) | Time:00:00.63 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:33.36M (Peak 45.69M) | Time:00:00.64 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:33.36M (Peak 45.69M) | Time:00:00.64 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:33.36M (Peak 45.69M) | Time:00:00.64 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:33.45M (Peak 45.69M) | Time:00:00.64 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:33.45M (Peak 45.69M) | Time:00:00.64 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:33.45M (Peak 45.69M) | Time:00:00.64 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:33.45M (Peak 45.69M) | Time:00:00.64 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:33.45M (Peak 45.69M) | Time:00:00.64 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:33.45M (Peak 45.69M) | Time:00:00.64 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:48.59M (Peak 48.59M) | Time:00:00.66 | Mem:14.66M, Peak:14.66M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:48.59M (Peak 48.59M) | Time:00:00.66 | Mem:14.66M, Peak:14.66M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:48.59M (Peak 48.59M) | Time:00:00.66 | Mem:14.66M, Peak:14.66M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:48.59M (Peak 48.59M) | Time:00:00.66 | Mem:14.66M, Peak:14.66M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:50.11M (Peak 50.11M) | Time:00:00.67 | Mem:14.66M, Peak:14.66M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:55.16M (Peak 55.16M) | Time:00:00.69 | Mem:14.66M, Peak:14.66M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:50.77M (Peak 55.16M) | Time:00:00.69 | Mem:15.32M, Peak:15.32M | Scene, ViewLayer | Updating Geometry BVH Poplar flattened petiole • normalized geometry 2/2 | Building BVH
+Fra:1 Mem:50.77M (Peak 55.16M) | Time:00:00.69 | Mem:15.32M, Peak:15.32M | Scene, ViewLayer | Updating Geometry BVH P. nigra leaf blade • metric scale parameter 1/2 | Building BVH
+Fra:1 Mem:50.77M (Peak 55.16M) | Time:00:00.69 | Mem:15.32M, Peak:15.32M | Scene, ViewLayer | Updating Geometry BVH P. nigra leaf blade • metric scale parameter 1/2 | Building BVH 0%
+Fra:1 Mem:50.77M (Peak 55.16M) | Time:00:00.70 | Mem:15.33M, Peak:15.34M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:51.26M (Peak 55.16M) | Time:00:00.70 | Mem:15.33M, Peak:15.34M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:51.26M (Peak 55.16M) | Time:00:00.92 | Mem:42.73M, Peak:45.77M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:51.26M (Peak 55.16M) | Time:00:00.92 | Mem:42.73M, Peak:45.77M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:54.91M (Peak 55.16M) | Time:00:00.92 | Mem:42.73M, Peak:45.77M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:54.91M (Peak 55.16M) | Time:00:00.92 | Mem:46.39M, Peak:46.39M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:54.91M (Peak 55.16M) | Time:00:00.93 | Mem:46.88M, Peak:46.88M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:55.16M (Peak 55.16M) | Time:00:00.93 | Mem:47.12M, Peak:47.12M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:55.16M (Peak 55.16M) | Time:00:00.93 | Mem:47.12M, Peak:47.12M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:55.16M (Peak 55.16M) | Time:00:00.93 | Mem:47.12M, Peak:47.12M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:55.16M (Peak 55.16M) | Time:00:00.93 | Mem:47.21M, Peak:47.21M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:55.16M (Peak 55.16M) | Time:00:00.93 | Mem:47.21M, Peak:47.21M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:55.65M (Peak 55.65M) | Time:00:00.93 | Mem:47.69M, Peak:47.69M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:55.65M (Peak 55.65M) | Time:00:00.93 | Mem:47.69M, Peak:47.69M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:55.65M (Peak 55.65M) | Time:00:00.93 | Mem:47.61M, Peak:47.69M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:55.65M (Peak 55.65M) | Time:00:00.93 | Mem:47.70M, Peak:47.70M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:55.65M (Peak 55.65M) | Time:00:00.93 | Mem:47.70M, Peak:47.70M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:56.63M (Peak 56.63M) | Time:00:00.94 | Mem:47.70M, Peak:47.70M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:70.09M (Peak 70.09M) | Time:00:01.35 | Remaining:00:09.39 | Mem:61.16M, Peak:61.16M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:76.08M (Peak 88.04M) | Time:00:06.89 | Mem:61.16M, Peak:61.16M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:76.08M (Peak 88.04M) | Time:00:06.89 | Mem:61.16M, Peak:61.16M | Scene, ViewLayer | Finished
+Saved: '/tmp/black-poplar-1235/age45-v2.jpg'
+Time: 00:07.27 (Saving: 00:00.28)
+
+Info: Saved "Black-Poplar-PN001-Age45.blend"
+
+Blender quit

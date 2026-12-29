@@ -1,0 +1,80 @@
+Blender 4.3.2
+Read blend: "/tmp/elbio-inverts-wave02/v3/ELBIO-T088-V01-Peacock.blend"
+Fra:16 Mem:30.97M (Peak 30.97M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Hind.R layered membrane
+Fra:16 Mem:31.10M (Peak 31.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fine abdomen setae
+Fra:16 Mem:32.27M (Peak 32.27M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Densely rooted thorax setae
+Fra:16 Mem:33.60M (Peak 33.60M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Coiled proboscis
+Fra:16 Mem:33.89M (Peak 33.89M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Tarsi + claws leg2.L
+Fra:16 Mem:33.90M (Peak 33.90M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Tibia leg2.L
+Fra:16 Mem:33.90M (Peak 33.90M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Coxa/femur leg2.L
+Fra:16 Mem:33.91M (Peak 33.91M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Tarsi + claws leg1.L
+Fra:16 Mem:33.91M (Peak 33.91M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Tibia leg1.L
+Fra:16 Mem:33.92M (Peak 33.92M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Coxa/femur leg1.L
+Fra:16 Mem:33.92M (Peak 33.92M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Tarsi + claws leg0.L
+Fra:16 Mem:33.92M (Peak 33.92M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Tibia leg0.L
+Fra:16 Mem:33.93M (Peak 33.93M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Coxa/femur leg0.L
+Fra:16 Mem:34.02M (Peak 34.02M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Clubbed antenna L
+Fra:16 Mem:33.95M (Peak 34.02M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compound eye L
+Fra:16 Mem:34.26M (Peak 34.26M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Tarsi + claws leg2.R
+Fra:16 Mem:34.27M (Peak 34.27M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Tibia leg2.R
+Fra:16 Mem:34.27M (Peak 34.27M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Coxa/femur leg2.R
+Fra:16 Mem:34.27M (Peak 34.27M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Tarsi + claws leg1.R
+Fra:16 Mem:34.28M (Peak 34.28M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Tibia leg1.R
+Fra:16 Mem:34.02M (Peak 34.28M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Coxa/femur leg1.R
+Fra:16 Mem:34.02M (Peak 34.28M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fore.R layered membrane
+Fra:16 Mem:34.03M (Peak 34.28M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Tarsi + claws leg0.R
+Fra:16 Mem:34.63M (Peak 34.63M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Tibia leg0.R
+Fra:16 Mem:34.64M (Peak 34.64M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Coxa/femur leg0.R
+Fra:16 Mem:34.64M (Peak 34.64M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Clubbed antenna R
+Fra:16 Mem:34.65M (Peak 34.65M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compound eye R
+Fra:16 Mem:34.71M (Peak 34.71M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Head · distinct head capsule
+Fra:16 Mem:34.90M (Peak 34.90M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Abdomen · segmented tapered cuticle
+Fra:16 Mem:35.02M (Peak 35.02M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Thorax · tapered meso/metathorax
+Fra:16 Mem:35.07M (Peak 35.07M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fore.L layered membrane
+Fra:16 Mem:36.26M (Peak 36.26M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Hind.L layered membrane
+Fra:16 Mem:37.92M (Peak 37.92M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:16 Mem:34.39M (Peak 37.92M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading bottom.png
+Fra:16 Mem:34.39M (Peak 37.92M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading top.png
+Fra:16 Mem:55.08M (Peak 78.89M) | Time:00:00.20 | Mem:22.22M, Peak:22.22M | Scene, ViewLayer | Waiting for render to start
+Fra:16 Mem:55.08M (Peak 78.89M) | Time:00:00.20 | Mem:22.22M, Peak:22.22M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:16 Mem:55.08M (Peak 78.89M) | Time:00:00.20 | Mem:22.22M, Peak:22.22M | Scene, ViewLayer | Updating Scene
+Fra:16 Mem:55.08M (Peak 78.89M) | Time:00:00.20 | Mem:22.22M, Peak:22.22M | Scene, ViewLayer | Updating Shaders
+Fra:16 Mem:55.18M (Peak 78.89M) | Time:00:00.20 | Mem:22.23M, Peak:22.23M | Scene, ViewLayer | Updating Procedurals
+Fra:16 Mem:55.18M (Peak 78.89M) | Time:00:00.20 | Mem:22.23M, Peak:22.23M | Scene, ViewLayer | Updating Background
+Fra:16 Mem:55.18M (Peak 78.89M) | Time:00:00.20 | Mem:22.23M, Peak:22.23M | Scene, ViewLayer | Updating Camera
+Fra:16 Mem:55.18M (Peak 78.89M) | Time:00:00.20 | Mem:22.23M, Peak:22.23M | Scene, ViewLayer | Updating Meshes Flags
+Fra:16 Mem:55.18M (Peak 78.89M) | Time:00:00.20 | Mem:22.23M, Peak:22.23M | Scene, ViewLayer | Updating Objects
+Fra:16 Mem:55.18M (Peak 78.89M) | Time:00:00.20 | Mem:22.23M, Peak:22.23M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:16 Mem:55.19M (Peak 78.89M) | Time:00:00.20 | Mem:22.24M, Peak:22.24M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:16 Mem:55.19M (Peak 78.89M) | Time:00:00.20 | Mem:22.24M, Peak:22.24M | Scene, ViewLayer | Updating Particle Systems
+Fra:16 Mem:55.19M (Peak 78.89M) | Time:00:00.20 | Mem:22.24M, Peak:22.24M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:16 Mem:55.19M (Peak 78.89M) | Time:00:00.20 | Mem:22.24M, Peak:22.24M | Scene, ViewLayer | Updating Meshes
+Fra:16 Mem:56.17M (Peak 78.89M) | Time:00:00.21 | Mem:22.24M, Peak:22.24M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:16 Mem:57.70M (Peak 78.89M) | Time:00:00.21 | Mem:22.24M, Peak:22.24M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:16 Mem:57.70M (Peak 78.89M) | Time:00:00.21 | Mem:23.76M, Peak:23.76M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:16 Mem:57.70M (Peak 78.89M) | Time:00:00.21 | Mem:23.76M, Peak:23.76M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:16 Mem:57.70M (Peak 78.89M) | Time:00:00.21 | Mem:25.74M, Peak:25.74M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:16 Mem:57.70M (Peak 78.89M) | Time:00:00.24 | Mem:27.89M, Peak:29.87M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:16 Mem:57.70M (Peak 78.89M) | Time:00:00.24 | Mem:27.89M, Peak:29.87M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:16 Mem:60.14M (Peak 78.89M) | Time:00:00.26 | Mem:27.89M, Peak:29.87M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:16 Mem:60.14M (Peak 78.89M) | Time:00:00.26 | Mem:30.34M, Peak:30.34M | Scene, ViewLayer | Updating Objects Flags
+Fra:16 Mem:60.14M (Peak 78.89M) | Time:00:00.26 | Mem:30.34M, Peak:30.34M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:16 Mem:60.15M (Peak 78.89M) | Time:00:00.26 | Mem:30.34M, Peak:30.34M | Scene, ViewLayer | Updating Images
+Fra:16 Mem:60.15M (Peak 78.89M) | Time:00:00.26 | Mem:30.34M, Peak:30.34M | Scene, ViewLayer | Updating Camera Volume
+Fra:16 Mem:60.15M (Peak 78.89M) | Time:00:00.26 | Mem:30.34M, Peak:30.34M | Scene, ViewLayer | Updating Lookup Tables
+Fra:16 Mem:60.15M (Peak 78.89M) | Time:00:00.26 | Mem:30.42M, Peak:30.42M | Scene, ViewLayer | Updating Lights
+Fra:16 Mem:60.15M (Peak 78.89M) | Time:00:00.26 | Mem:30.42M, Peak:30.42M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:16 Mem:60.15M (Peak 78.89M) | Time:00:00.26 | Mem:30.42M, Peak:30.42M | Scene, ViewLayer | Updating Integrator
+Fra:16 Mem:60.15M (Peak 78.89M) | Time:00:00.26 | Mem:30.42M, Peak:30.42M | Scene, ViewLayer | Updating Film
+Fra:16 Mem:60.15M (Peak 78.89M) | Time:00:00.26 | Mem:30.34M, Peak:30.42M | Scene, ViewLayer | Updating Lookup Tables
+Fra:16 Mem:60.15M (Peak 78.89M) | Time:00:00.26 | Mem:30.42M, Peak:30.42M | Scene, ViewLayer | Updating Baking
+Fra:16 Mem:60.15M (Peak 78.89M) | Time:00:00.26 | Mem:30.42M, Peak:30.42M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:16 Mem:60.15M (Peak 78.89M) | Time:00:00.26 | Mem:30.42M, Peak:30.42M | Scene, ViewLayer | Sample 0/14
+Fra:16 Mem:83.89M (Peak 83.89M) | Time:00:00.93 | Remaining:00:08.68 | Mem:54.17M, Peak:54.17M | Scene, ViewLayer | Sample 1/14
+Fra:16 Mem:94.44M (Peak 115.53M) | Time:00:08.98 | Mem:54.17M, Peak:54.17M | Scene, ViewLayer | Sample 14/14
+Fra:16 Mem:94.44M (Peak 115.53M) | Time:00:08.98 | Mem:54.17M, Peak:54.17M | Scene, ViewLayer | Finished
+Saved: '/tmp/elbio-inverts-wave02/v3/folded-render.png'
+Time: 00:09.80 (Saving: 00:00.78)
+
+
+Blender quit

@@ -1,0 +1,30 @@
+{
+  "exact_source_local_geometry_normals_uv_and_packed_images": true,
+  "source_checksums": {
+    "vertex": "220c9fb73204331915497a1e1b9dd29013b2ec9c801b6b03b30a7157e5bfe04b",
+    "face": "e16808b4d509e4c2acabe860345bc3fe0d344d704d44830ee7ba6dbd26980f8a",
+    "loop": "4f20e64f9762fb2df33b2dca2d2917bf39172396e01fd0d9912da1e07c1697f4",
+    "source_uv": "47e6a7564a3bef4ee366c6e7516b683341017f9eefd770fdc8c8aaa5771a0b28",
+    "normal": "4a08a1c4f633e1a28190074fc62e5ad55857e50affbdbd98d9619e9092e10cb2",
+    "images": {
+      "Image_0": "fcd0d76c0f313f0f7c49c267c4b65772e2a95ffb885d9283e254e6fb74313dbb",
+      "Image_1": "f9453ae0adc256a29d573a11694a880fcd29645fbab773f965b46bec74ac6594"
+    }
+  },
+  "metric_bounds": [
+    [
+      -0.07000001519918442,
+      -0.03201216459274292,
+      -2.6193447411060333e-10
+    ],
+    [
+      0.07000000774860382,
+      0.03201217204332352,
+      0.09231166541576385
+    ]
+  ],
+  "source_stage_hidden_presentation_plane": true,
+  "texmat_face_count": 32700,
+  "skin_bones": 0,
+  "native_game_integrated": false
+}

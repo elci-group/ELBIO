@@ -1,0 +1,98 @@
+ROLE_REFINEMENT Counter({80: 79421, 81: 78473, 77: 44815, 78: 31147, 83: 6111, 79: 5254}) 16128
+Info: Saved "ELBIO-T083-V01-Honeybee-CT-Candidate-V2.blend"
+SAVED {"prior_master": "/tmp/elbio-bee-wave06/ELBIO-T083-V01-Honeybee-CT-Candidate.blend", "prior_master_sha256": "d859cc17919c7776adfdc774d6cd26df62f449b2525a87121e804d044512c431", "source_surface_exact_geometry_index_sha256_before_after": "630ef58b22685b4eb606cc854c65b5594038e00caf90885b3a6d9a2946fb6265", "retagged_source_faces": 16128, "source_roles_after": {"80": 79421, "78": 31147, "77": 44815, "81": 78473, "83": 6111, "79": 5254}, "new_source_rooted_hairs": 1500, "new_hair_triangles": 42548, "lamp_energy_scale": 0.07, "wing_scope": "Blender transmission visual proxy; native still opaque surrogate", "scope": "Color/mask and authored hair update, source raw/CT surface unchanged."}
+Blender 4.3.2
+Read blend: "/tmp/elbio-bee-wave06/ELBIO-T083-V01-Honeybee-CT-Candidate.blend"
+Fra:1 Mem:75.03M (Peak 75.03M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | 01 | ETAIN CT actual external source
+Fra:1 Mem:75.03M (Peak 75.03M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | 03 | additional source-rooted lateral body setae
+Fra:1 Mem:75.52M (Peak 75.52M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | 02 | source-rooted fine hair and sparse plumose branches
+Fra:1 Mem:147.16M (Peak 158.38M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:146.53M (Peak 158.38M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:146.53M (Peak 158.38M) | Time:00:00.49 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:146.53M (Peak 158.38M) | Time:00:00.49 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:146.53M (Peak 158.38M) | Time:00:00.49 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:146.62M (Peak 158.38M) | Time:00:00.49 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:146.62M (Peak 158.38M) | Time:00:00.49 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:146.62M (Peak 158.38M) | Time:00:00.49 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:146.62M (Peak 158.38M) | Time:00:00.49 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:146.62M (Peak 158.38M) | Time:00:00.49 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:146.62M (Peak 158.38M) | Time:00:00.49 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:146.62M (Peak 158.38M) | Time:00:00.49 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:146.62M (Peak 158.38M) | Time:00:00.49 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:146.62M (Peak 158.38M) | Time:00:00.49 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:146.62M (Peak 158.38M) | Time:00:00.49 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:153.93M (Peak 158.38M) | Time:00:00.55 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:189.83M (Peak 189.83M) | Time:00:00.69 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:189.83M (Peak 189.83M) | Time:00:00.69 | Mem:35.91M, Peak:35.91M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:189.83M (Peak 189.83M) | Time:00:00.69 | Mem:35.91M, Peak:35.91M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:189.83M (Peak 189.83M) | Time:00:00.69 | Mem:50.54M, Peak:50.54M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:189.83M (Peak 189.83M) | Time:00:00.91 | Mem:67.97M, Peak:82.60M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:189.83M (Peak 189.83M) | Time:00:00.91 | Mem:67.97M, Peak:82.60M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:206.96M (Peak 206.96M) | Time:00:01.01 | Mem:67.97M, Peak:82.60M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:206.96M (Peak 206.96M) | Time:00:01.01 | Mem:85.10M, Peak:85.10M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:206.96M (Peak 206.96M) | Time:00:01.01 | Mem:85.10M, Peak:85.10M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:206.96M (Peak 206.96M) | Time:00:01.01 | Mem:85.10M, Peak:85.10M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:206.96M (Peak 206.96M) | Time:00:01.01 | Mem:85.10M, Peak:85.10M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:206.96M (Peak 206.96M) | Time:00:01.01 | Mem:85.10M, Peak:85.10M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:206.96M (Peak 206.96M) | Time:00:01.01 | Mem:85.18M, Peak:85.18M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:206.96M (Peak 206.96M) | Time:00:01.01 | Mem:85.18M, Peak:85.18M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:206.96M (Peak 206.96M) | Time:00:01.01 | Mem:85.18M, Peak:85.18M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:206.96M (Peak 206.96M) | Time:00:01.01 | Mem:85.18M, Peak:85.18M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:206.97M (Peak 206.97M) | Time:00:01.01 | Mem:85.10M, Peak:85.18M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:206.97M (Peak 206.97M) | Time:00:01.01 | Mem:85.19M, Peak:85.19M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:206.97M (Peak 206.97M) | Time:00:01.01 | Mem:85.19M, Peak:85.19M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:206.97M (Peak 206.97M) | Time:00:01.01 | Mem:85.19M, Peak:85.19M | Scene, ViewLayer | Sample 0/32
+Fra:1 Mem:244.06M (Peak 244.06M) | Time:00:02.25 | Remaining:00:38.24 | Mem:122.27M, Peak:122.27M | Scene, ViewLayer | Sample 1/32
+Fra:1 Mem:260.54M (Peak 293.50M) | Time:00:27.85 | Mem:122.27M, Peak:122.27M | Scene, ViewLayer | Sample 32/32
+Fra:1 Mem:260.54M (Peak 293.50M) | Time:00:27.85 | Mem:122.27M, Peak:122.27M | Scene, ViewLayer | Finished
+Saved: '/tmp/elbio-bee-wave06/bee-hero-final.jpg'
+Time: 00:28.48 (Saving: 00:00.62)
+
+Fra:1 Mem:94.50M (Peak 94.50M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | 01 | ETAIN CT actual external source
+Fra:1 Mem:94.50M (Peak 94.50M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | 02 | source-rooted fine hair and sparse plumose branches
+Fra:1 Mem:94.50M (Peak 94.50M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | 03 | additional source-rooted lateral body setae
+Fra:1 Mem:147.16M (Peak 162.77M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:146.53M (Peak 162.77M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:146.53M (Peak 162.77M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:146.53M (Peak 162.77M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:146.53M (Peak 162.77M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:146.62M (Peak 162.77M) | Time:00:00.09 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:146.62M (Peak 162.77M) | Time:00:00.09 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:146.62M (Peak 162.77M) | Time:00:00.09 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:146.62M (Peak 162.77M) | Time:00:00.09 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:146.62M (Peak 162.77M) | Time:00:00.10 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:146.62M (Peak 162.77M) | Time:00:00.10 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:146.62M (Peak 162.77M) | Time:00:00.10 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:146.62M (Peak 162.77M) | Time:00:00.10 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:146.62M (Peak 162.77M) | Time:00:00.10 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:146.62M (Peak 162.77M) | Time:00:00.10 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:153.93M (Peak 162.77M) | Time:00:00.11 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:189.83M (Peak 189.83M) | Time:00:00.13 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:189.83M (Peak 189.83M) | Time:00:00.13 | Mem:35.91M, Peak:35.91M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:189.83M (Peak 189.83M) | Time:00:00.13 | Mem:35.91M, Peak:35.91M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:189.83M (Peak 189.83M) | Time:00:00.14 | Mem:50.54M, Peak:50.54M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:189.83M (Peak 189.83M) | Time:00:00.30 | Mem:67.97M, Peak:82.60M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:189.83M (Peak 189.83M) | Time:00:00.30 | Mem:67.97M, Peak:82.60M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:206.96M (Peak 206.96M) | Time:00:00.31 | Mem:67.97M, Peak:82.60M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:206.96M (Peak 206.96M) | Time:00:00.31 | Mem:85.10M, Peak:85.10M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:206.96M (Peak 206.96M) | Time:00:00.31 | Mem:85.10M, Peak:85.10M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:206.96M (Peak 206.96M) | Time:00:00.31 | Mem:85.10M, Peak:85.10M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:206.96M (Peak 206.96M) | Time:00:00.31 | Mem:85.10M, Peak:85.10M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:206.96M (Peak 206.96M) | Time:00:00.31 | Mem:85.10M, Peak:85.10M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:206.96M (Peak 206.96M) | Time:00:00.31 | Mem:85.18M, Peak:85.18M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:206.96M (Peak 206.96M) | Time:00:00.31 | Mem:85.18M, Peak:85.18M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:206.96M (Peak 206.96M) | Time:00:00.31 | Mem:85.18M, Peak:85.18M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:206.96M (Peak 206.96M) | Time:00:00.31 | Mem:85.18M, Peak:85.18M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:206.97M (Peak 206.97M) | Time:00:00.31 | Mem:85.10M, Peak:85.18M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:206.97M (Peak 206.97M) | Time:00:00.31 | Mem:85.19M, Peak:85.19M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:206.97M (Peak 206.97M) | Time:00:00.31 | Mem:85.19M, Peak:85.19M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:206.97M (Peak 206.97M) | Time:00:00.31 | Mem:85.19M, Peak:85.19M | Scene, ViewLayer | Sample 0/32
+Fra:1 Mem:244.06M (Peak 244.06M) | Time:00:01.73 | Remaining:00:43.85 | Mem:122.27M, Peak:122.27M | Scene, ViewLayer | Sample 1/32
+Fra:1 Mem:244.06M (Peak 244.06M) | Time:00:14.74 | Remaining:00:12.73 | Mem:122.27M, Peak:122.27M | Scene, ViewLayer | Sample 17/32
+Fra:1 Mem:260.54M (Peak 293.50M) | Time:00:27.85 | Mem:122.27M, Peak:122.27M | Scene, ViewLayer | Sample 32/32
+Fra:1 Mem:260.54M (Peak 293.50M) | Time:00:27.85 | Mem:122.27M, Peak:122.27M | Scene, ViewLayer | Finished
+Saved: '/tmp/elbio-bee-wave06/bee-dorsal-final.jpg'
+Time: 00:28.13 (Saving: 00:00.26)
+
+
+Blender quit

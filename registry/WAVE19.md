@@ -1,0 +1,2 @@
+# ELBIO Wave19
+35 physical candidates/965 planned/0 production qualified. One new T013-V01 Curled dock mature fruiting candidate. 269716T, 6030 closed components, 695 fruits, 2085 valves. Native optical A/B and exact repeat passed; visual quality, lifecycle, placement, live integration remain HOLD. Master [private delivery reference omitted]; proof [private delivery reference omitted] SHA 9f7231fb0d47c41b542d14c44e0ccdae5d8ce09f633fedaab6f8cee5ef562ad0; review [private delivery reference omitted]. 999 rows unchanged.

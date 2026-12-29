@@ -1,0 +1,14 @@
+{
+  "AceCam_BR01_P6T5_2020-03-27_q2_ULS-off.laz": {
+    "sha256": "4f1efbda3c6752bdfec01906d46da94e2fcbd7db408e6776923fbc5d145226bf"
+  },
+  "AceCam_BR01_P6T5_2019-12-04_q3_ULS-off.laz": {
+    "sha256": "3644342027f0f3d904439bdaa12187fa12d1d3014b551d44a8036904d84796df"
+  },
+  "AceCam_BR01_P6T5_2019-09-12_q3_ULS-on.laz": {
+    "sha256": "c8afd65699931b9eac71259607e4cf95b34f2668958fe8ff53665664e034187c"
+  },
+  "AceCam_BR01_P6T5_2019-07-05_q3_ALS-on.laz": {
+    "sha256": "fc0666fcdf0ab6fa795fcb45b46ff0cabe8e5085a450fa80c6be137b1e607639"
+  }
+}

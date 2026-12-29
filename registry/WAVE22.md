@@ -1,0 +1,2 @@
+# ELBIO Wave22
+37 physical candidates/963 planned/0 production qualified. One new T017-V01 flowering barren brome. 50192 native triangles, 897 closed components; whole/macro 8007/44401 TexMat writes, 2869/16394 changed pixels; OFF0, exact depth/repeats and corrupt-bank rejection. Actual host only. HOLD appearance, LOD, lifecycle, surveyed placement, live. Master [private delivery reference omitted]; proof [private delivery reference omitted] SHA 3f049ee8480febf38755ede7b435db5df8961889f2a8c71e3e14a40abae754d9; review [private delivery reference omitted]. 999 rows unchanged.

@@ -1,0 +1,43 @@
+{
+  "isolation": "local optical bank copy only; no user bank mutation",
+  "pages": [
+    {
+      "page": 66,
+      "role": "clear membranous cuticle (transmission HOLD)",
+      "roughness_assumed": 0.115,
+      "sha256": "d8eaea191f4461fbec5e523a985034faf0670d583a93635ef69b4a79bab03497"
+    },
+    {
+      "page": 67,
+      "role": "wing veins and pterostigma",
+      "roughness_assumed": 0.46,
+      "sha256": "e6ff9724a3e523f6defb1c2efdc73c6e000bc63496e72554a0d14a9dbdc52b31"
+    },
+    {
+      "page": 68,
+      "role": "segmented chitin",
+      "roughness_assumed": 0.53,
+      "sha256": "b2ea5143527f658bf4e535469abb2abf9300b67abbc3649271e8bc5356ffc917"
+    },
+    {
+      "page": 69,
+      "role": "pruinescent abdominal cuticle",
+      "roughness_assumed": 0.73,
+      "sha256": "09fa5c9bf4de7958b8e3637f59183ff1590e6cf1481a900c42b1c7f8ee23d022"
+    },
+    {
+      "page": 70,
+      "role": "compound eye",
+      "roughness_assumed": 0.3,
+      "sha256": "fdb4af529ad69e24fa31e105048851e18862445fec715200c8087ce4090a2369"
+    },
+    {
+      "page": 71,
+      "role": "setae",
+      "roughness_assumed": 0.86,
+      "sha256": "7889a7ba1a849012ca0727caacefe1366044ca1e024a345eb519e92a84c7eadd"
+    }
+  ],
+  "bank_sha256": "5700f69017d32f9e0480cceacb147e8aa276c3197e1e8acb1f107bc119842a92",
+  "source_bank_sha256": "e539144e6c148f17718b9939fdfc750dc1f8a39dc957a7b7506763e0d854d9a3"
+}

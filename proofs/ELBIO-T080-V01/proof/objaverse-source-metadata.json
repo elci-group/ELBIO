@@ -1,0 +1,170 @@
+{
+  "uri": "https://api.sketchfab.com/v3/models/e46b8aa109a14be99876fc8805c6d51b",
+  "uid": "e46b8aa109a14be99876fc8805c6d51b",
+  "name": "\u30b3\u30a4 \u9bc9 Common Carp, Cyprinus carpio",
+  "staffpickedAt": null,
+  "viewCount": 225,
+  "likeCount": 11,
+  "animationCount": 0,
+  "viewerUrl": "https://sketchfab.com/3d-models/e46b8aa109a14be99876fc8805c6d51b",
+  "embedUrl": "https://sketchfab.com/models/e46b8aa109a14be99876fc8805c6d51b/embed",
+  "commentCount": 2,
+  "isDownloadable": true,
+  "publishedAt": "2022-07-04T04:30:54.764555",
+  "tags": [
+    {
+      "name": "fish",
+      "slug": "fish",
+      "uri": "https://api.sketchfab.com/v3/tags/fish"
+    },
+    {
+      "name": "common",
+      "slug": "common",
+      "uri": "https://api.sketchfab.com/v3/tags/common"
+    },
+    {
+      "name": "carp",
+      "slug": "carp",
+      "uri": "https://api.sketchfab.com/v3/tags/carp"
+    },
+    {
+      "name": "cyprinus",
+      "slug": "cyprinus",
+      "uri": "https://api.sketchfab.com/v3/tags/cyprinus"
+    },
+    {
+      "name": "ffishasia",
+      "slug": "ffishasia",
+      "uri": "https://api.sketchfab.com/v3/tags/ffishasia"
+    },
+    {
+      "name": "carpio",
+      "slug": "carpio",
+      "uri": "https://api.sketchfab.com/v3/tags/carpio"
+    }
+  ],
+  "categories": [
+    {
+      "name": "animals-pets"
+    },
+    {
+      "name": "science-technology"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "3c4240b37e0440d5b7e8eae6297d60d2",
+        "size": 155734,
+        "width": 1920,
+        "url": "https://media.sketchfab.com/models/e46b8aa109a14be99876fc8805c6d51b/thumbnails/7b493ceaaa804d6ebac801ccb08aad68/d78425ae5af54d6fb87ab0d5edcd35d1.jpeg",
+        "height": 1080
+      },
+      {
+        "uid": "bed2e42657b648168edd53719c058c34",
+        "size": 46452,
+        "width": 1024,
+        "url": "https://media.sketchfab.com/models/e46b8aa109a14be99876fc8805c6d51b/thumbnails/7b493ceaaa804d6ebac801ccb08aad68/fe6d22d37fc048d2a15d35d69b375a6b.jpeg",
+        "height": 576
+      },
+      {
+        "uid": "2bf283c0e075442d9dbd5e84d2b87c55",
+        "size": 25716,
+        "width": 720,
+        "url": "https://media.sketchfab.com/models/e46b8aa109a14be99876fc8805c6d51b/thumbnails/7b493ceaaa804d6ebac801ccb08aad68/2710d03e1cc545049956353e06a3ff85.jpeg",
+        "height": 405
+      },
+      {
+        "uid": "f8d52aa264c64915b0724679e7d84a70",
+        "size": 4891,
+        "width": 256,
+        "url": "https://media.sketchfab.com/models/e46b8aa109a14be99876fc8805c6d51b/thumbnails/7b493ceaaa804d6ebac801ccb08aad68/db19650c434e47cf8744146cc4a1490e.jpeg",
+        "height": 144
+      },
+      {
+        "uid": "7613eb578c32427b90facfdead2c0425",
+        "size": 1128,
+        "width": 64,
+        "url": "https://media.sketchfab.com/models/e46b8aa109a14be99876fc8805c6d51b/thumbnails/7b493ceaaa804d6ebac801ccb08aad68/ef1578af726e42e8a09e2360106809ce.jpeg",
+        "height": 36
+      }
+    ]
+  },
+  "user": {
+    "uid": "19cfc338f034437189579a2aa1f0e1ff",
+    "username": "ffishAsia-and-floraZia",
+    "displayName": "ffish.asia / floraZia.com",
+    "profileUrl": "https://sketchfab.com/ffishAsia-and-floraZia",
+    "account": "pro",
+    "avatar": {
+      "uri": "https://api.sketchfab.com/v3/avatars/fcacc84a68154e3a98b9f3d1ce7a413a",
+      "images": [
+        {
+          "size": 665,
+          "width": 32,
+          "url": "https://media.sketchfab.com/avatars/fcacc84a68154e3a98b9f3d1ce7a413a/b671f00bdb8d4e6e8500bdb66b61e727.jpeg",
+          "height": 32
+        },
+        {
+          "size": 1061,
+          "width": 48,
+          "url": "https://media.sketchfab.com/avatars/fcacc84a68154e3a98b9f3d1ce7a413a/b749d50bb80b45c0b66f1eaa289272f2.jpeg",
+          "height": 48
+        },
+        {
+          "size": 3053,
+          "width": 90,
+          "url": "https://media.sketchfab.com/avatars/fcacc84a68154e3a98b9f3d1ce7a413a/dbec28e52d1f4e6b8ff6baa0e9551c94.jpeg",
+          "height": 90
+        },
+        {
+          "size": 3622,
+          "width": 100,
+          "url": "https://media.sketchfab.com/avatars/fcacc84a68154e3a98b9f3d1ce7a413a/821da58844df4e568d1939081d023caa.jpeg",
+          "height": 100
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/19cfc338f034437189579a2aa1f0e1ff"
+  },
+  "description": "Saga, Japan. \u4f50\u8cc0\u5e73\u91ce.\nDetail: https://ffish.asia/s/56111\n![](https://ffish.asia/_file/large/84/Q11928_DSC_8096_NEF.jpg)",
+  "faceCount": 1473207,
+  "createdAt": "2022-07-04T04:27:45.991994",
+  "vertexCount": 976801,
+  "isAgeRestricted": false,
+  "archives": {
+    "glb": {
+      "textureCount": 4,
+      "size": 92373148,
+      "type": "glb",
+      "textureMaxResolution": 4096,
+      "faceCount": 1473202,
+      "vertexCount": 1309389
+    },
+    "gltf": {
+      "textureCount": 4,
+      "size": 74346902,
+      "type": "gltf",
+      "textureMaxResolution": 4096,
+      "faceCount": 1473202,
+      "vertexCount": 1309389
+    },
+    "source": {
+      "textureCount": null,
+      "size": 210220405,
+      "type": "source",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    },
+    "usdz": {
+      "textureCount": null,
+      "size": 49989592,
+      "type": "usdz",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    }
+  },
+  "license": "by"
+}

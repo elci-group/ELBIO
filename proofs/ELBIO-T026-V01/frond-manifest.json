@@ -1,0 +1,68 @@
+[
+  {
+    "frond_id": 1,
+    "parameter_length_m": 0.269,
+    "actual_rachis_arc_m": 0.2535276656269338,
+    "stipe_fraction": 0.43,
+    "pinna_alternate_levels": 9,
+    "longest_pinna_m": 0.049,
+    "ultimate_laminae": 187,
+    "sori_geometry_count": 320,
+    "fertile": true
+  },
+  {
+    "frond_id": 2,
+    "parameter_length_m": 0.241,
+    "actual_rachis_arc_m": 0.21796429028248046,
+    "stipe_fraction": 0.46,
+    "pinna_alternate_levels": 9,
+    "longest_pinna_m": 0.046300745374995414,
+    "ultimate_laminae": 187,
+    "sori_geometry_count": 0,
+    "fertile": false
+  },
+  {
+    "frond_id": 3,
+    "parameter_length_m": 0.224,
+    "actual_rachis_arc_m": 0.22350286599414865,
+    "stipe_fraction": 0.45,
+    "pinna_alternate_levels": 8,
+    "longest_pinna_m": 0.04321460652860414,
+    "ultimate_laminae": 165,
+    "sori_geometry_count": 0,
+    "fertile": false
+  },
+  {
+    "frond_id": 4,
+    "parameter_length_m": 0.194,
+    "actual_rachis_arc_m": 0.21492076915492664,
+    "stipe_fraction": 0.48,
+    "pinna_alternate_levels": 8,
+    "longest_pinna_m": 0.03566244104750971,
+    "ultimate_laminae": 165,
+    "sori_geometry_count": 0,
+    "fertile": false
+  },
+  {
+    "frond_id": 5,
+    "parameter_length_m": 0.257,
+    "actual_rachis_arc_m": 0.24569140503926504,
+    "stipe_fraction": 0.46,
+    "pinna_alternate_levels": 10,
+    "longest_pinna_m": 0.04451123829545789,
+    "ultimate_laminae": 209,
+    "sori_geometry_count": 336,
+    "fertile": true
+  },
+  {
+    "frond_id": 6,
+    "parameter_length_m": 0.213,
+    "actual_rachis_arc_m": 0.21111760266915422,
+    "stipe_fraction": 0.43,
+    "pinna_alternate_levels": 8,
+    "longest_pinna_m": 0.03638762767241179,
+    "ultimate_laminae": 165,
+    "sori_geometry_count": 0,
+    "fertile": false
+  }
+]

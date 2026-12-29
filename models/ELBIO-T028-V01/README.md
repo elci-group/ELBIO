@@ -1,0 +1,24 @@
+# ELBIO-T028-V01 — ELBIO-T028-V01.blend
+
+Canonical variant IDs: ELBIO-T028-V01
+
+Exact SHA256: 0b6466a0af21b4c29b1ef454932ce72c2ccf69454932be1c3f24550425c25411
+
+Bytes: 941510
+
+Status: candidate/HOLD; not production-qualified.
+
+Licence and provenance: Original authored geometry; reference only (University of Washington FMIB public domain and Christian Fischer CC BY-SA3.0; no source photo pixels redistributed or texture copied)
+
+# ELBIO T028-V01 — Fennel pondweed (Stuckenia pectinata)
+**Physical candidate; production, SOTA and lifecycle HOLD.** One distinct new sourced taxon-stage, not ten colour variants or an observed individual from Hackney.
+
+**Local evidence.** London Wildlife Trust / Newham SINC April 2025 update, p34, describes the species (historical synonym Potamogeton pectinatus) in the Bow Back Rivers connected to the Lea, below the water surface: https://www.newham.gov.uk/downloads/file/9458/eb070-newham-sinc-review-lwt-april-2025#page=34. Citation was edited 2022; not proof of present individual position, abundance, access or survey. Kew Plants of the World Online https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77099639-1/general-information and WFO https://www.worldfloraonline.org/taxon/wfo-0000771224 document submerged narrow sessile leaves, persistent sheathing stipules, slender branched stems, spaced reproductive whorls and approximately 3.4–4.2mm fruit. Different regional treatments have slightly different ranges. Leaf sheaths here chosen around 8–13mm, blade width 0.76–1.48mm (authored values in organ-manifest), modelled after the slender regional form. No floating leaves. Rooted rhizome and adventitious roots; no tubers invented for fruit-stage specimen.
+
+**Direct visual evidence reviewed.** Public-domain 1924 botanical image no.37586 from University of Washington Freshwater and Marine Image Bank, John W. Titcomb / after Britton & Brown (diagram shows branching habit and separated fruit clusters): https://commons.wikimedia.org/wiki/File:FMIB_37586_Fennel-leaved_pondweed_(Potamogeton_pectinatus).jpeg. Photo by Christian Fischer, 2 July 2011, Lower Saxony, Germany, CC BY-SA 3.0, part of shoot arranged in water: https://commons.wikimedia.org/wiki/File:PotamogetonPectinatus2.jpg (narrow olive green linear leaves, repeatedly forked slender green-brown axes, sheathing nodes). Exact actual image bytes hashed, viewed privately; no original source pixels applied to textures or reproduced in package. Authored geometry and colour parameters from general botanical morphology, not trace or scan of the German sample.
+
+**Geometry and materials.** Three independently authored shoot axes, 39 distinct branching axes, 162 alternate closed laminae and 162 hollow closed annular sheaths (outer/inner walls modelled independently), 3 fruiting spikes with separated whorls of 60 actual external fruits and respective short beaks; 28 slender root segments and single rooted rhizome. Four editable mesh objects, 518 separately closed consistently wound manifold components, 56,768 nondegenerate triangles, all seven TexMat roles finite and valid metric UVs. Real plant tissue layers and anatomy not measured. Adjacent organ attachments overlap at some nodes by design; no union, exact biological topology or clearance claim. Fresh reopened master independent native stream SHA pinned. Model dimensions approx 0.598×0.539×0.827m including below-ground roots, not a complete habitat.
+
+**Proof.** Actual native 1280×720 historical Frame full plant and fruit macro with candidate-local TexMat bank seven roles, old 71 pages unchanged; Luminar OFF zero writes; ON 10,230 / 40,811 role samples, 2,506 / 12,191 changed RGB pixels. Exact depth and repeated decompressed RGB hashes; deliberately corrupted bank rejected. Host only, no title placement. Blender review from fresh reopened master and actual native geometry: morphology recognisable but more sparse/regular than the reference shoot, residual subpixel foliage aliasing and noisy studio appearance; fruit whorls stylized and visually pale, no histological/photometric calibration. Surface scattering underwater not implemented; no wave/buoyancy/biology, growth, texture transmission or production LOD. Native preview is neutral isolated probe, not a waterbody simulation.
+
+**Reproduce:** scripts use /tmp/elbio-wave17 (adapt path on a different selected workspace). Build in Blender4.3.2 with build.py, fresh independent audit.py emits exact gzip native triangle stream and checks manifold/UV/materials; original source bank remains untouched. probe.cpp compiled against prior header pins with C++17 and zlib. Set TEEF_TEXMAT=1 TEEF_TEXMAT_BANK=pondweed-texmat.bin; ./probe pondweed.tri.gz 0 and 1 produce compressed native RGB frames. No source-photo redistribution. studio.py renders fresh master without changing it. Bank and triangle gzip included; source header hash manifest retained.

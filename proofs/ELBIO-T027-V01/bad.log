@@ -1,0 +1,2 @@
+probe: probe.cpp:17: int main(int, char**): Assertion `f->texmatActive()&&f->texmatBank.tile(77)' failed.
+corrupt_bank_exit=134

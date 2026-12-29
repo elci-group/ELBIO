@@ -1,0 +1,18 @@
+{
+  "triangles_per_pose": 106728,
+  "ordered_role_RGB_UV_exact": true,
+  "pose_differing_triangle_vertex_incidence_at_1um": 153648,
+  "maximum_position_change_m": 0.020523538355564617,
+  "minimum_twice_surface_area_m2": [
+    2.0767978743724402e-09,
+    2.077327187320553e-09
+  ],
+  "minimum_twice_uv_area": [
+    1.941672600480615e-06,
+    1.941672600480615e-06
+  ],
+  "source_sha256": [
+    "bb8381d145bf7804cccd3b2d8574bfefe7be1c6912cb59bb10d5f848b35d9354",
+    "8bb94c5d15edb13517baa8e7f329ccc959112c60660cb67100cc2dffc6944bdd"
+  ]
+}

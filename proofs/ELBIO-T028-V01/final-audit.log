@@ -1,0 +1,37 @@
+/tmp/elbio-wave17/audit.py:21: DeprecationWarning: Arrays of 2-dimensional vectors are deprecated. Use arrays of 3-dimensional vectors instead. (deprecated in NumPy 2.0)
+  p=c[list(t.vertices)];U=uv[list(t.loops)];n=np.cross(p[1]-p[0],p[2]-p[0]);a=float(np.linalg.norm(n));u=abs(float(np.cross(U[1]-U[0],U[2]-U[0])));assert a>1e-14 and u>1e-10 and np.isfinite(U).all(),(o.name,a,u)
+{
+  "asset_id": "ELBIO-T028-V01",
+  "mesh_objects": 4,
+  "closed_consistent_manifold_components": 518,
+  "triangles": 56768,
+  "roles": {
+    "77": 1088,
+    "71": 3216,
+    "74": 15552,
+    "72": 21648,
+    "73": 6864,
+    "76": 1680,
+    "75": 6720
+  },
+  "min_double_triangle_area_m2": 1.0410753509271231e-10,
+  "min_double_UV_area": 0.007506590336561203,
+  "aabb_min_m": [
+    -0.3326506018638611,
+    -0.2723371386528015,
+    -0.12888488173484802
+  ],
+  "aabb_max_m": [
+    0.2654467821121216,
+    0.2672140896320343,
+    0.6986053586006165
+  ],
+  "native_stream_sha256": "9329da090dac8053c1cc7078073b2a517e18368ed427387154cec088f08ed420",
+  "blend_sha256": "0b6466a0af21b4c29b1ef454932ce72c2ccf69454932be1c3f24550425c25411",
+  "declared_source": "fresh independent read of .blend, not build memory",
+  "note": "Closed individual external geometric organ volumes; no measured internal histology/cross sections."
+}
+Blender 4.3.2
+Read blend: "/tmp/elbio-wave17/ELBIO-T028-V01.blend"
+
+Blender quit

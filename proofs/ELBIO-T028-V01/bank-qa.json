@@ -1,0 +1,15 @@
+{
+  "isolated_roles": {
+    "71": "ed95cf348c01d0283c23c5430382bf2374eb0f8f796882cbbdeb80931ee9c055",
+    "72": "347b8706ba9b79660f49c5ff796802059d2510f67f04e19390ea75f9a682eb96",
+    "73": "8e1fcbb5d7668e19aaa5539f5af30cf035cfa27b867daed706b40570a337fe1d",
+    "74": "6e5263eb174ee799666f11638aff7ed3eeb8dce3d134d7162cff4b2cad75b043",
+    "75": "c56069c12f711544804de0bd0034a63014ce8ba5d66499d6dcf921fbc52d161f",
+    "76": "cdaf0e9af97b528c293d6a3c3836a12b315acb02990ae2e9cec3b6de253f4286",
+    "77": "8eba8a213532da8207a9637d002e46d33cf4879cbda9183dcdb02ed41c003020"
+  },
+  "unchanged_original_pages": 71,
+  "source_sha256": "ae3e4766a9d3ec2f25673ff37ffc56110e84c1e2c51d5ef4dbd698ffc02f512d",
+  "output_sha256": "9da7060c70919963e8d568181c7b2c583c0b356e34e1bc729aa74608d2e9c38b",
+  "material_scope": "optical proxy; not BRDF measured from living sample"
+}

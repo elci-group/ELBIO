@@ -1,0 +1,17 @@
+{
+  "output": "models/ELBIO-T002-V01/ELBIO-T002-field-maple-winter-scaffold-HOLD.blend",
+  "size": 19299576,
+  "sha256": "43343280a24cc3b6877473b8d6702c6fea06b7ab405e4bde51fc9446f4299bfa",
+  "parts": [
+    {
+      "path": "models/ELBIO-T002-V01/ELBIO-T002-field-maple-winter-scaffold-HOLD.blend.parts/part-000.bin",
+      "size": 10000000,
+      "sha256": "0c9d4fa7b953e6e7f69a0e853d852ac0016c8ca8171435e292854beb3b38a2af"
+    },
+    {
+      "path": "models/ELBIO-T002-V01/ELBIO-T002-field-maple-winter-scaffold-HOLD.blend.parts/part-001.bin",
+      "size": 9299576,
+      "sha256": "da0450541944b93d8e42dd33cd1a24b4a636cfdc0b6f64661acd77fb71e4942c"
+    }
+  ]
+}

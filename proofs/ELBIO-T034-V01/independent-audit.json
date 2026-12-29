@@ -1,0 +1,40 @@
+{
+  "source_geometry_uv_colour_fingerprints": [
+    "0c1ab664ec6361a47a4d8a263be537d191ae4061a9758f5014f045cbb538096d",
+    "7920e3bc6e31994ccc0cf8c1e54cc2993ae465b0ec68991750bbece2e18993cf",
+    "b2aa0e3b611ab0bfaafb56680e6b9b8ccb8c3abcc85d4bd90b5d39199549e912"
+  ],
+  "source_exact": true,
+  "vertices": 7192,
+  "triangles": 14148,
+  "boundary_edges": 232,
+  "nonmanifold": 0,
+  "unique_triangle_indices": 14148,
+  "metric_uv_loops": 42444,
+  "native_triangles": 56592,
+  "roles": {
+    "75": 5338,
+    "76": 2495,
+    "74": 555,
+    "77": 5760
+  },
+  "source_images": [
+    [
+      "Image_0",
+      [
+        512,
+        512
+      ],
+      true
+    ],
+    [
+      "Image_1",
+      [
+        32,
+        32
+      ],
+      true
+    ]
+  ],
+  "candidate_sha256": "7574dd1fbf0ca9259ff7c9909cad060ea5ec90382cf79e40b4378607e9dd551a"
+}

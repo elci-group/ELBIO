@@ -1,0 +1,65 @@
+{
+  "stage": "mature",
+  "asset_id": "ELBIO-T008-V02",
+  "actual_triangles": 6584228,
+  "degenerate": 0,
+  "invalid_uv": 0,
+  "all_organs": 22077,
+  "actual_face_id_coverage": 22077,
+  "child_attachments": 2193,
+  "max_child_centerline_error_m": 1.4600096599955427e-07,
+  "actual_leaf_count": 17524,
+  "max_petiole_length_error_m": 1.196220464783765e-07,
+  "opposed_pairs": 8762,
+  "max_pair_center_error_m": 5.960464477539063e-08,
+  "max_pair_dot_error": 2.307351678609848e-07,
+  "mesh": {
+    "Spindle \u00b7 grey woody stems and angular young shoots": {
+      "vertices": 125244,
+      "faces": 111726,
+      "triangles": 241356
+    },
+    "Spindle \u00b7 actual serrated laminae": {
+      "vertices": 2400788,
+      "faces": 1962688,
+      "triangles": 3785184
+    },
+    "Spindle \u00b7 petioles and fruit pedicels": {
+      "vertices": 357804,
+      "faces": 278292,
+      "triangles": 636096
+    },
+    "Spindle \u00b7 raised pinnate veins": {
+      "vertices": 1331824,
+      "faces": 332956,
+      "triangles": 665912
+    },
+    "Spindle \u00b7 four-lobed capsules and orange arils": {
+      "vertices": 659740,
+      "faces": 695008,
+      "triangles": 1255680
+    }
+  },
+  "native_subset": {
+    "selected_ids": 15,
+    "actual_triangles": 5208,
+    "pages": {
+      "78": 556,
+      "79": 4652
+    },
+    "organ_kind_triangles": {
+      "branch": 108,
+      "leaf": 2860,
+      "cyme": 32,
+      "capsule": 2208
+    },
+    "branch_id": 211767935,
+    "fruit_id": 171925874,
+    "centre": [
+      0.6408559083938599,
+      -1.0601366758346558,
+      1.5199408531188965
+    ],
+    "optics": "generic existing pages, not calibrated species"
+  }
+}

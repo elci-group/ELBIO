@@ -1,0 +1,67 @@
+{
+  "slot": "T080-V01",
+  "uid": "e46b8aa109a14be99876fc8805c6d51b",
+  "raw_vertices": 1309365,
+  "raw_faces": 1473190,
+  "seam_weld_vertices": 738022,
+  "seam_weld_faces": 1473160,
+  "editable_vertices": 131439,
+  "editable_faces": 260000,
+  "metric_dimensions": [
+    0.5470736026763916,
+    0.09913172572851181,
+    0.1708890199661255
+  ],
+  "scale_factor": 0.02412129937324057,
+  "cube_edge_original_units": [
+    0.4145714044570922,
+    0.4145713746547699,
+    0.41457131505012507
+  ],
+  "calibration_cube_removed": 1,
+  "all_face_roles": {
+    "1": 187961,
+    "2": 70646,
+    "3": 1393
+  },
+  "role_policy": "Compact visible ocular region approximated from source orthographic view; coarse fin/skin classification; hidden anatomy unverified",
+  "material_slots": 9,
+  "rig_bones": 8,
+  "max_abs_weight_error": 0.0,
+  "finite_uv_loops": 780000,
+  "degenerate_polys_le_1e-13m2": 0,
+  "boundary_edges": 384,
+  "nonmanifold_gt2_edges": 0,
+  "loose_edges": 8,
+  "archive_license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+  "attribution": "ffish.asia / floraZia.com (https://sketchfab.com/ffishAsia-and-floraZia)",
+  "source_url": "https://sketchfab.com/3d-models/common-carp-cyprinus-carpio-e46b8aa109a14be99876fc8805c6d51b",
+  "raw_sha256": "3a343c3c1107a09084810988ddeb15f435af57e2011beb91a2bba750bc33b4c8",
+  "not_surveyed_live_pose": true,
+  "held": "Not anatomically certified or production-admitted; scan specimen pose and source artifacts preserved. Approximate optical/rig roles and caudal motion; no live behavior claim.",
+  "native_page_binding": {
+    "75": 187961,
+    "76": 70646,
+    "77": 1393
+  },
+  "eye_mask_observed_side_uv": [
+    0.083,
+    0.519
+  ],
+  "rig_pose_proof": {
+    "actual_pose_frame": 13,
+    "finite_deformed_vertices": 131439,
+    "max_rest_deviation_m": 2.9802322387695312e-08,
+    "max_motion_m": 0.030499298125505447,
+    "edge_ratio_p01_p50_p99": [
+      0.9872059762477875,
+      0.9999991655349731,
+      1.0130246520042419
+    ],
+    "exact_restored_rest_geometry": true,
+    "animation_is_illustrative_not_measured": true
+  },
+  "initial_bright_pbr_render_superseded": true,
+  "native_isolated_page_proof": "actual Bank native sample proof separate, no full native fish render",
+  "source_current_licence": "CC0"
+}

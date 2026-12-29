@@ -1,0 +1,23 @@
+{
+  "9": {
+    "v02_ids_exact": 18880,
+    "v03_ids_exact": 18880,
+    "new_total_ids": 18880,
+    "added_v03_ids": 0,
+    "prior_leaf_anchor_pose_size_exact": true,
+    "prior_state_bytes_exact": true,
+    "min_blade_mm": 56,
+    "max_blade_mm": 93
+  },
+  "45": {
+    "v02_ids_exact": 32000,
+    "v03_ids_exact": 175784,
+    "new_total_ids": 319920,
+    "added_v03_ids": 144136,
+    "prior_leaf_anchor_pose_size_exact": true,
+    "prior_state_bytes_exact": true,
+    "min_blade_mm": 56,
+    "max_blade_mm": 93
+  },
+  "journal_exact": true
+}

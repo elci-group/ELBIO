@@ -1,0 +1,14 @@
+{
+  "actual_point_carriers_each": 175784,
+  "two_exact_canonical_ID_streams": true,
+  "all_woody_and_blade_point_coordinates_float32_exact": true,
+  "all_petiole_endpoints_max_m": 0.00013301812477651417,
+  "wood_vertices": 249248,
+  "wood_triangles": 419572,
+  "wood_edge_nonmanifold_local": 0,
+  "wood_metric_uv_finite": true,
+  "actual_depsgraph_instances_by_object": {
+    "P. nigra leaf blade \u2022 metric scale parameter": 175784,
+    "Poplar flattened petiole \u2022 normalized geometry": 175784
+  }
+}

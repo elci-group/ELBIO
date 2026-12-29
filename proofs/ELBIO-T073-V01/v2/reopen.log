@@ -1,0 +1,5 @@
+{'vertices': 10000, 'triangles': 19996, 'manifold': True, 'volume_m3': 0.00018456616595540566, 'all_weight_sums_normalized': True, 'uv_degenerate': 0, 'eye_mask_points_over_0p6': 158, 'dorsal_mask_points_over_0p6': 3155, 'packed_textures': [('Donor detail reduced 512', [512, 512], True), ('Donor diffuse reduced 1024', [1024, 1024], True)], 'asset_has_armature_modifier': True}
+Blender 4.3.2
+Read blend: "/tmp/fauna-amphibian-1340/v2/EL-AMP-001-Bufo-bufo-adult.blend"
+
+Blender quit

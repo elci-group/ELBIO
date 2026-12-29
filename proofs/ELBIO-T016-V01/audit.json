@@ -1,0 +1,33 @@
+{
+  "asset_id": "ELBIO-T016-V01",
+  "mesh_objects": 4,
+  "closed_consistent_manifold_components": 12357,
+  "triangles": 344160,
+  "roles": {
+    "71": 19450,
+    "73": 9408,
+    "74": 90900,
+    "76": 170484,
+    "75": 45450,
+    "77": 1300,
+    "72": 7168
+  },
+  "min_double_triangle_area_m2": 4.232827977013187e-11,
+  "min_double_UV_area": 2.321006276062576e-09,
+  "aabb_min_m": [
+    -0.20892903208732605,
+    -0.20312756299972534,
+    -0.0819527730345726
+  ],
+  "aabb_max_m": [
+    0.2331957072019577,
+    0.1690361648797989,
+    0.7570101022720337
+  ],
+  "native_stream_sha256": "69d54a7d65818b47630f32d1569abdc953f8bd82b93e8ee6b5bd61b5d04be2ff",
+  "native_gzip_bytes": 9234464,
+  "native_gzip_sha256": "8c73c21012161f11925ab3653f9582a69eb806ba3f86024e509ebe4f78cf9eec",
+  "blend_sha256": "45b7a7a787bb7e942a65917a00d61f146b9b820258129f9b97273e5c56415cc1",
+  "declared_source": "fresh independent read of .blend, not build memory",
+  "note": "Closed individual external geometric organ volumes; no measured internal histology/cross sections."
+}

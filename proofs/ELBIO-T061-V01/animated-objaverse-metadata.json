@@ -1,0 +1,150 @@
+{
+  "uri": "https://api.sketchfab.com/v3/models/4e37c303f8a241aaa2511bd9f3019273",
+  "uid": "4e37c303f8a241aaa2511bd9f3019273",
+  "name": "Fox",
+  "staffpickedAt": null,
+  "viewCount": 12906,
+  "likeCount": 233,
+  "animationCount": 1,
+  "viewerUrl": "https://sketchfab.com/3d-models/4e37c303f8a241aaa2511bd9f3019273",
+  "embedUrl": "https://sketchfab.com/models/4e37c303f8a241aaa2511bd9f3019273/embed",
+  "commentCount": 4,
+  "isDownloadable": true,
+  "publishedAt": "2019-04-26T02:21:25.479165",
+  "tags": [
+    {
+      "name": "fox",
+      "slug": "fox",
+      "uri": "https://api.sketchfab.com/v3/tags/fox"
+    },
+    {
+      "name": "animated",
+      "slug": "animated",
+      "uri": "https://api.sketchfab.com/v3/tags/animated"
+    }
+  ],
+  "categories": [
+    {
+      "name": "animals-pets"
+    },
+    {
+      "name": "characters-creatures"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "9b56350f20b242e8a47b19fec6586a3d",
+        "size": 219840,
+        "width": 1920,
+        "url": "https://media.sketchfab.com/models/4e37c303f8a241aaa2511bd9f3019273/thumbnails/0cad4432b756493493e06d008b786664/44250d29002044069187f7b6ccbd751b.jpeg",
+        "height": 1080
+      },
+      {
+        "uid": "64b56c7c0de74a63a8dcd2787fd104e6",
+        "size": 34478,
+        "width": 1024,
+        "url": "https://media.sketchfab.com/models/4e37c303f8a241aaa2511bd9f3019273/thumbnails/0cad4432b756493493e06d008b786664/f7710760310043db80b40be4993721db.jpeg",
+        "height": 576
+      },
+      {
+        "uid": "7fbce3cdc3574b3e9be9dd55582bf3a6",
+        "size": 16796,
+        "width": 720,
+        "url": "https://media.sketchfab.com/models/4e37c303f8a241aaa2511bd9f3019273/thumbnails/0cad4432b756493493e06d008b786664/e59f9054f7094eff826381dfb35815fd.jpeg",
+        "height": 405
+      },
+      {
+        "uid": "54ee7190dd104294ac3499e71563ed43",
+        "size": 3198,
+        "width": 256,
+        "url": "https://media.sketchfab.com/models/4e37c303f8a241aaa2511bd9f3019273/thumbnails/0cad4432b756493493e06d008b786664/a28046cc939d444ba54d04b153049abe.jpeg",
+        "height": 144
+      },
+      {
+        "uid": "a54cee26bf98479d8a9b8f04c47a39f4",
+        "size": 706,
+        "width": 64,
+        "url": "https://media.sketchfab.com/models/4e37c303f8a241aaa2511bd9f3019273/thumbnails/0cad4432b756493493e06d008b786664/91536a94b3844cb9a894f8e0c8cb493e.jpeg",
+        "height": 36
+      }
+    ]
+  },
+  "user": {
+    "uid": "262c09b3d0644734b210596522dff5e5",
+    "username": "alexanders823",
+    "displayName": "Alexei Ostapenko",
+    "profileUrl": "https://sketchfab.com/alexanders823",
+    "account": "basic",
+    "avatar": {
+      "uri": "https://api.sketchfab.com/v3/avatars/78fa317e46024a5283765aa34df5e508",
+      "images": [
+        {
+          "size": 6421,
+          "width": 100,
+          "url": "https://media.sketchfab.com/avatars/78fa317e46024a5283765aa34df5e508/aec92fe9a74e499c98d759362cd7f02f.jpeg",
+          "height": 100
+        },
+        {
+          "size": 2518,
+          "width": 48,
+          "url": "https://media.sketchfab.com/avatars/78fa317e46024a5283765aa34df5e508/17fa177ffaa344a2b2fc8e78efd40fbb.jpeg",
+          "height": 48
+        },
+        {
+          "size": 5653,
+          "width": 90,
+          "url": "https://media.sketchfab.com/avatars/78fa317e46024a5283765aa34df5e508/02162695bdc840faa3bcb2d418309c5e.jpeg",
+          "height": 90
+        },
+        {
+          "size": 1350,
+          "width": 32,
+          "url": "https://media.sketchfab.com/avatars/78fa317e46024a5283765aa34df5e508/6fde876cbded4cd48d36a76029e3aa02.jpeg",
+          "height": 32
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/262c09b3d0644734b210596522dff5e5"
+  },
+  "description": "",
+  "faceCount": 9274,
+  "createdAt": "2019-04-26T01:46:00.583321",
+  "vertexCount": 4719,
+  "isAgeRestricted": false,
+  "archives": {
+    "glb": {
+      "textureCount": 3,
+      "size": 14589472,
+      "type": "glb",
+      "textureMaxResolution": 2048,
+      "faceCount": 9274,
+      "vertexCount": 5658
+    },
+    "gltf": {
+      "textureCount": 3,
+      "size": 13802194,
+      "type": "gltf",
+      "textureMaxResolution": 2048,
+      "faceCount": 9274,
+      "vertexCount": 5658
+    },
+    "source": {
+      "textureCount": null,
+      "size": 22814649,
+      "type": "source",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    },
+    "usdz": {
+      "textureCount": null,
+      "size": 5985837,
+      "type": "usdz",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    }
+  },
+  "license": "by"
+}

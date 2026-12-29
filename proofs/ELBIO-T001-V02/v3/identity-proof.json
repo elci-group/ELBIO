@@ -1,0 +1,21 @@
+{
+  "9": {
+    "old_ids_exact": 18880,
+    "new_total_ids": 18880,
+    "added_ids": 0,
+    "prior_leaf_anchor_pose_size_exact": true,
+    "prior_state_bytes_exact": true,
+    "min_blade_mm": 56,
+    "max_blade_mm": 93
+  },
+  "45": {
+    "old_ids_exact": 32000,
+    "new_total_ids": 175784,
+    "added_ids": 143784,
+    "prior_leaf_anchor_pose_size_exact": true,
+    "prior_state_bytes_exact": true,
+    "min_blade_mm": 56,
+    "max_blade_mm": 93
+  },
+  "journal_exact": true
+}

@@ -1,0 +1,9 @@
+  File "/tmp/elbio-fox-wave08/audit-fox.py", line 9
+    return {'vertex':h(np.array([v.co[:]for v in m.vertices],np.float32).tobytes()),'triangles':h(np.array([p.vertices[:]for p in m.loop_triangles],np.int32).tobytes()),'loops':h(np.array([p.loops[:]for p in m.loop_triangles],np.int32).tobytes()),'UVs':{k:h(np.array([v.uv[:]for v in m.uv_layers[k].data],np.float32).tobytes()) for k in ('UVMap','UVMap.001')},'weights':h(json.dumps([[([o.vertex_groups[g.group].name,float(g.weight]))for g in v.groups]for v in m.vertices]).encode()),'normals':h(np.array([v.normal[:]for v in m.vertices],np.float32).tobytes())}
+                                                                                                                                                                                                                                                                                                                                                                                                                                               ^
+SyntaxError: closing parenthesis ']' does not match opening parenthesis '('
+
+Error: script failed, file: 'audit-fox.py', exiting.
+Blender 4.3.2
+
+Blender quit

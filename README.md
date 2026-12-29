@@ -17,8 +17,6 @@ ELBIO is a source-led library of Blender flora and fauna assets and an experimen
 
 Each candidate is an editable asset, but staged does not mean production-ready. Some masters contain multiple named life-stage collections; they are stored once and referenced by their canonical IDs. Source-led specimen references and preliminary visual anatomy are distinct from complete fitted interiors or biological models.
 
-> Publication is in progress: the counts above represent verified source masters; file upload is underway.
-
 ## Downloads and structure
 
 - [Canonical inventory](registry/asset-register.csv) — stable taxon and asset identities, status and source metadata.

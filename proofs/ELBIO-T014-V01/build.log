@@ -1,0 +1,11 @@
+Extensions: writing cache failed ([Errno 30] Read-only file system: '[private delivery reference omitted]').
+Info: Saved "ELBIO-Wetland-T014-T015-4-Stages.blend"
+PASS ELBIO-T014-V01 | Urtica dioica | vegetative shoot cluster 34782 69768 0
+PASS ELBIO-T014-V02 | Urtica dioica | female flowering clump 127406 258548 0
+PASS ELBIO-T015-V01 | Phragmites australis | vegetative shoot cluste 13224 26796 0
+PASS ELBIO-T015-V02 | Phragmites australis | late summer flowering r 96638 194000 0
+TOTAL 272050 549112
+Blender 4.3.2
+Read blend: "/tmp/elbio-wetland-wave03/ELBIO-Wetland-T014-T015-4-Stages.blend"
+
+Blender quit

@@ -1,0 +1,167 @@
+{
+  "source_sha256": "30ce08713a81aef6f7974943e93b33fe2150bee4754ee4ece658e263fb9a6833",
+  "metric_factor_to_wrapped_blender": 0.0033974803603984242,
+  "canonical_parent_matrix": [
+    [
+      5.2633411542046815e-05,
+      -0.0033970726653933525,
+      0.0,
+      0.16198013722896576
+    ],
+    [
+      0.0033970726653933525,
+      5.2633411542046815e-05,
+      0.0,
+      -0.002509929472580552
+    ],
+    [
+      0.0,
+      0.0,
+      0.0033974803518503904,
+      0.00540732778608799
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "original_bind_dimensions_m": [
+    0.18987044582096058,
+    0.5648891103580242,
+    1.0705206281529618
+  ],
+  "rest_nose_to_tail_root_art_m": 0.6479427949192477,
+  "rest_tail_root_to_tip_art_m": 0.4225778332337141,
+  "sample369_source_extent_m": [
+    0.8096057921648026,
+    0.19643191993236542,
+    0.4993650419984519
+  ],
+  "sample369_source_lowest_z_m": 1.9523078265137883e-08,
+  "source_scale_pose_max_error_m": 2.436842728260826e-07,
+  "orig_source_triangles": {
+    "Object_48": 5614,
+    "Object_49": 3660
+  },
+  "semantic_role_counts": {
+    "Object_48": {
+      "77": 738,
+      "79": 1790,
+      "81": 830,
+      "78": 328,
+      "80": 1928
+    },
+    "Object_49": {
+      "82": 3660
+    }
+  },
+  "source_images": {
+    "color_size": [
+      1024,
+      1024
+    ],
+    "roughness_size": [
+      1024,
+      1024
+    ],
+    "color_space": "sRGB"
+  },
+  "groom_hair_count": 3507,
+  "groom_vertices": 24549,
+  "groom_triangles": 35070,
+  "groom_root_drift": [
+    {
+      "frame": 0,
+      "median_m": 0.0003923530106696434,
+      "p95_m": 0.0008006640035631506,
+      "max_m": 0.0008990633795615239
+    },
+    {
+      "frame": 41,
+      "median_m": 0.0003920825798554213,
+      "p95_m": 0.0007996063450612908,
+      "max_m": 0.0008990602873060906
+    },
+    {
+      "frame": 82,
+      "median_m": 0.0003920465864452488,
+      "p95_m": 0.000797692613486876,
+      "max_m": 0.0008990455727881099
+    },
+    {
+      "frame": 123,
+      "median_m": 0.0003870238274946026,
+      "p95_m": 0.0007383580573645462,
+      "max_m": 0.0008990333186871776
+    },
+    {
+      "frame": 164,
+      "median_m": 0.000404705349304254,
+      "p95_m": 0.0007633907082042911,
+      "max_m": 0.0008997664873992406
+    },
+    {
+      "frame": 205,
+      "median_m": 0.0003949123390512675,
+      "p95_m": 0.0007493440894869892,
+      "max_m": 0.0008983013621415122
+    },
+    {
+      "frame": 246,
+      "median_m": 0.0003522873183036152,
+      "p95_m": 0.0005447123082801046,
+      "max_m": 0.00086994785465669
+    },
+    {
+      "frame": 287,
+      "median_m": 0.00035324826481298953,
+      "p95_m": 0.0006062166837463061,
+      "max_m": 0.0008939108604388937
+    },
+    {
+      "frame": 328,
+      "median_m": 0.00035162417785167033,
+      "p95_m": 0.0005460332537990387,
+      "max_m": 0.0008881561949734418
+    },
+    {
+      "frame": 369,
+      "median_m": 0.00035272289830070696,
+      "p95_m": 0.0005452482923705762,
+      "max_m": 0.0008812519940502516
+    },
+    {
+      "frame": 410,
+      "median_m": 0.0003522226995096134,
+      "p95_m": 0.000537503440402216,
+      "max_m": 0.0008849467344549461
+    },
+    {
+      "frame": 451,
+      "median_m": 0.0003522080265841951,
+      "p95_m": 0.0005363405620121555,
+      "max_m": 0.000877656453434355
+    },
+    {
+      "frame": 493,
+      "median_m": 0.0004033364272044395,
+      "p95_m": 0.0007492887303139544,
+      "max_m": 0.0008994579676161038
+    }
+  ],
+  "source_action": "root.001|Waking Up_Object_6",
+  "source_frame_range": [
+    0,
+    493
+  ],
+  "new_count": 1,
+  "status": "HOLD: no verified locomotion / physical fur optics / SOTA.",
+  "pruned_initial_sha256": "62383357b975646cba6910ae376a3e7ef4082caac1a1ba671f0f333ea59e7423",
+  "initial_groom_count": 7088,
+  "removed_unqualified_groom_roots": 3581,
+  "texmat_isolated_bank_sha256": "bf2b56beae66169e76d51f47c6e7f587efeac5b27b7d5d45c369ecb058fb88eb",
+  "groom_root_filter_rule": "Retain only root centroid relative to source posed barycentric surface <=0.90mm across 13 actual source action samples. Does not prove continuous contact between checks.",
+  "master_sha256": "8d56239fa1102969539dc05eb74d51ca69a885a094597dc5c47f1d55370cb6e8"
+}

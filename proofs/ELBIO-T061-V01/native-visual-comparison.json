@@ -1,0 +1,44 @@
+{
+  "profile": {
+    "dimensions": [
+      1280,
+      720
+    ],
+    "flat_smooth_same_silhouette_mask_pixels": 195730,
+    "flat_to_smooth_changed_pixels": 195305,
+    "smooth_native_luminar_on_off_changed": 157357,
+    "flat_same_mask_mean_adjacent_rgb_delta": 6.709800781257752,
+    "smooth_same_mask_mean_adjacent_rgb_delta": 3.570929031918986,
+    "flat_same_mask_p95_adjacent_rgb_delta": 38.05259518088089,
+    "smooth_same_mask_p95_adjacent_rgb_delta": 9.695359714832659,
+    "flat_raw_sha256": {
+      "on": "2d7f3dbc09994e01f7255926e93586dac7339ac53ca1323a2098d8b8eda99e5e",
+      "off": "b3f779a5be6b09e10f3183b4d35f2b06da931a589449379c5144817a67f74182"
+    },
+    "smooth_raw_sha256": {
+      "on": "2d9d053c861349ef384de8204f501d9d7bc836b0ff26dc19f91bdbe2bc9849a5",
+      "off": "176a19cc7a95552cc60f7521e4363dbeb1c667ee0ff4c2d901a32246ac648697"
+    }
+  },
+  "3q": {
+    "dimensions": [
+      1280,
+      720
+    ],
+    "flat_smooth_same_silhouette_mask_pixels": 142690,
+    "flat_to_smooth_changed_pixels": 142311,
+    "smooth_native_luminar_on_off_changed": 112795,
+    "flat_same_mask_mean_adjacent_rgb_delta": 8.280491801344693,
+    "smooth_same_mask_mean_adjacent_rgb_delta": 4.594865560529765,
+    "flat_same_mask_p95_adjacent_rgb_delta": 43.139309220245984,
+    "smooth_same_mask_p95_adjacent_rgb_delta": 12.727922061357855,
+    "flat_raw_sha256": {
+      "on": "8f391d57270725ddf88ff15aa9bd45c8a8ace65b3dfa1816c5011dab204d9625",
+      "off": "e9102df321de1c717c6843570a8db58ea3ff16801199c361bb1cba07aa7ad2a9"
+    },
+    "smooth_raw_sha256": {
+      "on": "999413d382a9f4f0f02de1b9fdd88687f024217b0df1d50e91e54d982ac85dec",
+      "off": "9bc5dc768dd328eb2f87281262c70d78067eb86768b26138645b5fca11af80ef"
+    }
+  }
+}

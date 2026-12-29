@@ -1,0 +1,22 @@
+role=1 page=75 mip=0 roughness=87 AO=255
+role=1 page=75 mip=1 roughness=87 AO=255
+role=1 page=75 mip=2 roughness=87 AO=255
+role=1 page=75 mip=3 roughness=87 AO=255
+role=1 page=75 mip=4 roughness=87 AO=255
+role=1 page=75 mip=5 roughness=87 AO=255
+role=1 page=75 mip=6 roughness=87 AO=255
+role=2 page=76 mip=0 roughness=110 AO=255
+role=2 page=76 mip=1 roughness=110 AO=255
+role=2 page=76 mip=2 roughness=110 AO=255
+role=2 page=76 mip=3 roughness=110 AO=255
+role=2 page=76 mip=4 roughness=110 AO=255
+role=2 page=76 mip=5 roughness=110 AO=255
+role=2 page=76 mip=6 roughness=110 AO=255
+role=3 page=77 mip=0 roughness=46 AO=255
+role=3 page=77 mip=1 roughness=46 AO=255
+role=3 page=77 mip=2 roughness=46 AO=255
+role=3 page=77 mip=3 roughness=46 AO=255
+role=3 page=77 mip=4 roughness=46 AO=255
+role=3 page=77 mip=5 roughness=46 AO=255
+role=3 page=77 mip=6 roughness=46 AO=255
+unchanged_original_mips=504 exact_native_sample_checks=11109 corrupted_page_bank_rejected=1

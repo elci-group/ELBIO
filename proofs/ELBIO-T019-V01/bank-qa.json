@@ -1,0 +1,15 @@
+{
+  "isolated_roles": {
+    "71": "20889d133a49a07fc1c146c350fc097f4cd067d78c7051bb6f4d4309f99f4d1c",
+    "72": "f8460bb03df29771b816909385786d022ca5dd7cb370d4b158a58943f3b3c2ba",
+    "73": "137f3228c405af0c9731883834cdb0171ba2850e97933d2b96f07e81c3b11500",
+    "74": "08ec5e17f7024802081ca0faeadbbed7d53a3bffc3647102e1db203a31fd888e",
+    "75": "a1c116d8e691976ad28df837a3b712fc78a49da8db37a37523c4dab188297576",
+    "76": "99424457a88032dd8d979a4a4e58ff95a9e116ae7b3331213b6ee8f273424cac",
+    "77": "6b8095625df4111f3d6b02632bdf04c76e9e75724e39ed73838dac24bd2207b7"
+  },
+  "unchanged_prior_pages": 71,
+  "source_sha256": "ae3e4766a9d3ec2f25673ff37ffc56110e84c1e2c51d5ef4dbd698ffc02f512d",
+  "output_sha256": "3727386cba46c03eb8283dfa743c0c7564087576b388061fa55b9cf63149987e",
+  "material_scope": "Generic optical proxy; no measured plant BRDF or layer transmission"
+}

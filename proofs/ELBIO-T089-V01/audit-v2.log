@@ -1,0 +1,49 @@
+{
+  "master_sha256": "fd51274257b850da38e643ca47f6449377975445542493e861b3116e2e7c1af9",
+  "actual_objects": 35,
+  "actual_bones": 24,
+  "triangles": 159886,
+  "metric_uv_loops": 479658,
+  "all_texmat_faces": {
+    "77": 41643,
+    "78": 41643,
+    "79": 3842,
+    "80": 2664,
+    "81": 1248,
+    "82": 2136,
+    "83": 66710
+  },
+  "native_raw_sha256": "287e7c0f177478a39f8f9710a741d29dd9a4785cb19f177e8963738a5d96afa5",
+  "actual_wing_projection_span_mm": 46.45712487399578,
+  "wing_root_distance_check": {
+    "Fore.L": {
+      "min_near_root_surface_distance_m": 2.124837465089513e-06,
+      "bone_head_min_vertex_distance_m": 1.714029349428697e-05,
+      "scope": "distance observation only, intended biological overlap/attachment; no motion clearance certification"
+    },
+    "Fore.R": {
+      "min_near_root_surface_distance_m": 2.1172747437958606e-05,
+      "bone_head_min_vertex_distance_m": 1.613493077456951e-05,
+      "scope": "distance observation only, intended biological overlap/attachment; no motion clearance certification"
+    },
+    "Hind.L": {
+      "min_near_root_surface_distance_m": 4.6833729356876574e-06,
+      "bone_head_min_vertex_distance_m": 1.1999996787036144e-05,
+      "scope": "distance observation only, intended biological overlap/attachment; no motion clearance certification"
+    },
+    "Hind.R": {
+      "min_near_root_surface_distance_m": 3.868691419484094e-05,
+      "bone_head_min_vertex_distance_m": 1.1999996787036144e-05,
+      "scope": "distance observation only, intended biological overlap/attachment; no motion clearance certification"
+    }
+  },
+  "nonfinite": 0,
+  "degenerate_geometry": 0,
+  "degenerate_metric_uv": 0,
+  "nonmanifold_edges": 0,
+  "skin_weights": "all one exact normalized weight to existing bone; no implied live motion"
+}
+Blender 4.3.2
+Read blend: "/tmp/elbio-tortoiseshell-wave07/ELBIO-T089-V01-Small-Tortoiseshell-V2.blend"
+
+Blender quit

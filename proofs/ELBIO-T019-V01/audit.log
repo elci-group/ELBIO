@@ -1,0 +1,39 @@
+/tmp/elbio-wave23-yorkshire-fog/audit.py:21: DeprecationWarning: Arrays of 2-dimensional vectors are deprecated. Use arrays of 3-dimensional vectors instead. (deprecated in NumPy 2.0)
+  p=c[list(t.vertices)];U=uv[list(t.loops)];n=np.cross(p[1]-p[0],p[2]-p[0]);a=float(np.linalg.norm(n));u=abs(float(np.cross(U[1]-U[0],U[2]-U[0])));assert a>1e-14 and u>1e-10 and np.isfinite(U).all(),(o.name,a,u)
+{
+  "asset_id": "ELBIO-T019-V01",
+  "mesh_objects": 4,
+  "closed_consistent_manifold_components": 8358,
+  "triangles": 247160,
+  "roles": {
+    "73": 9968,
+    "71": 21760,
+    "76": 80352,
+    "77": 1680,
+    "74": 66240,
+    "75": 58880,
+    "72": 8280
+  },
+  "min_double_triangle_area_m2": 3.098006226553984e-11,
+  "min_double_UV_area": 1.889414846800719e-09,
+  "aabb_min_m": [
+    -0.14173120260238647,
+    -0.1187056303024292,
+    -0.06518438458442688
+  ],
+  "aabb_max_m": [
+    0.13966770470142365,
+    0.14371420443058014,
+    0.7620039582252502
+  ],
+  "native_stream_sha256": "5302ba25b52024d306136b69ede7be1977bf413002424f1fc3de46a4885da22f",
+  "native_gzip_bytes": 6365468,
+  "native_gzip_sha256": "2f69ef0259955421d647170c1992401e29367ec49c98dbf947ee1492476170ee",
+  "blend_sha256": "ca6272dfc57d8414b256eee6c1c1895371e6be2078e5004aa6a249d456591a28",
+  "declared_source": "fresh independent read of .blend, not build memory",
+  "note": "Closed individual external geometric organ volumes; no measured internal histology/cross sections."
+}
+Blender 4.3.2
+Read blend: "/tmp/elbio-wave23-yorkshire-fog/ELBIO-T019-V01.blend"
+
+Blender quit

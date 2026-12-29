@@ -1,0 +1,82 @@
+[
+  {
+    "key": "caltha",
+    "title": "Caltha_palustris_plant.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Caltha_palustris_plant.JPG",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Caltha_palustris_plant.JPG",
+    "sha256": "0d6fce7c5b049bbbbe85060883fec75372cb5bae8bb7d39ee908fb1f44a0c066",
+    "source_pixels": [
+      2848,
+      2136
+    ],
+    "author": "Jasper33",
+    "license": "Public domain",
+    "observed": "Whole plant glossy crenate kidney leaves, upright branched clusters of yellow flowers",
+    "visually_inspected": true,
+    "source_pixels_excluded": true
+  },
+  {
+    "key": "caltha-flower",
+    "title": "Caltha_palustris_flower.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Caltha_palustris_flower.JPG",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Caltha_palustris_flower.JPG",
+    "sha256": "5736ecd09e533594f4e40fa0787cd790081d6c590656be7d1cdab2a7f43770e3",
+    "source_pixels": [
+      2848,
+      2136
+    ],
+    "author": "Jasper33",
+    "license": "Public domain",
+    "observed": "Five broad yellow petaloid sepals, many stamens and central carpels",
+    "visually_inspected": true,
+    "source_pixels_excluded": true
+  },
+  {
+    "key": "caltha-fruit",
+    "title": "XN_Caltha_palustris_fruits_01.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/XN_Caltha_palustris_fruits_01.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:XN_Caltha_palustris_fruits_01.jpg",
+    "sha256": "0694d8aa121048428e9baefe0d9d3a9340fc698284dc71fe858e8566637e4b8c",
+    "source_pixels": [
+      1800,
+      1350
+    ],
+    "author": "Guido Gerding / XN",
+    "license": "CC BY-SA 3.0",
+    "observed": "Green star cluster of distinct pointed follicles after sepals drop",
+    "visually_inspected": true,
+    "source_pixels_excluded": true
+  },
+  {
+    "key": "lotus",
+    "title": "Birds-foot_Lotus_corniculatus_flowerheads_leaves.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Birds-foot_Lotus_corniculatus_flowerheads_leaves.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Birds-foot_Lotus_corniculatus_flowerheads_leaves.jpg",
+    "sha256": "1bd54a90fa56c4160c4e3448cc7e40bc84c15a12e92476a981acac4540380295",
+    "source_pixels": [
+      2146,
+      3024
+    ],
+    "author": "Dcrjsr",
+    "license": "CC BY 4.0",
+    "observed": "Yellow pea corollas in terminal cluster; two basal and three terminal leaflets; morphology reference outside UK, not local occurrence",
+    "visually_inspected": true,
+    "source_pixels_excluded": true
+  },
+  {
+    "key": "knapweed",
+    "title": "Centaurea_nigra_15-p.bot-centa.nigra-11.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Centaurea_nigra_15-p.bot-centa.nigra-11.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Centaurea_nigra_15-p.bot-centa.nigra-11.jpg",
+    "sha256": "9abb418ca501688b0c8ec106ac0da40c2d98bddb8011cf4db5a44bf1722b0565",
+    "source_pixels": [
+      2048,
+      1536
+    ],
+    "author": "Gilles Ayotte / Universit\u00e9 Laval",
+    "license": "CC BY-SA 4.0",
+    "observed": "Dark comb-fringed involucre bracts beneath slender purple tubular florets; morphology reference outside UK",
+    "visually_inspected": true,
+    "source_pixels_excluded": true
+  }
+]

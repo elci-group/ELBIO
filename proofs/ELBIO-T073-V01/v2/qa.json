@@ -1,0 +1,30 @@
+{
+  "asset_id": "EL-AMP-001",
+  "stage": "adult, sex unspecified",
+  "species_candidate": "Bufo bufo",
+  "vertices": 10000,
+  "triangles": 19996,
+  "all_edges_manifold": true,
+  "positive_volume_m3": 0.00018456616595540566,
+  "bounds_m": [
+    0.08566263318061829,
+    0.09836974740028381,
+    0.05683870613574982
+  ],
+  "rig_bones": 15,
+  "all_vertex_weights_normalized": true,
+  "max_weight_sum_error": 4.863250069320202e-08,
+  "modest_joint_test_edge_ratio_p01": 0.937033467961479,
+  "modest_joint_test_edge_ratio_p99": 1.0671719385744036,
+  "modest_joint_test_edge_ratio_max": 1.7048942148269652,
+  "max_absolute_edge_change_m": 0.0005413501456500436,
+  "edge_ratio_max_for_original_edges_gt_0p1mm": 1.7048942148269652,
+  "moved_max_m": 0.00484530264502317,
+  "wart_seed_count": 155,
+  "native_texmat_page_triangles": {
+    "73": 19692,
+    "76": 304
+  },
+  "native_view_only_scale": 20,
+  "no_animation_claim": true
+}

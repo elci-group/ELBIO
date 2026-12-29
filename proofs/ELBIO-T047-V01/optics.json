@@ -1,0 +1,21 @@
+{
+  "isolated_bank_sha256": "9637cdf34e573fe34619df2365583109c876a3b3cf3e49815869a7ccca5b4170",
+  "source_bank_sha256": "b17afa2c9147be3d3ef56c4937c7df39a036374683afdfcfaa98f758bb484056",
+  "pages": {
+    "77": {
+      "name": "Feather art relief",
+      "roughness_proxy": 0.72,
+      "normal_amplitude_proxy": 0.042,
+      "ao_proxy": 0.99,
+      "sha256": "f95cd145bb931d1f81c3dab65be5e5f0bb09e639f7067120ae21a06baf700eac"
+    },
+    "80": {
+      "name": "Lower-scaled-foot art proxy",
+      "roughness_proxy": 0.58,
+      "normal_amplitude_proxy": 0.023,
+      "ao_proxy": 0.99,
+      "sha256": "41f9bc591276ed554602d2889d61ac18203dcc4d55ecf64a3b50b9150dd683a7"
+    }
+  },
+  "scope": "Isolated native art approximation of feather/foot optics; not measured fox optical constants, source bank unmodified; packed source PBR texture retained in Blender."
+}

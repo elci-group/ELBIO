@@ -1,0 +1,14 @@
+{
+  "D": {
+    "fit_sample_count": 6259,
+    "foreground_area_pixels_2200wide": 1813004,
+    "threshold_RGB_distance": 20,
+    "background_model": "degree-four robust region-excluded smooth polynomial"
+  },
+  "V": {
+    "fit_sample_count": 6470,
+    "foreground_area_pixels_2200wide": 1824556,
+    "threshold_RGB_distance": 20,
+    "background_model": "degree-four robust region-excluded smooth polynomial"
+  }
+}

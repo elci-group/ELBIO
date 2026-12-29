@@ -1,0 +1,497 @@
+{
+  "asset_id": "ELBIO-T086-V01",
+  "meshes": 74,
+  "bones": 34,
+  "wing_trace_stats": {
+    "fore.L": {
+      "ridge_pixels": 30130,
+      "skeleton_pixels": 15042,
+      "paths_kept": 1227,
+      "trace_length_thumbnail_px": 5394.607453754089,
+      "path_vertices": 3408
+    },
+    "fore.R": {
+      "ridge_pixels": 32060,
+      "skeleton_pixels": 16399,
+      "paths_kept": 1352,
+      "trace_length_thumbnail_px": 5798.15399052301,
+      "path_vertices": 3823
+    },
+    "hind.L": {
+      "ridge_pixels": 39947,
+      "skeleton_pixels": 19907,
+      "paths_kept": 1618,
+      "trace_length_thumbnail_px": 7109.189992748284,
+      "path_vertices": 4434
+    },
+    "hind.R": {
+      "ridge_pixels": 42165,
+      "skeleton_pixels": 20400,
+      "paths_kept": 1680,
+      "trace_length_thumbnail_px": 7223.164619933019,
+      "path_vertices": 4880
+    }
+  },
+  "nominal_body_length_mm": 44,
+  "source": "paired licensed actual live photos, no 3d scan",
+  "membrane_thickness_assumption_mm": 0.022,
+  "components": {
+    "fore.L transparent cambered membrane": {
+      "triangles": 3056,
+      "vertices": 1530,
+      "parent_bone": "fore.L",
+      "nonmanifold_edges": 0
+    },
+    "fore.L basal pigment patch": {
+      "triangles": 256,
+      "vertices": 130,
+      "parent_bone": "fore.L",
+      "nonmanifold_edges": 0
+    },
+    "fore.L pterostigma": {
+      "triangles": 176,
+      "vertices": 90,
+      "parent_bone": "fore.L",
+      "nonmanifold_edges": 0
+    },
+    "fore.L photo-derived venation network": {
+      "triangles": 36368,
+      "vertices": 20646,
+      "parent_bone": "fore.L",
+      "nonmanifold_edges": 0
+    },
+    "fore.R transparent cambered membrane": {
+      "triangles": 2912,
+      "vertices": 1458,
+      "parent_bone": "fore.R",
+      "nonmanifold_edges": 0
+    },
+    "fore.R basal pigment patch": {
+      "triangles": 256,
+      "vertices": 130,
+      "parent_bone": "fore.R",
+      "nonmanifold_edges": 0
+    },
+    "fore.R pterostigma": {
+      "triangles": 176,
+      "vertices": 90,
+      "parent_bone": "fore.R",
+      "nonmanifold_edges": 0
+    },
+    "fore.R photo-derived venation network": {
+      "triangles": 40836,
+      "vertices": 23130,
+      "parent_bone": "fore.R",
+      "nonmanifold_edges": 0
+    },
+    "hind.L transparent cambered membrane": {
+      "triangles": 2624,
+      "vertices": 1314,
+      "parent_bone": "hind.L",
+      "nonmanifold_edges": 0
+    },
+    "hind.L basal pigment patch": {
+      "triangles": 296,
+      "vertices": 150,
+      "parent_bone": "hind.L",
+      "nonmanifold_edges": 0
+    },
+    "hind.L pterostigma": {
+      "triangles": 176,
+      "vertices": 90,
+      "parent_bone": "hind.L",
+      "nonmanifold_edges": 0
+    },
+    "hind.L photo-derived venation network": {
+      "triangles": 47116,
+      "vertices": 26802,
+      "parent_bone": "hind.L",
+      "nonmanifold_edges": 0
+    },
+    "hind.R transparent cambered membrane": {
+      "triangles": 3056,
+      "vertices": 1530,
+      "parent_bone": "hind.R",
+      "nonmanifold_edges": 0
+    },
+    "hind.R basal pigment patch": {
+      "triangles": 296,
+      "vertices": 150,
+      "parent_bone": "hind.R",
+      "nonmanifold_edges": 0
+    },
+    "hind.R pterostigma": {
+      "triangles": 176,
+      "vertices": 90,
+      "parent_bone": "hind.R",
+      "nonmanifold_edges": 0
+    },
+    "hind.R photo-derived venation network": {
+      "triangles": 52220,
+      "vertices": 29478,
+      "parent_bone": "hind.R",
+      "nonmanifold_edges": 0
+    },
+    "Thoracic shell \u2022 oblique wing/leg attachment": {
+      "triangles": 796,
+      "vertices": 400,
+      "parent_bone": "thorax",
+      "nonmanifold_edges": 0
+    },
+    "Head capsule / frons": {
+      "triangles": 556,
+      "vertices": 280,
+      "parent_bone": "head",
+      "nonmanifold_edges": 0
+    },
+    "Compound eye L": {
+      "triangles": 1656,
+      "vertices": 830,
+      "parent_bone": "head",
+      "nonmanifold_edges": 0
+    },
+    "Compound eye R": {
+      "triangles": 1656,
+      "vertices": 830,
+      "parent_bone": "head",
+      "nonmanifold_edges": 0
+    },
+    "Abdominal tergite S01": {
+      "triangles": 396,
+      "vertices": 200,
+      "parent_bone": "abdomen.S01",
+      "nonmanifold_edges": 0
+    },
+    "Intersegmental dark membrane S01": {
+      "triangles": 156,
+      "vertices": 80,
+      "parent_bone": "abdomen.S01",
+      "nonmanifold_edges": 0
+    },
+    "Abdominal tergite S02": {
+      "triangles": 396,
+      "vertices": 200,
+      "parent_bone": "abdomen.S02",
+      "nonmanifold_edges": 0
+    },
+    "Intersegmental dark membrane S02": {
+      "triangles": 156,
+      "vertices": 80,
+      "parent_bone": "abdomen.S02",
+      "nonmanifold_edges": 0
+    },
+    "Abdominal tergite S03": {
+      "triangles": 396,
+      "vertices": 200,
+      "parent_bone": "abdomen.S03",
+      "nonmanifold_edges": 0
+    },
+    "Intersegmental dark membrane S03": {
+      "triangles": 156,
+      "vertices": 80,
+      "parent_bone": "abdomen.S03",
+      "nonmanifold_edges": 0
+    },
+    "Abdominal tergite S04": {
+      "triangles": 396,
+      "vertices": 200,
+      "parent_bone": "abdomen.S04",
+      "nonmanifold_edges": 0
+    },
+    "Intersegmental dark membrane S04": {
+      "triangles": 156,
+      "vertices": 80,
+      "parent_bone": "abdomen.S04",
+      "nonmanifold_edges": 0
+    },
+    "Abdominal tergite S05": {
+      "triangles": 396,
+      "vertices": 200,
+      "parent_bone": "abdomen.S05",
+      "nonmanifold_edges": 0
+    },
+    "Intersegmental dark membrane S05": {
+      "triangles": 156,
+      "vertices": 80,
+      "parent_bone": "abdomen.S05",
+      "nonmanifold_edges": 0
+    },
+    "Abdominal tergite S06": {
+      "triangles": 396,
+      "vertices": 200,
+      "parent_bone": "abdomen.S06",
+      "nonmanifold_edges": 0
+    },
+    "Intersegmental dark membrane S06": {
+      "triangles": 156,
+      "vertices": 80,
+      "parent_bone": "abdomen.S06",
+      "nonmanifold_edges": 0
+    },
+    "Abdominal tergite S07": {
+      "triangles": 396,
+      "vertices": 200,
+      "parent_bone": "abdomen.S07",
+      "nonmanifold_edges": 0
+    },
+    "Intersegmental dark membrane S07": {
+      "triangles": 156,
+      "vertices": 80,
+      "parent_bone": "abdomen.S07",
+      "nonmanifold_edges": 0
+    },
+    "Abdominal tergite S08": {
+      "triangles": 396,
+      "vertices": 200,
+      "parent_bone": "abdomen.S08",
+      "nonmanifold_edges": 0
+    },
+    "Intersegmental dark membrane S08": {
+      "triangles": 156,
+      "vertices": 80,
+      "parent_bone": "abdomen.S08",
+      "nonmanifold_edges": 0
+    },
+    "Abdominal tergite S09": {
+      "triangles": 396,
+      "vertices": 200,
+      "parent_bone": "abdomen.S09",
+      "nonmanifold_edges": 0
+    },
+    "Intersegmental dark membrane S09": {
+      "triangles": 156,
+      "vertices": 80,
+      "parent_bone": "abdomen.S09",
+      "nonmanifold_edges": 0
+    },
+    "Abdominal tergite S10": {
+      "triangles": 396,
+      "vertices": 200,
+      "parent_bone": "abdomen.S10",
+      "nonmanifold_edges": 0
+    },
+    "Terminal appendage R": {
+      "triangles": 44,
+      "vertices": 24,
+      "parent_bone": "abdomen.S10",
+      "nonmanifold_edges": 0
+    },
+    "Short antenna R": {
+      "triangles": 44,
+      "vertices": 24,
+      "parent_bone": "head",
+      "nonmanifold_edges": 0
+    },
+    "Coxa/femur leg1.R": {
+      "triangles": 56,
+      "vertices": 30,
+      "parent_bone": "leg1.R",
+      "nonmanifold_edges": 0
+    },
+    "Tibia leg1.R": {
+      "triangles": 56,
+      "vertices": 30,
+      "parent_bone": "leg1.R.tibia",
+      "nonmanifold_edges": 0
+    },
+    "Tarsi and paired grip claw leg1.R": {
+      "triangles": 44,
+      "vertices": 24,
+      "parent_bone": "leg1.R.tarsus",
+      "nonmanifold_edges": 0
+    },
+    "Leg spine row femur leg1.R": {
+      "triangles": 96,
+      "vertices": 60,
+      "parent_bone": "leg1.R",
+      "nonmanifold_edges": 0
+    },
+    "Leg spine row tibia leg1.R": {
+      "triangles": 96,
+      "vertices": 60,
+      "parent_bone": "leg1.R.tibia",
+      "nonmanifold_edges": 0
+    },
+    "Coxa/femur leg2.R": {
+      "triangles": 56,
+      "vertices": 30,
+      "parent_bone": "leg2.R",
+      "nonmanifold_edges": 0
+    },
+    "Tibia leg2.R": {
+      "triangles": 56,
+      "vertices": 30,
+      "parent_bone": "leg2.R.tibia",
+      "nonmanifold_edges": 0
+    },
+    "Tarsi and paired grip claw leg2.R": {
+      "triangles": 44,
+      "vertices": 24,
+      "parent_bone": "leg2.R.tarsus",
+      "nonmanifold_edges": 0
+    },
+    "Leg spine row femur leg2.R": {
+      "triangles": 96,
+      "vertices": 60,
+      "parent_bone": "leg2.R",
+      "nonmanifold_edges": 0
+    },
+    "Leg spine row tibia leg2.R": {
+      "triangles": 96,
+      "vertices": 60,
+      "parent_bone": "leg2.R.tibia",
+      "nonmanifold_edges": 0
+    },
+    "Coxa/femur leg3.R": {
+      "triangles": 56,
+      "vertices": 30,
+      "parent_bone": "leg3.R",
+      "nonmanifold_edges": 0
+    },
+    "Tibia leg3.R": {
+      "triangles": 56,
+      "vertices": 30,
+      "parent_bone": "leg3.R.tibia",
+      "nonmanifold_edges": 0
+    },
+    "Tarsi and paired grip claw leg3.R": {
+      "triangles": 44,
+      "vertices": 24,
+      "parent_bone": "leg3.R.tarsus",
+      "nonmanifold_edges": 0
+    },
+    "Leg spine row femur leg3.R": {
+      "triangles": 96,
+      "vertices": 60,
+      "parent_bone": "leg3.R",
+      "nonmanifold_edges": 0
+    },
+    "Leg spine row tibia leg3.R": {
+      "triangles": 96,
+      "vertices": 60,
+      "parent_bone": "leg3.R.tibia",
+      "nonmanifold_edges": 0
+    },
+    "Terminal appendage L": {
+      "triangles": 44,
+      "vertices": 24,
+      "parent_bone": "abdomen.S10",
+      "nonmanifold_edges": 0
+    },
+    "Short antenna L": {
+      "triangles": 44,
+      "vertices": 24,
+      "parent_bone": "head",
+      "nonmanifold_edges": 0
+    },
+    "Coxa/femur leg1.L": {
+      "triangles": 56,
+      "vertices": 30,
+      "parent_bone": "leg1.L",
+      "nonmanifold_edges": 0
+    },
+    "Tibia leg1.L": {
+      "triangles": 56,
+      "vertices": 30,
+      "parent_bone": "leg1.L.tibia",
+      "nonmanifold_edges": 0
+    },
+    "Tarsi and paired grip claw leg1.L": {
+      "triangles": 44,
+      "vertices": 24,
+      "parent_bone": "leg1.L.tarsus",
+      "nonmanifold_edges": 0
+    },
+    "Leg spine row femur leg1.L": {
+      "triangles": 96,
+      "vertices": 60,
+      "parent_bone": "leg1.L",
+      "nonmanifold_edges": 0
+    },
+    "Leg spine row tibia leg1.L": {
+      "triangles": 96,
+      "vertices": 60,
+      "parent_bone": "leg1.L.tibia",
+      "nonmanifold_edges": 0
+    },
+    "Coxa/femur leg2.L": {
+      "triangles": 56,
+      "vertices": 30,
+      "parent_bone": "leg2.L",
+      "nonmanifold_edges": 0
+    },
+    "Tibia leg2.L": {
+      "triangles": 56,
+      "vertices": 30,
+      "parent_bone": "leg2.L.tibia",
+      "nonmanifold_edges": 0
+    },
+    "Tarsi and paired grip claw leg2.L": {
+      "triangles": 44,
+      "vertices": 24,
+      "parent_bone": "leg2.L.tarsus",
+      "nonmanifold_edges": 0
+    },
+    "Leg spine row femur leg2.L": {
+      "triangles": 96,
+      "vertices": 60,
+      "parent_bone": "leg2.L",
+      "nonmanifold_edges": 0
+    },
+    "Leg spine row tibia leg2.L": {
+      "triangles": 96,
+      "vertices": 60,
+      "parent_bone": "leg2.L.tibia",
+      "nonmanifold_edges": 0
+    },
+    "Coxa/femur leg3.L": {
+      "triangles": 56,
+      "vertices": 30,
+      "parent_bone": "leg3.L",
+      "nonmanifold_edges": 0
+    },
+    "Tibia leg3.L": {
+      "triangles": 56,
+      "vertices": 30,
+      "parent_bone": "leg3.L.tibia",
+      "nonmanifold_edges": 0
+    },
+    "Tarsi and paired grip claw leg3.L": {
+      "triangles": 44,
+      "vertices": 24,
+      "parent_bone": "leg3.L.tarsus",
+      "nonmanifold_edges": 0
+    },
+    "Leg spine row femur leg3.L": {
+      "triangles": 96,
+      "vertices": 60,
+      "parent_bone": "leg3.L",
+      "nonmanifold_edges": 0
+    },
+    "Leg spine row tibia leg3.L": {
+      "triangles": 96,
+      "vertices": 60,
+      "parent_bone": "leg3.L.tibia",
+      "nonmanifold_edges": 0
+    },
+    "Thoracic shoulder and lateral setae": {
+      "triangles": 5200,
+      "vertices": 5200,
+      "parent_bone": "thorax",
+      "nonmanifold_edges": 0
+    }
+  },
+  "all_face_texmat": true,
+  "native_scope": "opaque geometry including photo-derived veins, body, basal paint; clear membrane withheld from old opaque renderer",
+  "all_triangles": 207488,
+  "native_triangles": 195840,
+  "native_membrane_held_triangles": 11648,
+  "native_material_counts": {
+    "67": 178348,
+    "68": 4960,
+    "69": 4020,
+    "70": 3312,
+    "71": 5200
+  },
+  "texmat_binding_failures": 0
+}

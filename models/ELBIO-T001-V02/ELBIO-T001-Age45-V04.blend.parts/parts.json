@@ -1,0 +1,27 @@
+{
+  "output": "models/ELBIO-T001-V02/ELBIO-T001-Age45-V04.blend",
+  "size": 36239604,
+  "sha256": "52eae52e7e7340a913bc05db7f1d03de287a5d5ed203d5a1f8f7800ec826e881",
+  "parts": [
+    {
+      "path": "models/ELBIO-T001-V02/ELBIO-T001-Age45-V04.blend.parts/part-000.bin",
+      "size": 10000000,
+      "sha256": "c06a2a235e29acf6bcd1ac4d3e2961e572d1bd687448ff4583cc2d708ff95a1f"
+    },
+    {
+      "path": "models/ELBIO-T001-V02/ELBIO-T001-Age45-V04.blend.parts/part-001.bin",
+      "size": 10000000,
+      "sha256": "bff8f71e45b0a1cf3739a547a694c72e60fd4ca2d9c582b16de868f1f05dd9cd"
+    },
+    {
+      "path": "models/ELBIO-T001-V02/ELBIO-T001-Age45-V04.blend.parts/part-002.bin",
+      "size": 10000000,
+      "sha256": "e1d2b982d066d237bb22f19208be712cd1e3041089d14e433f897240942cf0c7"
+    },
+    {
+      "path": "models/ELBIO-T001-V02/ELBIO-T001-Age45-V04.blend.parts/part-003.bin",
+      "size": 6239604,
+      "sha256": "2ff8180eba10952e83e11bcc8aae879d3bde9cb1a30b41485d6d7f5aeb025f10"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+CHECK {'D': {'intersection': 1473179, 'union': 1479592, 'IoU': 0.9956656970299921, 'source_coverage': 0.9987268288615287, 'outside_true_silhouette_pixels': 4535}, 'V': {'intersection': 1485814, 'union': 1491997, 'IoU': 0.9958558897906631, 'source_coverage': 0.9987255580724738, 'outside_true_silhouette_pixels': 4287}}
+WARP [('Fore.L', 4035, 0, 99.727385377943), ('Fore.R', 3948, 0, 99.87335359675785), ('Hind.L', 4726, 0, 99.51333051206093), ('Hind.R', 4685, 0, 99.82924226254002)]
+FILL [('Fore.L', [('D', 1.07), ('V', 1.46)]), ('Fore.R', [('D', 0.95), ('V', 1.28)]), ('Hind.L', [('D', 9.9), ('V', 12.7)]), ('Hind.R', [('D', 10.67), ('V', 12.76)])]

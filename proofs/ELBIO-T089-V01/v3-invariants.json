@@ -1,0 +1,26 @@
+{
+  "exact_geometry_indices_both_uvs_material_indices_face_texmat_roles": 35,
+  "exact_rig_bones": 24,
+  "exact_poses": [
+    1,
+    20,
+    40
+  ],
+  "changed_only_photo_and_fringe_pigment": [
+    "Fore.L independently trace-derived layered wing",
+    "Fore.R independently trace-derived layered wing",
+    "Hind.L independently trace-derived layered wing",
+    "Hind.R independently trace-derived layered wing",
+    "Head actual projected asymmetric body profile",
+    "Thorax actual projected asymmetric body profile",
+    "Abdomen actual projected asymmetric body profile",
+    "Fore.L actual-contour fine scale fringe",
+    "Fore.R actual-contour fine scale fringe",
+    "Hind.L actual-contour fine scale fringe",
+    "Hind.R actual-contour fine scale fringe"
+  ],
+  "V2_V3_sha": {
+    "ELBIO-T089-V01-Small-Tortoiseshell-V2.blend": "fd51274257b850da38e643ca47f6449377975445542493e861b3116e2e7c1af9",
+    "ELBIO-T089-V01-Small-Tortoiseshell-V3.blend": "1289035e066b6945ebdef82bb1a91fd4f77b168b99ee07b404828b2394691bbd"
+  }
+}

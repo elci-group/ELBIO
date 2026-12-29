@@ -1,0 +1,22 @@
+{
+  "output": "models/ELBIO-T083-V01/ELBIO-T083-V01-Honeybee-CT-Candidate-V2.blend",
+  "size": 20334348,
+  "sha256": "b93c415e1b3e2493598db00ef3accfb5398c2308f598ee6e8e861aa0624b1ed5",
+  "parts": [
+    {
+      "path": "models/ELBIO-T083-V01/ELBIO-T083-V01-Honeybee-CT-Candidate-V2.blend.parts/part-000.bin",
+      "size": 10000000,
+      "sha256": "85efe035ddc592d633a2e7fcf09f0c1f69053e33b6ac15f7a05b82677ae4e2f3"
+    },
+    {
+      "path": "models/ELBIO-T083-V01/ELBIO-T083-V01-Honeybee-CT-Candidate-V2.blend.parts/part-001.bin",
+      "size": 10000000,
+      "sha256": "78e14344a3248537617bd0721c4395ee8feafae801319c74db5af270f6698e61"
+    },
+    {
+      "path": "models/ELBIO-T083-V01/ELBIO-T083-V01-Honeybee-CT-Candidate-V2.blend.parts/part-002.bin",
+      "size": 334348,
+      "sha256": "f99e58f0b4219514f33413ae019971e224d324b4253fe57698db31816870a94f"
+    }
+  ]
+}

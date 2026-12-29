@@ -1,0 +1,40 @@
+{
+  "source_bank_sha": "70ddce6e5e81584a78b83236f616128e259f2de7e16299427a263bcec404358a",
+  "candidate_isolated_sha": "4eaece4ccbec8da02759b1fb378ae829c29f46076bcf4a490c31d024a0c1b972",
+  "page_roles": {
+    "1": {
+      "isolated_page": 75,
+      "roughness": 0.34,
+      "ior_for_blender_not_native_bank": 1.4,
+      "normal_xy": [
+        128,
+        128
+      ],
+      "occlusion": 255,
+      "f0_illustrative": 0.027777777777777766
+    },
+    "2": {
+      "isolated_page": 76,
+      "roughness": 0.43,
+      "ior_for_blender_not_native_bank": 1.39,
+      "normal_xy": [
+        128,
+        128
+      ],
+      "occlusion": 255,
+      "f0_illustrative": 0.026627685089546747
+    },
+    "3": {
+      "isolated_page": 77,
+      "roughness": 0.18,
+      "ior_for_blender_not_native_bank": 1.38,
+      "normal_xy": [
+        128,
+        128
+      ],
+      "occlusion": 255,
+      "f0_illustrative": 0.02549254996116092
+    }
+  },
+  "basis": "Native page format cooked from unchanged stock library with 3 local-only replacement IDs; optical coefficients assumed, neutral micro normal because source scan provides measured macro geometry; no native fish rendering, live material behavior or production-bank change"
+}

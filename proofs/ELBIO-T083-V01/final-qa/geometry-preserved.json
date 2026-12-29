@@ -1,0 +1,43 @@
+{
+  "prior": {
+    "01": {
+      "name": "01 | ETAIN CT actual external source",
+      "vertices": 123414,
+      "triangles": 245221,
+      "geometry_index_sha256": "630ef58b22685b4eb606cc854c65b5594038e00caf90885b3a6d9a2946fb6265",
+      "uv_sha256": "2b648741c4cc89165567443dd17347dd2ea14756cb16d6a8343b7eaef7d69ff9"
+    },
+    "02": {
+      "name": "02 | source-rooted fine hair and sparse plumose branches",
+      "vertices": 113152,
+      "triangles": 191488,
+      "geometry_index_sha256": "905b9b23b9419cb3ca4ed693aaf875d1812696c8e9ef6fb3ba30d7b94067ace4",
+      "uv_sha256": "23be3f736eda8d6271529b9e32103e818343f13aa98fb95778ffdb8f20fd12c6"
+    }
+  },
+  "final": {
+    "01": {
+      "name": "01 | ETAIN CT actual external source",
+      "vertices": 123414,
+      "triangles": 245221,
+      "geometry_index_sha256": "630ef58b22685b4eb606cc854c65b5594038e00caf90885b3a6d9a2946fb6265",
+      "uv_sha256": "2b648741c4cc89165567443dd17347dd2ea14756cb16d6a8343b7eaef7d69ff9"
+    },
+    "02": {
+      "name": "02 | source-rooted fine hair and sparse plumose branches",
+      "vertices": 113152,
+      "triangles": 191488,
+      "geometry_index_sha256": "905b9b23b9419cb3ca4ed693aaf875d1812696c8e9ef6fb3ba30d7b94067ace4",
+      "uv_sha256": "23be3f736eda8d6271529b9e32103e818343f13aa98fb95778ffdb8f20fd12c6"
+    },
+    "03": {
+      "name": "03 | additional source-rooted lateral body setae",
+      "vertices": 25142,
+      "triangles": 42548,
+      "geometry_index_sha256": "fc5d429513768003c6fbfc89d05f6d6a8b1462ac71d759c4c69d4b5618efcba1",
+      "uv_sha256": "5ea8c343a2606c378ef26a6a852e8a2fdc418fbffc1ab37f3ad88a5847a23a1f"
+    }
+  },
+  "identical_CT_and_original_setae_vertices_face_indices_and_UV": true,
+  "only_additional_mesh": "03, 1500 source-rooted art setae"
+}

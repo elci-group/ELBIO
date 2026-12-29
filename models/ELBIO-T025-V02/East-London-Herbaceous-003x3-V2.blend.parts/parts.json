@@ -1,0 +1,17 @@
+{
+  "output": "models/ELBIO-T025-V02/East-London-Herbaceous-003x3-V2.blend",
+  "size": 17076359,
+  "sha256": "4e155d16b2180cc04da5d3135563ebdeb91c8ff63defd7f49c90803ea9511846",
+  "parts": [
+    {
+      "path": "models/ELBIO-T025-V02/East-London-Herbaceous-003x3-V2.blend.parts/part-000.bin",
+      "size": 10000000,
+      "sha256": "586231709773f63ae228a5e94ba6348d7c92f7bc47f6b14104e15f8df41c5d36"
+    },
+    {
+      "path": "models/ELBIO-T025-V02/East-London-Herbaceous-003x3-V2.blend.parts/part-001.bin",
+      "size": 7076359,
+      "sha256": "a681f30c89aebe5c60c7bec77b9089db38edfc2e1778868b9581df7072989a23"
+    }
+  ]
+}

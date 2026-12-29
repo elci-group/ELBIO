@@ -1,0 +1,1 @@
+probe: /tmp/elbio-wave15/probe.cpp:17: int main(int, char**): Assertion `f->texmatActive()&&f->texmatBank.tile(77)' failed.

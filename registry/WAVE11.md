@@ -1,0 +1,3 @@
+# Wave11, 28 Dec 2026
+30 actual distinct physical candidates / 970 planned / 0 SOTA/production. New T034-V01 adult male mallard, EvieMarie CC BY 4.0, actual 2358T authored source preserved hidden; source seam weld and subdivision produced 14148T 7192v, 232 open edges, zero nonmanifold, 42444 nondegenerate metric UV corners, source atlas packed. Native isolated 56592T, two views TexMat 140628/116043 samples, exact repeat and off zero. Stylized source, no rig/gait/biological volume or production. Editable master and proof [private delivery reference omitted].
+8 previous staged native stages/24 LODs/46 identities unchanged.

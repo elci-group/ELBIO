@@ -1,0 +1,96 @@
+{
+  "checks": 597,
+  "summary": {
+    "culm_arc": {
+      "n": 3,
+      "min_m": 0.3527367656447337,
+      "max_m": 0.4431377305947032,
+      "source_range_m": [
+        0.25,
+        0.55
+      ]
+    },
+    "leaf_authoring_nominal": {
+      "n": 17,
+      "min_m": 0.10106168874664205,
+      "max_m": 0.17943995331844725,
+      "source_range_m": [
+        0.06,
+        0.25
+      ]
+    },
+    "leaf_width": {
+      "n": 17,
+      "min_m": 0.0028719831731308996,
+      "max_m": 0.005113668823580577,
+      "source_range_m": [
+        0.002,
+        0.006
+      ]
+    },
+    "ligule_nominal": {
+      "n": 17,
+      "min_m": 0.001611876077138257,
+      "max_m": 0.002366132116081604,
+      "source_range_m": [
+        0.0015,
+        0.0025
+      ]
+    },
+    "panicle_axis_arc": {
+      "n": 3,
+      "min_m": 0.15113239802460054,
+      "max_m": 0.1705682432499726,
+      "source_range_m": [
+        0.15,
+        0.2
+      ]
+    },
+    "spikelet_axial_approx": {
+      "n": 30,
+      "min_m": 0.042911925616205694,
+      "max_m": 0.05355920605289433,
+      "source_range_m": [
+        0.035,
+        0.065
+      ]
+    },
+    "lower_glume_nominal": {
+      "n": 30,
+      "min_m": 0.009336520072244628,
+      "max_m": 0.011909673604746079,
+      "source_range_m": [
+        0.008,
+        0.0125
+      ]
+    },
+    "upper_glume_nominal": {
+      "n": 30,
+      "min_m": 0.013066696733307426,
+      "max_m": 0.015407162282683785,
+      "source_range_m": [
+        0.0125,
+        0.016
+      ]
+    },
+    "lemma_nominal": {
+      "n": 201,
+      "min_m": 0.014494469486836034,
+      "max_m": 0.01782859218265143,
+      "source_range_m": [
+        0.014,
+        0.02
+      ]
+    },
+    "awn_nominal": {
+      "n": 201,
+      "min_m": 0.017467433447355855,
+      "max_m": 0.023859194951064762,
+      "source_range_m": [
+        0.015,
+        0.03
+      ]
+    }
+  },
+  "scope": "Authoring nominal lengths and generated centerline arc checks against Flora of NZ / VicFlora, spikelet extent estimated axially incl awns; no photogrammetric specimen scale or exact fresh mesh bounds for individual organ dimensions. Independent native fresh master audit separate."
+}

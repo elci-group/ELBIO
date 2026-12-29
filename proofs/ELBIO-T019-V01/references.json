@@ -1,0 +1,47 @@
+[
+  {
+    "label": "habit",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Holcus-lanatus-habitus.JPG/500px-Holcus-lanatus-habitus.JPG",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Holcus-lanatus-habitus.JPG",
+    "author": "Sten Porse",
+    "license": "CC BY-SA 3.0",
+    "source_date": "2010-10-02",
+    "sha256": "3903d5d2afd7a6ada3170412cb352fa7fc525ec367f3b00487e846eb1d6dfae3",
+    "bytes": 149897,
+    "dimensions": [
+      500,
+      750
+    ],
+    "status": 200
+  },
+  {
+    "label": "branch",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Holcus_lanatus_sl7.jpg/960px-Holcus_lanatus_sl7.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Holcus_lanatus_sl7.jpg",
+    "author": "Stefan.lefnaer",
+    "license": "CC BY-SA 4.0",
+    "source_date": "2020-05-15",
+    "sha256": "e2eb3e4578004cc2b624f8ba500f5d799835e5144a73a37b73c0dfb382ab7988",
+    "bytes": 112599,
+    "dimensions": [
+      960,
+      1205
+    ],
+    "status": 200
+  },
+  {
+    "label": "dissection",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Holcus_lanatus_sl11.jpg/1280px-Holcus_lanatus_sl11.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Holcus_lanatus_sl11.jpg",
+    "author": "Stefan.lefnaer",
+    "license": "CC BY-SA 4.0",
+    "source_date": "2020-05-15",
+    "sha256": "faca4754a9e3858ceea8eb0842f8085e489001ad4142bebed3887e5e9fd0015d",
+    "bytes": 78907,
+    "dimensions": [
+      1280,
+      417
+    ],
+    "status": 200
+  }
+]

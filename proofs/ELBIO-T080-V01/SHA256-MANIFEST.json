@@ -1,0 +1,172 @@
+[
+  {
+    "path": "README.md",
+    "bytes": 3791,
+    "sha256": "01e884ea68384adbb30a8421bed61b0c5ee02d7e93fc0632f3e44a7eb5031829"
+  },
+  {
+    "path": "model/T080-V01-final.blend",
+    "bytes": 17331564,
+    "sha256": "5fb5eb2c8d404996e3011e7c7c456b3d911d6ca564c865490b3d803053b903d2"
+  },
+  {
+    "path": "original-source/e46b8aa109a14be99876fc8805c6d51b.glb",
+    "bytes": 63192708,
+    "sha256": "3a343c3c1107a09084810988ddeb15f435af57e2011beb91a2bba750bc33b4c8"
+  },
+  {
+    "path": "proof/01-raw-source-side.png",
+    "bytes": 680096,
+    "sha256": "4b64dd4747ce4980cb757a1952252b33c5ff5f5a48548d1274c3672142daeda4"
+  },
+  {
+    "path": "proof/02-reduced-source-material-side.png",
+    "bytes": 679079,
+    "sha256": "704494e00c97967aa9b1fa889bb77d1fa5b5daf2dc93d5178c13bc3331da44ba"
+  },
+  {
+    "path": "proof/05-final-texmat-side.png",
+    "bytes": 689913,
+    "sha256": "67bf2fa87c12453c3eaa4f47cf6852476cd7c23a20674d8ca065188126563408"
+  },
+  {
+    "path": "proof/06-final-texmat-oblique.png",
+    "bytes": 670887,
+    "sha256": "1981888fe65cf66239bc2c3245a6daff116da554109234ede116d0db76e035e7"
+  },
+  {
+    "path": "proof/07-illustrative-axial-motion.png",
+    "bytes": 681959,
+    "sha256": "6794f7891770a8475d4eeb70d2c045fabfaa663c66ecea66d49808b04755c713"
+  },
+  {
+    "path": "proof/T080-V01-build.log",
+    "bytes": 27755,
+    "sha256": "6b60d509ad084c6fca5debbd2d10a3e58e95b473afe4cb2f004ace78395543b1"
+  },
+  {
+    "path": "proof/T080-V01-finalize.log",
+    "bytes": 18255,
+    "sha256": "92b65c77636e260b11e8ee8f8a740daf4c39add78f62c771488ad9062dfab3f0"
+  },
+  {
+    "path": "proof/T080-V01-verify.log",
+    "bytes": 1188,
+    "sha256": "08fae856c37b8601fedcc0ced664af4363f99e4b0866ae4b8e93801e115bc287"
+  },
+  {
+    "path": "proof/author-public-preview.jpeg",
+    "bytes": 155734,
+    "sha256": "53bedd681fd73772a8ee2bd273e5173d08807b94ff9422157ca44fbd870e0e55"
+  },
+  {
+    "path": "proof/face-pages.u8",
+    "bytes": 260000,
+    "sha256": "5dc4620108ca05f55109986d987207d009292e76413ab1c42c5a739c8aafc648"
+  },
+  {
+    "path": "proof/face-roles.u8",
+    "bytes": 260000,
+    "sha256": "ba75f2ae37869667575c8985acd3d75f104e9700ede93e27fd1cdf5db46285ef"
+  },
+  {
+    "path": "proof/final-qa.json",
+    "bytes": 2280,
+    "sha256": "3ceff3a6d56bd2683c2d964a473f6f1c02d50c1f406a800a4af9a4f9ce417589"
+  },
+  {
+    "path": "proof/fish-optical-profiles.json",
+    "bytes": 1217,
+    "sha256": "2945a78db4866793f543de80ab672fe264ce453f1058a7c84093272c04bd54e7"
+  },
+  {
+    "path": "proof/isolated-fish-texmat.bank",
+    "bytes": 1277992,
+    "sha256": "4eaece4ccbec8da02759b1fb378ae829c29f46076bcf4a490c31d024a0c1b972"
+  },
+  {
+    "path": "proof/native-probe.log",
+    "bytes": 960,
+    "sha256": "89326b83d316cbe6350c1a020beba82a58ecc58dfc2880ac5ae74dfd6df2d410"
+  },
+  {
+    "path": "proof/objaverse-source-metadata.json",
+    "bytes": 5318,
+    "sha256": "f50d97238a5519205f1ebf35bbfab2bee2cd179eebfa92d77d813e3bf91eb5e1"
+  },
+  {
+    "path": "proof/platform-map-io.hpp",
+    "bytes": 2564,
+    "sha256": "bc59e1bc541db546226e936897738bb65a9752312fb1c02611cfe6a569cbd945"
+  },
+  {
+    "path": "proof/qa.json",
+    "bytes": 1528,
+    "sha256": "88ef395ab801c305bc63e0d796c2b6747ef6924a24591a913fd7363905a4026d"
+  },
+  {
+    "path": "proof/saved-file-verification.json",
+    "bytes": 1270,
+    "sha256": "d3d6b60e33d114fc21ba76da7022e9feacc15ff681c2131ae26c3f0732f50ed9"
+  },
+  {
+    "path": "proof/source-glb-description.json",
+    "bytes": 12751,
+    "sha256": "1cc5b90f4ad8099f590e051ef6c0290b32162d0a8a7648e1ebc7ef3a33faa202"
+  },
+  {
+    "path": "proof/source-license-metadata.json",
+    "bytes": 6473,
+    "sha256": "f93ff608098b9fd67a27a1180b1182e3b7c24d6dd51e85c5b8c6b58285c43212"
+  },
+  {
+    "path": "proof/source-reduction-image-qa.json",
+    "bytes": 306,
+    "sha256": "8d1577c879f7ab4561245aa87af035922bd9d6dfb369fa87e2bbe959d712d4c0"
+  },
+  {
+    "path": "proof/stock-texmat-header.hpp",
+    "bytes": 4069,
+    "sha256": "a5c730cb7c3dfbcd347efe833e787fca7631a09c5ec8d58fc636d8c68e8312db"
+  },
+  {
+    "path": "provenance.json",
+    "bytes": 2388,
+    "sha256": "dedc8ce46461d28ad78b92e8c94c6ef5b2a5a609d4b214cc9456ed8bbb2078eb"
+  },
+  {
+    "path": "source/bounds-glb.py",
+    "bytes": 1653,
+    "sha256": "041b486c2c90d3d39e5d968edc3d8d5c8634b0fe4130acd750f66b80fbfaa68d"
+  },
+  {
+    "path": "source/build-fish.py",
+    "bytes": 13237,
+    "sha256": "a2ac1859a2039f9903896c6eb95d5e4b3bea4cad07357aee03d1ed98d58cfa91"
+  },
+  {
+    "path": "source/finalize-fish.py",
+    "bytes": 6669,
+    "sha256": "edde027b8813ba5bb916ce56b7083df5197586869e32b09dea1e7b4e5e7b725d"
+  },
+  {
+    "path": "source/inspect-glb.py",
+    "bytes": 1110,
+    "sha256": "06c778f04713c70b7d67fd99e9f51c5cf97fa47c267b35594109af0adb99f293"
+  },
+  {
+    "path": "source/native-probe.cpp",
+    "bytes": 932,
+    "sha256": "b893d56fead3c50331b4053959782efd3df5064a231d137b11d0dde6d58cfb8e"
+  },
+  {
+    "path": "source/optics-cook.py",
+    "bytes": 1589,
+    "sha256": "53d55c86a05be9f8a0d0d8a8c82ecb9dbf69bfd3f12a342640bcd83013864dfb"
+  },
+  {
+    "path": "source/verify-final.py",
+    "bytes": 2799,
+    "sha256": "477a8ab556a7b32251d5c8093dd3b0098680bb798d8a2f288a3f8c7e817b1923"
+  }
+]

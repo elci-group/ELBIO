@@ -1,0 +1,418 @@
+{
+  "EL-HERB-001-juvenile | Caltha palustris": {
+    "id": "EL-HERB-001",
+    "species": "Caltha palustris",
+    "stage": "juvenile",
+    "organ_surface_counts": {
+      "stem": 150,
+      "leaf": 1440,
+      "vein": 740
+    },
+    "organ_counts": {
+      "petiole": 5,
+      "leaf": 5,
+      "vein": 40
+    },
+    "unique_organ_ids": 50,
+    "mesh_objects": 3,
+    "polygon_faces": 2330,
+    "native_triangles": 4380,
+    "degenerate": 0,
+    "uv_degenerate": 0,
+    "nonmanifold_edges": 0,
+    "unbound": 0,
+    "geometry_sha256": "443791e99361e1a125c8216afd4ad1e093edf124fa0710ecd36d28fd0558a5e0",
+    "bounds": [
+      [
+        -0.16117173433303833,
+        -0.1502590924501419,
+        -0.001053056214004755
+      ],
+      [
+        0.15159879624843597,
+        0.13539136946201324,
+        0.1541953682899475
+      ]
+    ],
+    "native_page_counts": {
+      "67": 330,
+      "66": 2560,
+      "68": 1490
+    }
+  },
+  "EL-HERB-001-flowering | Caltha palustris": {
+    "id": "EL-HERB-001",
+    "species": "Caltha palustris",
+    "stage": "flowering",
+    "organ_surface_counts": {
+      "stem": 510,
+      "leaf": 3744,
+      "vein": 1924,
+      "sepal": 1716,
+      "pollen": 2552,
+      "follicle": 528
+    },
+    "organ_counts": {
+      "petiole": 9,
+      "leaf": 9,
+      "vein": 104,
+      "peduncle": 4,
+      "caulinepetiole": 4,
+      "caulineleaf": 4,
+      "sepal": 22,
+      "stamen": 116,
+      "carpel": 24
+    },
+    "unique_organ_ids": 296,
+    "mesh_objects": 6,
+    "polygon_faces": 10974,
+    "native_triangles": 21524,
+    "degenerate": 0,
+    "uv_degenerate": 0,
+    "nonmanifold_edges": 0,
+    "unbound": 0,
+    "geometry_sha256": "0fe3cd64bc840f6ec96a3397e47d127538fe873108b5412850e76c7a38a6e156",
+    "bounds": [
+      [
+        -0.2267649620771408,
+        -0.24190789461135864,
+        -0.0012557695154100657
+      ],
+      [
+        0.24048472940921783,
+        0.24050039052963257,
+        0.3431011438369751
+      ]
+    ],
+    "native_page_counts": {
+      "67": 1122,
+      "66": 6656,
+      "68": 3874,
+      "69": 3432,
+      "71": 5336,
+      "72": 1104
+    }
+  },
+  "EL-HERB-001-fruit_seed | Caltha palustris": {
+    "id": "EL-HERB-001",
+    "species": "Caltha palustris",
+    "stage": "fruit_seed",
+    "organ_surface_counts": {
+      "stem": 420,
+      "leaf": 3168,
+      "vein": 1628,
+      "follicle": 384
+    },
+    "organ_counts": {
+      "petiole": 8,
+      "leaf": 8,
+      "vein": 88,
+      "peduncle": 3,
+      "caulinepetiole": 3,
+      "caulineleaf": 3,
+      "fruit": 24
+    },
+    "unique_organ_ids": 137,
+    "mesh_objects": 4,
+    "polygon_faces": 5600,
+    "native_triangles": 10746,
+    "degenerate": 0,
+    "uv_degenerate": 0,
+    "nonmanifold_edges": 0,
+    "unbound": 0,
+    "geometry_sha256": "6f6066dbd50b287b79f87fdd651cf92b886d3b49266d5b9789b0f3e559b521f6",
+    "bounds": [
+      [
+        -0.2267649620771408,
+        -0.24190789461135864,
+        -0.0012557695154100657
+      ],
+      [
+        0.219646155834198,
+        0.19718411564826965,
+        0.30934953689575195
+      ]
+    ],
+    "native_page_counts": {
+      "67": 924,
+      "66": 5632,
+      "68": 3278,
+      "72": 912
+    }
+  },
+  "EL-HERB-002-juvenile | Lotus corniculatus": {
+    "id": "EL-HERB-002",
+    "species": "Lotus corniculatus",
+    "stage": "juvenile",
+    "organ_surface_counts": {
+      "stem": 134,
+      "leaf": 1080
+    },
+    "organ_counts": {
+      "stem": 2,
+      "leafaxis": 4,
+      "basalleaflet": 8,
+      "terminalleaflet": 12
+    },
+    "unique_organ_ids": 26,
+    "mesh_objects": 2,
+    "polygon_faces": 1214,
+    "native_triangles": 2448,
+    "degenerate": 0,
+    "uv_degenerate": 0,
+    "nonmanifold_edges": 0,
+    "unbound": 0,
+    "geometry_sha256": "5a144292d1f53d382bb39f179a83945a24f421f7f75773bcc6a7b6649c7477f8",
+    "bounds": [
+      [
+        -0.058638814836740494,
+        -0.009085725992918015,
+        -0.000714637862984091
+      ],
+      [
+        0.07165996730327606,
+        0.049467671662569046,
+        0.07746478170156479
+      ]
+    ],
+    "native_page_counts": {
+      "67": 288,
+      "66": 2160
+    }
+  },
+  "EL-HERB-002-flowering | Lotus corniculatus": {
+    "id": "EL-HERB-002",
+    "species": "Lotus corniculatus",
+    "stage": "flowering",
+    "organ_surface_counts": {
+      "stem": 884,
+      "leaf": 4320,
+      "sepal": 2976,
+      "keel": 992
+    },
+    "organ_counts": {
+      "stem": 4,
+      "leafaxis": 16,
+      "basalleaflet": 32,
+      "terminalleaflet": 48,
+      "flowerstalk": 4,
+      "pedicel": 16,
+      "banner": 16,
+      "wing": 32,
+      "keel": 16
+    },
+    "unique_organ_ids": 184,
+    "mesh_objects": 4,
+    "polygon_faces": 9172,
+    "native_triangles": 18440,
+    "degenerate": 0,
+    "uv_degenerate": 0,
+    "nonmanifold_edges": 0,
+    "unbound": 0,
+    "geometry_sha256": "093f8613c93154ef371711668853947a03c0e444fd092fca05ff403f21e9e7ae",
+    "bounds": [
+      [
+        -0.13726775348186493,
+        -0.14027169346809387,
+        -0.0009353767964057624
+      ],
+      [
+        0.1442897915840149,
+        0.14193487167358398,
+        0.2161645144224167
+      ]
+    ],
+    "native_page_counts": {
+      "67": 1864,
+      "66": 8640,
+      "69": 5952,
+      "70": 1984
+    }
+  },
+  "EL-HERB-002-fruit_seed | Lotus corniculatus": {
+    "id": "EL-HERB-002",
+    "species": "Lotus corniculatus",
+    "stage": "fruit_seed",
+    "organ_surface_counts": {
+      "stem": 663,
+      "leaf": 3240,
+      "pod": 276
+    },
+    "organ_counts": {
+      "stem": 3,
+      "leafaxis": 12,
+      "basalleaflet": 24,
+      "terminalleaflet": 36,
+      "flowerstalk": 3,
+      "pedicel": 12,
+      "pod": 12
+    },
+    "unique_organ_ids": 102,
+    "mesh_objects": 3,
+    "polygon_faces": 4179,
+    "native_triangles": 8502,
+    "degenerate": 0,
+    "uv_degenerate": 0,
+    "nonmanifold_edges": 0,
+    "unbound": 0,
+    "geometry_sha256": "34ebf34f19c59310e849c6af27ef4aa7b4be4cdbf8f6671b6e9925f14baa957d",
+    "bounds": [
+      [
+        -0.17046572268009186,
+        -0.18448711931705475,
+        -0.0009707249118946493
+      ],
+      [
+        0.17816706001758575,
+        0.10142747312784195,
+        0.21726387739181519
+      ]
+    ],
+    "native_page_counts": {
+      "67": 1398,
+      "66": 6480,
+      "75": 624
+    }
+  },
+  "EL-HERB-003-juvenile | Centaurea nigra": {
+    "id": "EL-HERB-003",
+    "species": "Centaurea nigra",
+    "stage": "juvenile",
+    "organ_surface_counts": {
+      "leaf": 888
+    },
+    "organ_counts": {
+      "basalleaf": 6
+    },
+    "unique_organ_ids": 6,
+    "mesh_objects": 1,
+    "polygon_faces": 888,
+    "native_triangles": 1776,
+    "degenerate": 0,
+    "uv_degenerate": 0,
+    "nonmanifold_edges": 0,
+    "unbound": 0,
+    "geometry_sha256": "5fea2f3fcde9ee13d29c411d8e3763951629e54823867d6c46ce25cd8bcbc7c6",
+    "bounds": [
+      [
+        -0.11980880051851273,
+        -0.10926507413387299,
+        0.011932089924812317
+      ],
+      [
+        0.12351801991462708,
+        0.10454452037811279,
+        0.03531254455447197
+      ]
+    ],
+    "native_page_counts": {
+      "66": 1776
+    }
+  },
+  "EL-HERB-003-flowering | Centaurea nigra": {
+    "id": "EL-HERB-003",
+    "species": "Centaurea nigra",
+    "stage": "flowering",
+    "organ_surface_counts": {
+      "leaf": 1772,
+      "stem": 98,
+      "bud": 114,
+      "bract": 6072,
+      "pod": 4752,
+      "floret": 9588
+    },
+    "organ_counts": {
+      "basalleaf": 5,
+      "mainstem": 2,
+      "alternateleaf": 12,
+      "floralbranch": 1,
+      "involucrecore": 3,
+      "bract": 132,
+      "fringe": 264,
+      "floret": 102,
+      "floretlobe": 510
+    },
+    "unique_organ_ids": 1031,
+    "mesh_objects": 6,
+    "polygon_faces": 22396,
+    "native_triangles": 45270,
+    "degenerate": 0,
+    "uv_degenerate": 0,
+    "nonmanifold_edges": 0,
+    "unbound": 0,
+    "geometry_sha256": "d3ddcf86aca6e7e456cb4077ad1e28ce27f7bd9b158bf2434669a5a879f74ea6",
+    "bounds": [
+      [
+        -0.11980880051851273,
+        -0.10926507413387299,
+        -0.0002642418257892132
+      ],
+      [
+        0.12351801991462708,
+        0.10454452037811279,
+        0.6672986745834351
+      ]
+    ],
+    "native_page_counts": {
+      "66": 3544,
+      "67": 218,
+      "77": 276,
+      "74": 12144,
+      "75": 9504,
+      "73": 19584
+    }
+  },
+  "EL-HERB-003-fruit_seed | Centaurea nigra": {
+    "id": "EL-HERB-003",
+    "species": "Centaurea nigra",
+    "stage": "fruit_seed",
+    "organ_surface_counts": {
+      "dryleaf": 1772,
+      "stem": 98,
+      "bud": 114,
+      "bract": 6072,
+      "pod": 5193,
+      "pollen": 3402
+    },
+    "organ_counts": {
+      "basalleaf": 5,
+      "mainstem": 2,
+      "alternateleaf": 12,
+      "floralbranch": 1,
+      "involucrecore": 3,
+      "bract": 132,
+      "fringe": 264,
+      "achene": 63,
+      "pappus": 189
+    },
+    "unique_organ_ids": 671,
+    "mesh_objects": 6,
+    "polygon_faces": 16651,
+    "native_triangles": 33498,
+    "degenerate": 0,
+    "uv_degenerate": 0,
+    "nonmanifold_edges": 0,
+    "unbound": 0,
+    "geometry_sha256": "cabd226dcfb3a513109cea19375182168e32626b759f4bba9cfebf9280481a93",
+    "bounds": [
+      [
+        -0.11980880051851273,
+        -0.10926507413387299,
+        -0.0002642418257892132
+      ],
+      [
+        0.12351801991462708,
+        0.10454452037811279,
+        0.6503304839134216
+      ]
+    ],
+    "native_page_counts": {
+      "76": 3544,
+      "67": 218,
+      "77": 276,
+      "74": 12144,
+      "75": 10512,
+      "71": 6804
+    }
+  }
+}

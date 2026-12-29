@@ -1,0 +1,104 @@
+{
+  "pages": [
+    {
+      "page": 66,
+      "organ": "nettle_lamina",
+      "roughness": 0.46,
+      "micro_depth_m": 0.00014,
+      "repeat_m": 0.035,
+      "sha256": "140c6d91b18b0ff5c240242467a0b2f9868dc64c12dd5968a4709177af98e36f"
+    },
+    {
+      "page": 67,
+      "organ": "nettle_stem",
+      "roughness": 0.56,
+      "micro_depth_m": 6e-05,
+      "repeat_m": 0.016,
+      "sha256": "8a4dcd0671c5f84ee49875483a0cb8dd44470d10662c414459e9aeb61f2bc797"
+    },
+    {
+      "page": 68,
+      "organ": "nettle_vein",
+      "roughness": 0.66,
+      "micro_depth_m": 5e-05,
+      "repeat_m": 0.025,
+      "sha256": "9a36ca1e47bb035c33f24d267833f2a80191531326707107762c2a7470662f2c"
+    },
+    {
+      "page": 69,
+      "organ": "nettle_flower",
+      "roughness": 0.69,
+      "micro_depth_m": 8e-05,
+      "repeat_m": 0.01,
+      "sha256": "96b9eb4cf42817b028d97ed47ea44da9eda97fa8fd3abdff10d107f3f81069e0"
+    },
+    {
+      "page": 70,
+      "organ": "nettle_hair",
+      "roughness": 0.43,
+      "micro_depth_m": 2.5e-05,
+      "repeat_m": 0.004,
+      "sha256": "1f461d3d5d0a7725114f43c970e59d3bee0f44d07bada2bb35d1e2731d5dfdb6"
+    },
+    {
+      "page": 71,
+      "organ": "nettle_bud",
+      "roughness": 0.56,
+      "micro_depth_m": 6e-05,
+      "repeat_m": 0.01,
+      "sha256": "584462be6b0fe1d03ccab2489b42c7d2bd6c9d4ca526e3be2da7a5d6cd1900d4"
+    },
+    {
+      "page": 72,
+      "organ": "reed_lamina",
+      "roughness": 0.47,
+      "micro_depth_m": 0.0001,
+      "repeat_m": 0.025,
+      "sha256": "db794e3efdcf97e5c29952a58bb1f9fb61b64435d8ef180036e1ca66a775f9cb"
+    },
+    {
+      "page": 73,
+      "organ": "reed_culm",
+      "roughness": 0.53,
+      "micro_depth_m": 4e-05,
+      "repeat_m": 0.028,
+      "sha256": "50dc4be9acdb08d048a193263fa47c39c35dcf1124e55be0a54966631fedfc71"
+    },
+    {
+      "page": 74,
+      "organ": "reed_sheath",
+      "roughness": 0.65,
+      "micro_depth_m": 8e-05,
+      "repeat_m": 0.025,
+      "sha256": "52c4acb0bf68a8eae3b85c080041f0dcc2bcacc276c991763cd178205f665c00"
+    },
+    {
+      "page": 75,
+      "organ": "reed_glume",
+      "roughness": 0.63,
+      "micro_depth_m": 6.5e-05,
+      "repeat_m": 0.012,
+      "sha256": "06bea1196fabf85d4cea2303c18263ddc36f1e80a6d4654de4b7db2646f01e7b"
+    },
+    {
+      "page": 76,
+      "organ": "reed_silk",
+      "roughness": 0.66,
+      "micro_depth_m": 2.2e-05,
+      "repeat_m": 0.01,
+      "sha256": "094696f24746261fba5736be61cbc4e064d60bd17b7334b590d51333b69a38e3"
+    },
+    {
+      "page": 77,
+      "organ": "reed_dry",
+      "roughness": 0.83,
+      "micro_depth_m": 7e-05,
+      "repeat_m": 0.025,
+      "sha256": "82228d42c5c7d2ea3ba7345dad03661eb87dad14a72c7cb5519666c7fdfde2fe"
+    }
+  ],
+  "source_bank_sha256": "70ddce6e5e81584a78b83236f616128e259f2de7e16299427a263bcec404358a",
+  "isolated_bank_sha256": "872b278f23d4e3e013ab58b17e3f92b441f9b432e18dfa68973d7172e7c916e9",
+  "source_stock_66_pages_exact": true,
+  "scope": "authored botanical optical proxy with blade longitudinal and micro-wrinkle fields; not measured BRDF or source photo textures"
+}

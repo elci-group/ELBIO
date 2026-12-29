@@ -1,0 +1,8 @@
+{
+  "source_pixels": 194111,
+  "reduced_pixels": 194105,
+  "silhouette_IoU": 0.9997836490168909,
+  "mean_abs_color_RGB_0_to_255": 1.80607150401624,
+  "p95_abs_color_RGB": 7.0,
+  "comparison": "actual raw/reduced same frontal camera, original source materials and lighting"
+}

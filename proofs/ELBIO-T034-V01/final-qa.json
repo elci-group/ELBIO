@@ -1,0 +1,31 @@
+{
+  "final_scale": 0.7613735811277335,
+  "bill_tail_nominal_m": 0.58,
+  "meaning": "art landmark proxy, not specimen measurement",
+  "bounds_m": [
+    [
+      -0.21989133954048157,
+      -0.11895868927240372,
+      0.00011932480992982164
+    ],
+    [
+      0.22019512951374054,
+      0.11717782914638519,
+      0.5145274996757507
+    ]
+  ],
+  "source_triangles": 2358,
+  "vertices": 7192,
+  "triangles": 14148,
+  "valid": 14148,
+  "native_triangles": 56592,
+  "metric_uv_degenerate": 0,
+  "roles": {
+    "74": 555,
+    "75": 5338,
+    "76": 2495,
+    "77": 5760
+  },
+  "source_atlas": "vertex-sampled UV colour product; micro normal art proxy, not full per-pixel atlas",
+  "native_sha256": "e2713f5748ebde01298e11cef3d5b8caf1f1a46de160397f29c4cbe779d39bcf"
+}

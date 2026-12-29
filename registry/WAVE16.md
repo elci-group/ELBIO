@@ -1,0 +1,2 @@
+# ELBIO Wave16
+33 candidates/967 planned/0 production-qualified. T027-V01 Common club-rush, 18 culms,12 fertile, 155 spikelets,1394 glumes,182 filaments;85 editable meshes,158752 triangles,2165 manifold components,7 materials. Native matched A/B writes27136/52684,changed7568/12280, exact depth/replay; source-informed not scan, placement/lifecycle/LOD held. Asset [private delivery reference omitted] archive sha bd7e0b8591b98a7843965932eb122c5decbafcefed7ad2b04e4107daf85c99cb; 999 other CSV/JSON rows unchanged.

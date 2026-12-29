@@ -1,0 +1,27 @@
+{
+  "output": "models/ELBIO-T014-V01/ELBIO-Wetland-T014-T015-4-Stages-V2.blend",
+  "size": 30748656,
+  "sha256": "f822689b0e733dd675ac3cea7c40a31b330eed039aa07be654dc952554a7b2a1",
+  "parts": [
+    {
+      "path": "models/ELBIO-T014-V01/ELBIO-Wetland-T014-T015-4-Stages-V2.blend.parts/part-000.bin",
+      "size": 10000000,
+      "sha256": "83b9400d65894204ca07d1dcda960da8116b336f226a012a54ef6244e27ad03e"
+    },
+    {
+      "path": "models/ELBIO-T014-V01/ELBIO-Wetland-T014-T015-4-Stages-V2.blend.parts/part-001.bin",
+      "size": 10000000,
+      "sha256": "acb186f6582ed192dd0f9c54b74d08274542585e52e4c3ac0e3b6ed2885160cf"
+    },
+    {
+      "path": "models/ELBIO-T014-V01/ELBIO-Wetland-T014-T015-4-Stages-V2.blend.parts/part-002.bin",
+      "size": 10000000,
+      "sha256": "7c893e311be0aedd62c5daae5f5f61830936e28954c557b593c7672130d3579b"
+    },
+    {
+      "path": "models/ELBIO-T014-V01/ELBIO-Wetland-T014-T015-4-Stages-V2.blend.parts/part-003.bin",
+      "size": 748656,
+      "sha256": "3041567af6a63f34f36d2cfc9462579164c6ed67565c57a21b6d0ce1d8bb56ba"
+    }
+  ]
+}

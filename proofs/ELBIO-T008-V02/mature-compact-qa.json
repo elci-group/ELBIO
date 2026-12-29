@@ -1,0 +1,10 @@
+{
+  "actual_leaf_instances": 17524,
+  "leaf_template_vertices": 137,
+  "expanded_vertices_checked": 2400788,
+  "max_original_vertex_error_m": 2.682209014892578e-07,
+  "above_2um": 0,
+  "unchanged_other_mesh_groups": 4,
+  "material_note": "World position shader for original world-aligned surface, normalized donor UV uses per-instance physical scale. Exact native per-face metric UV not preserved on donor; derive from evaluated positions.",
+  "quality": "candidate HOLD"
+}

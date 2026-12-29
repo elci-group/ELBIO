@@ -1,0 +1,15 @@
+{
+  "45": {
+    "tree_id": 45324,
+    "canonical_woody_paths": 35749,
+    "wood_vertices": 441464,
+    "wood_triangles": 739932,
+    "leaf_instances": 319920,
+    "unique_leaf_ids": 319920,
+    "lamina_template_triangles": 172,
+    "petiole_template_triangles": 12,
+    "evaluated_triangles_nominal": 59605212,
+    "height_m": 29.437399,
+    "width_m": 17.302189296203615
+  }
+}

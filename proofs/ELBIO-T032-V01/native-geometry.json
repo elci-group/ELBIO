@@ -1,0 +1,122 @@
+{
+  "blend_sha256": "99d3ae6ef1825c3d950b8487f5b061e57e3d7cf25c91b4103dd632d5b440e570",
+  "native_triangle_sha256": "2667dd1b9487684ffc8c1051b1304ede99459a6c10b9dc9246fb3a3e99a2a885",
+  "n_triangles": 64856,
+  "n_source_faces": 32968,
+  "roles": {
+    "66": 25828,
+    "68": 3520,
+    "67": 12800,
+    "69": 2816,
+    "77": 1584,
+    "70": 2372,
+    "71": 912,
+    "72": 7552,
+    "73": 1760,
+    "76": 1536,
+    "74": 1920,
+    "75": 2256
+  },
+  "nonfinite_removed": 0,
+  "zero_area_removed": 0,
+  "singular_uv_reprojected": 0,
+  "all_source_face_bindings": true,
+  "all_vertices_weight_normalized": true,
+  "source_meshes": [
+    {
+      "name": "01 | continuous head neck thorax rump plumage loft",
+      "triangles": 12544,
+      "vertices": 6274,
+      "faces": 6328,
+      "weighted": true
+    },
+    {
+      "name": "02 | ordered conforming breast, flank and rump feather vanes",
+      "triangles": 13284,
+      "vertices": 6888,
+      "faces": 6642,
+      "weighted": true
+    },
+    {
+      "name": "03L | folded primary secondary and covert feather tracts",
+      "triangles": 8160,
+      "vertices": 4180,
+      "faces": 4080,
+      "weighted": true
+    },
+    {
+      "name": "03R | folded primary secondary and covert feather tracts",
+      "triangles": 8160,
+      "vertices": 4180,
+      "faces": 4080,
+      "weighted": true
+    },
+    {
+      "name": "04 | discrete white lateral stripe and undertail feather vanes",
+      "triangles": 2816,
+      "vertices": 1456,
+      "faces": 1408,
+      "weighted": true
+    },
+    {
+      "name": "05 | individually layered rectrices",
+      "triangles": 1584,
+      "vertices": 810,
+      "faces": 792,
+      "weighted": true
+    },
+    {
+      "name": "06a | red yellow tapered upper mandible",
+      "triangles": 1536,
+      "vertices": 770,
+      "faces": 792,
+      "weighted": true
+    },
+    {
+      "name": "06b | lower mandible and articulating gape",
+      "triangles": 1536,
+      "vertices": 770,
+      "faces": 792,
+      "weighted": true
+    },
+    {
+      "name": "06c | frontal red shield",
+      "triangles": 212,
+      "vertices": 108,
+      "faces": 106,
+      "weighted": true
+    },
+    {
+      "name": "07L | scaled thigh-hock-tarsus and articulated spread digits",
+      "triangles": 4656,
+      "vertices": 2346,
+      "faces": 2432,
+      "weighted": true
+    },
+    {
+      "name": "07R | scaled thigh-hock-tarsus and articulated spread digits",
+      "triangles": 4656,
+      "vertices": 2346,
+      "faces": 2432,
+      "weighted": true
+    },
+    {
+      "name": "08L | eyelid iris corneal pupil and nostril",
+      "triangles": 2856,
+      "vertices": 1436,
+      "faces": 1542,
+      "weighted": true
+    },
+    {
+      "name": "08R | eyelid iris corneal pupil and nostril",
+      "triangles": 2856,
+      "vertices": 1436,
+      "faces": 1542,
+      "weighted": true
+    }
+  ],
+  "pose_frame24_head_max_displacement_m": 0.011240602954932054,
+  "pose_frame24_tail_max_displacement_m": 0.011140422074193582,
+  "restored_frame1_max_displacement_m": 0.0,
+  "scope": "Detached held QA asset; synthetic optical pages only, no production bank."
+}

@@ -1,0 +1,60 @@
+Blender 4.3.2
+Read blend: "/tmp/elbio-spindle-wave03/ELBIO-T008-V02.blend"
+Fra:1 Mem:390.81M (Peak 390.81M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Spindle · grey woody stems and angular young shoots
+Fra:1 Mem:390.81M (Peak 390.81M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Review floor only
+Fra:1 Mem:390.81M (Peak 390.81M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Spindle · four-lobed capsules and orange arils
+Fra:1 Mem:453.89M (Peak 455.81M) | Time:00:00.18 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Spindle · actual serrated laminae
+Fra:1 Mem:707.34M (Peak 717.41M) | Time:00:01.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Spindle · raised pinnate veins
+Fra:1 Mem:972.23M (Peak 992.55M) | Time:00:02.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Spindle · petioles and fruit pedicels
+Fra:1 Mem:985.19M (Peak 1019.40M) | Time:00:03.41 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:983.64M (Peak 1019.40M) | Time:00:03.42 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:983.64M (Peak 1019.40M) | Time:00:03.42 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:983.64M (Peak 1019.40M) | Time:00:03.42 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:983.64M (Peak 1019.40M) | Time:00:03.42 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:983.80M (Peak 1019.40M) | Time:00:03.42 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:983.80M (Peak 1019.40M) | Time:00:03.42 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:983.80M (Peak 1019.40M) | Time:00:03.42 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:983.80M (Peak 1019.40M) | Time:00:03.42 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:983.80M (Peak 1019.40M) | Time:00:03.42 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:983.80M (Peak 1019.40M) | Time:00:03.42 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:983.80M (Peak 1019.40M) | Time:00:03.42 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:983.80M (Peak 1019.40M) | Time:00:03.42 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:983.80M (Peak 1019.40M) | Time:00:03.42 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:983.80M (Peak 1019.40M) | Time:00:03.42 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:1084.27M (Peak 1084.27M) | Time:00:04.32 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:04.84 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:04.84 | Mem:55.88M, Peak:55.88M | Scene, ViewLayer | Updating Geometry BVH Spindle · four-lobed capsules and orange arils 5/5 | Building BVH
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:04.84 | Mem:55.88M, Peak:55.88M | Scene, ViewLayer | Updating Geometry BVH Spindle · grey woody stems and angular young shoots 1/5 | Building BVH
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:04.84 | Mem:63.24M, Peak:63.24M | Scene, ViewLayer | Updating Geometry BVH Spindle · grey woody stems and angular young shoots 1/5 | Building BVH 0%
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:04.84 | Mem:63.24M, Peak:63.24M | Scene, ViewLayer | Updating Geometry BVH Spindle · grey woody stems and angular young shoots 1/5 | Building BVH
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:05.11 | Mem:110.79M, Peak:110.79M | Scene, ViewLayer | Updating Geometry BVH Spindle · grey woody stems and angular young shoots 1/5 | Building BVH 63%
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:05.36 | Mem:108.81M, Peak:116.17M | Scene, ViewLayer | Updating Geometry BVH Spindle · actual serrated laminae 2/5 | Building BVH
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:05.36 | Mem:224.32M, Peak:224.32M | Scene, ViewLayer | Updating Geometry BVH Spindle · actual serrated laminae 2/5 | Building BVH 0%
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:05.61 | Mem:240.32M, Peak:240.32M | Scene, ViewLayer | Updating Geometry BVH Spindle · actual serrated laminae 2/5 | Building BVH 20%
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:05.86 | Mem:262.32M, Peak:262.32M | Scene, ViewLayer | Updating Geometry BVH Spindle · actual serrated laminae 2/5 | Building BVH 49%
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:06.11 | Mem:284.32M, Peak:284.32M | Scene, ViewLayer | Updating Geometry BVH Spindle · actual serrated laminae 2/5 | Building BVH 77%
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:06.36 | Mem:304.32M, Peak:304.32M | Scene, ViewLayer | Updating Geometry BVH Spindle · actual serrated laminae 2/5 | Building BVH 4%
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:06.59 | Mem:278.00M, Peak:316.32M | Scene, ViewLayer | Updating Geometry BVH Spindle · raised pinnate veins 4/5 | Building BVH
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:06.61 | Mem:298.32M, Peak:316.32M | Scene, ViewLayer | Updating Geometry BVH Spindle · raised pinnate veins 4/5 | Building BVH 6%
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:06.87 | Mem:304.32M, Peak:316.32M | Scene, ViewLayer | Updating Geometry BVH Spindle · raised pinnate veins 4/5 | Building BVH 8%
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:07.12 | Mem:308.32M, Peak:316.32M | Scene, ViewLayer | Updating Geometry BVH Spindle · raised pinnate veins 4/5 | Building BVH 10%
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:07.41 | Mem:318.32M, Peak:318.32M | Scene, ViewLayer | Updating Geometry BVH Spindle · raised pinnate veins 4/5 | Building BVH 7%
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:07.67 | Mem:332.32M, Peak:332.32M | Scene, ViewLayer | Updating Geometry BVH Spindle · raised pinnate veins 4/5 | Building BVH 15%
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:07.68 | Mem:332.32M, Peak:332.32M | Scene, ViewLayer | Updating Geometry BVH Spindle · raised pinnate veins 4/5 | Building BVH 16%
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:07.93 | Mem:342.32M, Peak:342.32M | Scene, ViewLayer | Updating Geometry BVH Spindle · raised pinnate veins 4/5 | Building BVH 32%
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:08.18 | Mem:378.32M, Peak:378.32M | Scene, ViewLayer | Updating Geometry BVH Spindle · raised pinnate veins 4/5 | Building BVH 26%
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:08.43 | Mem:404.32M, Peak:404.32M | Scene, ViewLayer | Updating Geometry BVH Spindle · raised pinnate veins 4/5 | Building BVH 96%
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:08.48 | Mem:388.00M, Peak:408.32M | Scene, ViewLayer | Updating Geometry BVH Spindle · petioles and fruit pedicels 3/5 | Building BVH
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:08.68 | Mem:415.41M, Peak:415.41M | Scene, ViewLayer | Updating Geometry BVH Spindle · petioles and fruit pedicels 3/5 | Building BVH 36%
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:08.93 | Mem:445.41M, Peak:445.41M | Scene, ViewLayer | Updating Geometry BVH Spindle · petioles and fruit pedicels 3/5 | Building BVH 38%
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:09.18 | Mem:467.41M, Peak:467.41M | Scene, ViewLayer | Updating Geometry BVH Spindle · petioles and fruit pedicels 3/5 | Building BVH 47%
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:09.43 | Mem:489.41M, Peak:489.41M | Scene, ViewLayer | Updating Geometry BVH Spindle · petioles and fruit pedicels 3/5 | Building BVH 97%
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:09.68 | Mem:504.00M, Peak:504.00M | Scene, ViewLayer | Updating Geometry BVH Spindle · petioles and fruit pedicels 3/5 | Building BVH 65%
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:09.94 | Mem:542.00M, Peak:542.00M | Scene, ViewLayer | Updating Geometry BVH Spindle · petioles and fruit pedicels 3/5 | Building BVH 81%
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:10.20 | Mem:572.00M, Peak:572.00M | Scene, ViewLayer | Updating Geometry BVH Spindle · petioles and fruit pedicels 3/5 | Building BVH 93%
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:10.48 | Mem:582.00M, Peak:582.00M | Scene, ViewLayer | Updating Geometry BVH Spindle · petioles and fruit pedicels 3/5 | Building BVH 97%
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:11.02 | Mem:474.49M, Peak:590.00M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:11.02 | Mem:474.49M, Peak:590.00M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:11.02 | Mem:474.49M, Peak:590.00M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:11.02 | Mem:474.49M, Peak:590.00M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:1140.07M (Peak 1140.07M) | Time:00:11.02 | Mem:474.49M, Peak:590.00M | Scene, ViewLayer | Updating Mesh | Computing normals

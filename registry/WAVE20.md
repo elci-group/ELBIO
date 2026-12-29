@@ -1,0 +1,2 @@
+# ELBIO Wave20
+36 physical candidates/964 planned/0 production qualified. One new T016-V01 meadow foxtail. 344160T, 12357 closed consistent components, 7 TexMat roles; matched native 720p samples 14259/161880, changed 3075/40173 RGB, depth and repeat exact; isolated optics only HOLD visual quality, LOD, lifecycle, site placement, live. Master [private delivery reference omitted]; proof [private delivery reference omitted] SHA 02a6e80692ea98a6cf6c73244775d4e775064a96413c7e578726634c69bade6f; review [private delivery reference omitted]. 999 rows unchanged.

@@ -1,0 +1,57 @@
+Blender 4.3.2
+Read blend: "/tmp/elbio-spindle-wave03/ELBIO-T008-V01.blend"
+Fra:1 Mem:29.24M (Peak 29.24M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Spindle · grey woody stems and angular young shoots
+Fra:1 Mem:30.07M (Peak 30.07M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Review floor only
+Fra:1 Mem:30.07M (Peak 30.07M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Spindle · raised pinnate veins
+Fra:1 Mem:34.24M (Peak 34.24M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Spindle · actual serrated laminae
+Fra:1 Mem:45.83M (Peak 46.82M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Spindle · petioles and fruit pedicels
+Fra:1 Mem:53.65M (Peak 55.44M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:52.14M (Peak 55.44M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:52.14M (Peak 55.44M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:52.14M (Peak 55.44M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:52.14M (Peak 55.44M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:52.30M (Peak 55.44M) | Time:00:00.06 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:52.30M (Peak 55.44M) | Time:00:00.06 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:52.30M (Peak 55.44M) | Time:00:00.06 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:52.30M (Peak 55.44M) | Time:00:00.06 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:52.30M (Peak 55.44M) | Time:00:00.06 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:52.30M (Peak 55.44M) | Time:00:00.06 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:52.30M (Peak 55.44M) | Time:00:00.06 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:52.30M (Peak 55.44M) | Time:00:00.06 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:52.30M (Peak 55.44M) | Time:00:00.06 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:52.30M (Peak 55.44M) | Time:00:00.06 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:56.31M (Peak 56.31M) | Time:00:00.07 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:58.68M (Peak 58.68M) | Time:00:00.07 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:58.68M (Peak 58.68M) | Time:00:00.08 | Mem:2.45M, Peak:2.45M | Scene, ViewLayer | Updating Geometry BVH Spindle · raised pinnate veins 4/4 | Building BVH
+Fra:1 Mem:58.68M (Peak 58.68M) | Time:00:00.08 | Mem:3.44M, Peak:3.44M | Scene, ViewLayer | Updating Geometry BVH Spindle · grey woody stems and angular young shoots 1/4 | Building BVH
+Fra:1 Mem:58.68M (Peak 58.68M) | Time:00:00.08 | Mem:4.02M, Peak:4.02M | Scene, ViewLayer | Updating Geometry BVH Spindle · grey woody stems and angular young shoots 1/4 | Building BVH 0%
+Fra:1 Mem:58.68M (Peak 58.68M) | Time:00:00.10 | Mem:5.42M, Peak:5.59M | Scene, ViewLayer | Updating Geometry BVH Spindle · actual serrated laminae 2/4 | Building BVH
+Fra:1 Mem:58.68M (Peak 58.68M) | Time:00:00.13 | Mem:11.39M, Peak:12.38M | Scene, ViewLayer | Updating Geometry BVH Spindle · petioles and fruit pedicels 3/4 | Building BVH
+Fra:1 Mem:58.68M (Peak 58.68M) | Time:00:00.33 | Mem:20.00M, Peak:20.00M | Scene, ViewLayer | Updating Geometry BVH Spindle · petioles and fruit pedicels 3/4 | Building BVH 56%
+Fra:1 Mem:58.68M (Peak 58.68M) | Time:00:00.40 | Mem:19.66M, Peak:25.28M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:58.68M (Peak 58.68M) | Time:00:00.40 | Mem:19.66M, Peak:25.28M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:58.68M (Peak 58.68M) | Time:00:00.41 | Mem:19.66M, Peak:25.28M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:58.68M (Peak 58.68M) | Time:00:00.41 | Mem:19.66M, Peak:25.28M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:70.00M (Peak 70.00M) | Time:00:00.64 | Mem:19.66M, Peak:25.28M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:70.00M (Peak 70.00M) | Time:00:00.64 | Mem:30.99M, Peak:30.99M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:70.00M (Peak 70.00M) | Time:00:00.64 | Mem:30.99M, Peak:30.99M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:70.00M (Peak 70.00M) | Time:00:00.64 | Mem:30.99M, Peak:30.99M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:70.00M (Peak 70.00M) | Time:00:00.64 | Mem:30.99M, Peak:30.99M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:70.00M (Peak 70.00M) | Time:00:00.64 | Mem:30.99M, Peak:30.99M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:70.00M (Peak 70.00M) | Time:00:00.64 | Mem:31.07M, Peak:31.07M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:70.00M (Peak 70.00M) | Time:00:00.64 | Mem:31.07M, Peak:31.07M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:70.00M (Peak 70.00M) | Time:00:00.65 | Mem:31.07M, Peak:31.07M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:70.00M (Peak 70.00M) | Time:00:00.65 | Mem:31.07M, Peak:31.07M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:70.01M (Peak 70.01M) | Time:00:00.65 | Mem:30.99M, Peak:31.07M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:70.01M (Peak 70.01M) | Time:00:00.65 | Mem:31.07M, Peak:31.07M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:70.01M (Peak 70.01M) | Time:00:00.65 | Mem:31.07M, Peak:31.07M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:70.01M (Peak 70.01M) | Time:00:00.65 | Mem:31.07M, Peak:31.07M | Scene, ViewLayer | Sample 0/32
+Fra:1 Mem:93.10M (Peak 93.10M) | Time:00:02.63 | Remaining:01:01.41 | Mem:54.16M, Peak:54.16M | Scene, ViewLayer | Sample 1/32
+Fra:1 Mem:93.10M (Peak 93.10M) | Time:00:38.15 | Remaining:00:33.08 | Mem:54.16M, Peak:54.16M | Scene, ViewLayer | Sample 17/32
+Fra:1 Mem:103.36M (Peak 123.88M) | Time:01:04.45 | Mem:54.16M, Peak:54.16M | Scene, ViewLayer | Sample 32/32
+Fra:1 Mem:103.36M (Peak 123.88M) | Time:01:04.45 | Mem:54.16M, Peak:54.16M | Scene, ViewLayer | Finished
+Saved: '/tmp/elbio-spindle-wave03/juvenile-whole.jpg'
+Time: 01:04.86 (Saving: 00:00.41)
+
+
+Blender quit

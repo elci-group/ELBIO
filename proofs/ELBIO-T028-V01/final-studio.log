@@ -1,0 +1,104 @@
+Blender 4.3.2
+Read blend: "/tmp/elbio-wave17/ELBIO-T028-V01.blend"
+Fra:1 Mem:14.77M (Peak 14.77M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rhizome and 28 adventitious roots
+Fra:1 Mem:14.78M (Peak 14.78M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoot 3 | branched leaves, sheaths and fruit
+Fra:1 Mem:15.80M (Peak 15.80M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoot 1 | branched leaves, sheaths and fruit
+Fra:1 Mem:17.91M (Peak 18.33M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoot 2 | branched leaves, sheaths and fruit
+Fra:1 Mem:20.44M (Peak 20.87M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:19.67M (Peak 20.87M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:19.68M (Peak 20.87M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:19.68M (Peak 20.87M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:19.68M (Peak 20.87M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:19.79M (Peak 20.87M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:19.79M (Peak 20.87M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:19.79M (Peak 20.87M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:19.79M (Peak 20.87M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:19.79M (Peak 20.87M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:19.79M (Peak 20.87M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:19.79M (Peak 20.87M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:19.79M (Peak 20.87M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:19.79M (Peak 20.87M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:19.79M (Peak 20.87M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:20.66M (Peak 20.87M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:22.29M (Peak 22.29M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:22.29M (Peak 22.29M) | Time:00:00.01 | Mem:1.67M, Peak:1.67M | Scene, ViewLayer | Updating Geometry BVH Shoot 3 | branched leaves, sheaths and fruit 4/4 | Building BVH
+Fra:1 Mem:22.29M (Peak 22.29M) | Time:00:00.01 | Mem:1.67M, Peak:1.67M | Scene, ViewLayer | Updating Geometry BVH Rhizome and 28 adventitious roots 1/4 | Building BVH
+Fra:1 Mem:22.29M (Peak 22.29M) | Time:00:00.01 | Mem:2.27M, Peak:2.27M | Scene, ViewLayer | Updating Geometry BVH Rhizome and 28 adventitious roots 1/4 | Building BVH 0%
+Fra:1 Mem:22.29M (Peak 22.29M) | Time:00:00.01 | Mem:2.31M, Peak:2.35M | Scene, ViewLayer | Updating Geometry BVH Shoot 1 | branched leaves, sheaths and fruit 2/4 | Building BVH
+Fra:1 Mem:22.29M (Peak 22.29M) | Time:00:00.02 | Mem:3.94M, Peak:4.43M | Scene, ViewLayer | Updating Geometry BVH Shoot 2 | branched leaves, sheaths and fruit 3/4 | Building BVH
+Fra:1 Mem:22.29M (Peak 22.29M) | Time:00:00.03 | Mem:5.13M, Peak:5.91M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:22.29M (Peak 22.29M) | Time:00:00.03 | Mem:5.13M, Peak:5.91M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:22.29M (Peak 22.29M) | Time:00:00.03 | Mem:5.13M, Peak:5.91M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:22.29M (Peak 22.29M) | Time:00:00.03 | Mem:5.13M, Peak:5.91M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:24.26M (Peak 24.26M) | Time:00:00.03 | Mem:5.13M, Peak:5.91M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:24.26M (Peak 24.26M) | Time:00:00.03 | Mem:7.10M, Peak:7.10M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:24.26M (Peak 24.26M) | Time:00:00.03 | Mem:7.10M, Peak:7.10M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:24.26M (Peak 24.26M) | Time:00:00.03 | Mem:7.10M, Peak:7.10M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:24.26M (Peak 24.26M) | Time:00:00.03 | Mem:7.10M, Peak:7.10M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:24.26M (Peak 24.26M) | Time:00:00.03 | Mem:7.10M, Peak:7.10M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:24.26M (Peak 24.26M) | Time:00:00.03 | Mem:7.18M, Peak:7.18M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:24.26M (Peak 24.26M) | Time:00:00.03 | Mem:7.18M, Peak:7.18M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:24.26M (Peak 24.26M) | Time:00:00.03 | Mem:7.18M, Peak:7.18M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:24.26M (Peak 24.26M) | Time:00:00.03 | Mem:7.18M, Peak:7.18M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:24.27M (Peak 24.27M) | Time:00:00.04 | Mem:7.10M, Peak:7.18M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:24.27M (Peak 24.27M) | Time:00:00.04 | Mem:7.19M, Peak:7.19M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:24.27M (Peak 24.27M) | Time:00:00.04 | Mem:7.19M, Peak:7.19M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:24.27M (Peak 24.27M) | Time:00:00.04 | Mem:7.19M, Peak:7.19M | Scene, ViewLayer | Sample 0/16
+Fra:1 Mem:55.18M (Peak 55.18M) | Time:00:00.44 | Remaining:00:06.11 | Mem:38.09M, Peak:38.09M | Scene, ViewLayer | Sample 1/16
+Fra:1 Mem:68.91M (Peak 96.38M) | Time:00:03.38 | Mem:38.09M, Peak:38.09M | Scene, ViewLayer | Sample 16/16
+Fra:1 Mem:68.91M (Peak 96.38M) | Time:00:03.38 | Mem:38.09M, Peak:38.09M | Scene, ViewLayer | Finished
+Saved: '/tmp/elbio-wave17/blender-whole.jpg'
+Time: 00:03.66 (Saving: 00:00.27)
+
+Fra:1 Mem:16.92M (Peak 16.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rhizome and 28 adventitious roots
+Fra:1 Mem:16.94M (Peak 16.94M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoot 3 | branched leaves, sheaths and fruit
+Fra:1 Mem:18.29M (Peak 18.29M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoot 1 | branched leaves, sheaths and fruit
+Fra:1 Mem:18.58M (Peak 18.58M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoot 2 | branched leaves, sheaths and fruit
+Fra:1 Mem:20.47M (Peak 20.88M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:19.69M (Peak 20.88M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:19.69M (Peak 20.88M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:19.69M (Peak 20.88M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:19.69M (Peak 20.88M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:19.81M (Peak 20.88M) | Time:00:00.02 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:19.81M (Peak 20.88M) | Time:00:00.02 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:19.81M (Peak 20.88M) | Time:00:00.02 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:19.81M (Peak 20.88M) | Time:00:00.02 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:19.81M (Peak 20.88M) | Time:00:00.02 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:19.81M (Peak 20.88M) | Time:00:00.02 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:19.81M (Peak 20.88M) | Time:00:00.02 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:19.81M (Peak 20.88M) | Time:00:00.02 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:19.81M (Peak 20.88M) | Time:00:00.02 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:19.81M (Peak 20.88M) | Time:00:00.02 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:20.68M (Peak 20.88M) | Time:00:00.02 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:22.31M (Peak 22.31M) | Time:00:00.02 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:22.31M (Peak 22.31M) | Time:00:00.02 | Mem:1.67M, Peak:1.67M | Scene, ViewLayer | Updating Geometry BVH Shoot 3 | branched leaves, sheaths and fruit 4/4 | Building BVH
+Fra:1 Mem:22.31M (Peak 22.31M) | Time:00:00.02 | Mem:1.67M, Peak:1.67M | Scene, ViewLayer | Updating Geometry BVH Rhizome and 28 adventitious roots 1/4 | Building BVH
+Fra:1 Mem:22.31M (Peak 22.31M) | Time:00:00.02 | Mem:2.27M, Peak:2.27M | Scene, ViewLayer | Updating Geometry BVH Rhizome and 28 adventitious roots 1/4 | Building BVH 0%
+Fra:1 Mem:22.31M (Peak 22.31M) | Time:00:00.02 | Mem:2.31M, Peak:2.35M | Scene, ViewLayer | Updating Geometry BVH Shoot 1 | branched leaves, sheaths and fruit 2/4 | Building BVH
+Fra:1 Mem:22.31M (Peak 22.31M) | Time:00:00.03 | Mem:4.46M, Peak:5.03M | Scene, ViewLayer | Updating Geometry BVH Shoot 2 | branched leaves, sheaths and fruit 3/4 | Building BVH
+Fra:1 Mem:22.31M (Peak 22.31M) | Time:00:00.03 | Mem:5.13M, Peak:5.71M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:22.31M (Peak 22.31M) | Time:00:00.03 | Mem:5.13M, Peak:5.71M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:22.31M (Peak 22.31M) | Time:00:00.03 | Mem:5.13M, Peak:5.71M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:22.31M (Peak 22.31M) | Time:00:00.03 | Mem:5.13M, Peak:5.71M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:24.28M (Peak 24.28M) | Time:00:00.03 | Mem:5.13M, Peak:5.71M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:24.28M (Peak 24.28M) | Time:00:00.03 | Mem:7.10M, Peak:7.10M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:24.28M (Peak 24.28M) | Time:00:00.03 | Mem:7.10M, Peak:7.10M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:24.28M (Peak 24.28M) | Time:00:00.03 | Mem:7.10M, Peak:7.10M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:24.28M (Peak 24.28M) | Time:00:00.03 | Mem:7.10M, Peak:7.10M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:24.28M (Peak 24.28M) | Time:00:00.03 | Mem:7.10M, Peak:7.10M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:24.28M (Peak 24.28M) | Time:00:00.03 | Mem:7.18M, Peak:7.18M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:24.28M (Peak 24.28M) | Time:00:00.03 | Mem:7.18M, Peak:7.18M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:24.28M (Peak 24.28M) | Time:00:00.03 | Mem:7.18M, Peak:7.18M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:24.28M (Peak 24.28M) | Time:00:00.03 | Mem:7.18M, Peak:7.18M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:24.29M (Peak 24.29M) | Time:00:00.03 | Mem:7.10M, Peak:7.18M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:24.29M (Peak 24.29M) | Time:00:00.03 | Mem:7.19M, Peak:7.19M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:24.29M (Peak 24.29M) | Time:00:00.03 | Mem:7.19M, Peak:7.19M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:24.29M (Peak 24.29M) | Time:00:00.03 | Mem:7.19M, Peak:7.19M | Scene, ViewLayer | Sample 0/16
+Fra:1 Mem:49.01M (Peak 49.01M) | Time:00:00.27 | Remaining:00:03.53 | Mem:31.91M, Peak:31.91M | Scene, ViewLayer | Sample 1/16
+Fra:1 Mem:60.00M (Peak 81.98M) | Time:00:02.94 | Mem:31.91M, Peak:31.91M | Scene, ViewLayer | Sample 16/16
+Fra:1 Mem:60.00M (Peak 81.98M) | Time:00:02.94 | Mem:31.91M, Peak:31.91M | Scene, ViewLayer | Finished
+Saved: '/tmp/elbio-wave17/blender-macro.jpg'
+Time: 00:03.00 (Saving: 00:00.05)
+
+
+Blender quit

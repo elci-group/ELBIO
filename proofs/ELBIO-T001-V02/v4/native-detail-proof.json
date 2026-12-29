@@ -1,0 +1,40 @@
+{
+  "actual_depsgraph_transforms_per_part": {
+    "P. nigra leaf blade \u2022 metric scale parameter": 19,
+    "Poplar flattened petiole \u2022 normalized geometry": 19
+  },
+  "selected_branch": 467,
+  "selected_shoot_groups": [
+    3,
+    63
+  ],
+  "selected_canonical_leaf_ids": [
+    194665128329247,
+    194665128329248,
+    194665128329249,
+    194665128329250,
+    194665128329251,
+    194665128329252,
+    194665128329253,
+    194665128329254,
+    194665128329255,
+    194665128329256,
+    194665128329847,
+    194665128329848,
+    194665128329849,
+    194665128329850,
+    194665128329851,
+    194665128329852,
+    194665128329853,
+    194665128329854,
+    194665128329855
+  ],
+  "native_records": 3536,
+  "wood_records": 40,
+  "model_center_m": [
+    1.5936180353164673,
+    3.0101842880249023,
+    24.32103729248047
+  ],
+  "native_scope": "actual narrow subset using original generic park pages and physical metric projection; not species optical calibration or whole tree native runtime"
+}

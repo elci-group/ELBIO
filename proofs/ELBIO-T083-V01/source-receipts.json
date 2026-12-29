@@ -1,0 +1,22 @@
+{
+ "slot":"ELBIO-T083-V01",
+ "source":"ETAIN insect models, Utrecht University Yoda, DOI10.24416/UU01-VAOS2I",
+ "source_landing":"https://public.yoda.uu.nl/dgk/UU01/VAOS2I.html",
+ "license":"CC BY4.0 https://creativecommons.org/licenses/by/4.0/",
+ "model_processed_by":"Felipe Ribas, Ghent University",
+ "classified_by":"Ellen Danneels, Ghent University, October 2022",
+ "preparation":"adult 70% ethanol according to model-specific source text; different CT table entries E1/E2 80% and no confirmed identity link",
+ "sex_caste":"unknown in model-specific source text; not claimed",
+ "raw_archived_file":"Apis_mellifera.stl, homogeneous CT-derived external model, not unsimplified 1.48GiB raw mesh",
+ "raw_stl_sha256":"9a1ce371dacf42a1edb49915a8ad1b8948232de14be6174897383961b03fa059",
+ "raw_file_bytes":51091784,
+ "raw_binary_triangles":1021834,
+ "actual_independent_references":[
+  {"source":"https://commons.wikimedia.org/wiki/File:AD2009Aug08_Apis_mellifera_02.jpg","author":"Bernie Kohl","license":"public domain","sha256":"17ac36e904bb35999097fcf1ec99f21ff558c1488f6d219700e0b08c9cae1018","use":"live worker eye/leg/thorax hair palette; separate subspecies A. mellifera carnica not assumed for donor"},
+  {"source":"https://commons.wikimedia.org/wiki/File:Apis_mellifera_F_(13632828544).jpg","author":"maxson.erin","license":"CC BY 2.0","sha256":"c389de5b37be933b87ce4f40e4ffc68eb70827df088afaaad6c8f0a718aeaec6","use":"actual female specimen0039 dorsal median abdomen pigment band profile, different specimen"},
+  {"source":"https://commons.wikimedia.org/wiki/File:20230430_Apis_mellifera_02.jpg","author":"Flocci Nivis","license":"CC BY4.0","sha256":"2ceaeb4f255893228e3b6b3a0f0fdcae9c192ec07877b27528dcf110d9bcacd0","use":"live remote dorsal/lateral coloration reference only, no direct texture"}
+ ],
+ "local_occurrence":["https://www.wildlondon.org.uk/blog/londons-springtime-bees","https://commons.wikimedia.org/wiki/File:Apis_mellifera-20140819-1.jpg","https://www.hackney.gov.uk/libraries-parks-and-leisure/biodiversity-and-nature-conservation"],
+ "metric_scope":"STL numerical units unlabeled. CT source XML VoxelSize=.01999999698 and file info=.01999, consistent with likely millimeter-scale engineering data; nominal raw unit 1mm retained, exact physical body scale not established.",
+ "legal_scope":"Actual public dataset manifest download path and permitted anonymous access only. No authorization bypass. Derivative source geometry and art under CC BY4.0, prior source bank unchanged."
+}

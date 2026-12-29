@@ -1,0 +1,13 @@
+{
+  "checks": 2968,
+  "scope": "nominal authored organ dimensions from WFO/FNA, not independent specimen measurements",
+  "leaf_length_range_m": [
+    0.055,
+    0.13257718059475646
+  ],
+  "leaf_width_range_m": [
+    0.025,
+    0.06
+  ],
+  "source": "WFO Urtica dioica"
+}

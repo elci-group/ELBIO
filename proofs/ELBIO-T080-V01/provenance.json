@@ -1,0 +1,33 @@
+{
+  "scientific_name": "Cyprinus carpio",
+  "common_name": "Common carp",
+  "register_slot": "ELBIO-T080-V01",
+  "specimen_id": "QUYK-11928",
+  "specimen_record": "https://ffish.asia/s/56111",
+  "photogrammetry_record": "https://ffish.asia/f/84967",
+  "capture_context": "2022-05; male recorded; Japan source specimen, not East London observation",
+  "author": "ffish.asia / floraZia.com (https://sketchfab.com/ffishAsia-and-floraZia)",
+  "primary_method_paper": "https://doi.org/10.3897/rio.8.e86985",
+  "original_profile": "https://sketchfab.com/3d-models/common-carp-cyprinus-carpio-e46b8aa109a14be99876fc8805c6d51b",
+  "primary_public_metadata_endpoint": "https://api.sketchfab.com/v3/models/e46b8aa109a14be99876fc8805c6d51b",
+  "current_original_license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/7c23a1ba438d4306920229c12afcb5f9",
+    "label": "CC0 Public Domain",
+    "fullName": "CC0 Public Domain",
+    "requirements": "Credit is not mandatory. Commercial use is allowed.",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "slug": "cc0"
+  },
+  "archived_GLTF_license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+  "archived_distribution_metadata_license": "by",
+  "independent_archived_dataset": "https://huggingface.co/datasets/allenai/objaverse",
+  "official_API_documentation": "https://objaverse.allenai.org/docs/objaverse-1.0/",
+  "archive_asset_url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-041/e46b8aa109a14be99876fc8805c6d51b.glb",
+  "archived_raw_bytes": 63192708,
+  "archived_raw_sha256": "3a343c3c1107a09084810988ddeb15f435af57e2011beb91a2bba750bc33b4c8",
+  "current_author_download_endpoint_http_401": "Original provider asks authentication; no bypass or viewer asset extraction. AI2 published independent CC-licensed dataset fetched by documented UID index.",
+  "actual_photo_file_reference": "Original specimen photo listed but direct HTTP403; not claimed inspected. Actual public authored preview thumbnail and original downloaded raw GLB rendered and inspected.",
+  "scale": "Uniform factor derived by assuming recorded color-checker cube is nominal 10 mm as described by Kano for this capture method; not independently checked specimen standard or total length.",
+  "model_sha256": "5fb5eb2c8d404996e3011e7c7c456b3d911d6ca564c865490b3d803053b903d2",
+  "retrieved_utc": "2026-12-26"
+}

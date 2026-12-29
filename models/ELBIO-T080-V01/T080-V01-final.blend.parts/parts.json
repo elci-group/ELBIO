@@ -1,0 +1,17 @@
+{
+  "output": "models/ELBIO-T080-V01/T080-V01-final.blend",
+  "size": 17331564,
+  "sha256": "5fb5eb2c8d404996e3011e7c7c456b3d911d6ca564c865490b3d803053b903d2",
+  "parts": [
+    {
+      "path": "models/ELBIO-T080-V01/T080-V01-final.blend.parts/part-000.bin",
+      "size": 10000000,
+      "sha256": "b0c9e82a77ee5dbd1e4569e870dfbd0708ace443a09864b1e68a0c2906caa726"
+    },
+    {
+      "path": "models/ELBIO-T080-V01/T080-V01-final.blend.parts/part-001.bin",
+      "size": 7331564,
+      "sha256": "2359151a8b28d2d7926caec0e9ee1fadc561921430d7daaea55a1deaabecc65c"
+    }
+  ]
+}

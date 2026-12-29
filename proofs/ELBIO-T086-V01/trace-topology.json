@@ -1,0 +1,26 @@
+{
+  "fore.L": {
+    "trace_graph_nodes": 1012,
+    "trace_connected_components": 21,
+    "largest_connected_node_fraction": 0.9456521739130435,
+    "number_degree_3_plus": 613
+  },
+  "fore.R": {
+    "trace_graph_nodes": 1161,
+    "trace_connected_components": 44,
+    "largest_connected_node_fraction": 0.8776916451335056,
+    "number_degree_3_plus": 619
+  },
+  "hind.L": {
+    "trace_graph_nodes": 1381,
+    "trace_connected_components": 42,
+    "largest_connected_node_fraction": 0.9232440260680667,
+    "number_degree_3_plus": 777
+  },
+  "hind.R": {
+    "trace_graph_nodes": 1490,
+    "trace_connected_components": 89,
+    "largest_connected_node_fraction": 0.825503355704698,
+    "number_degree_3_plus": 777
+  }
+}

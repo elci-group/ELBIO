@@ -1,0 +1,56 @@
+{
+  "isolated_bank_sha256": "158436ad131d3c63667f419d5329072873c1620c2c91d6f6c545b3fea70d6a1b",
+  "source_bank_sha256": "b17afa2c9147be3d3ef56c4937c7df39a036374683afdfcfaa98f758bb484056",
+  "pages": {
+    "77": {
+      "name": "honeybee head/thorax cuticle",
+      "sha256": "5a3a0bffca8366651b79a60fd9440cf64e39223a97fdbe71e38c289bf254cb4d",
+      "roughness_proxy": 0.52,
+      "normal_amplitude_proxy": 0.015,
+      "ao_proxy": 0.99
+    },
+    "78": {
+      "name": "honeybee segmental abdomen cuticle",
+      "sha256": "c7545d6a31bcfa6595122c660b93d6e9d4bbfc8cfabd8145c9dbf7e765eca0c4",
+      "roughness_proxy": 0.47,
+      "normal_amplitude_proxy": 0.021,
+      "ao_proxy": 0.99
+    },
+    "79": {
+      "name": "honeybee compound-eye lens visual proxy",
+      "sha256": "20fd69b447e9b89d9d5766727410c6e2c845cabe9caa3f6c153d2a581ef9f3dd",
+      "roughness_proxy": 0.19,
+      "normal_amplitude_proxy": 0.013,
+      "ao_proxy": 1.0
+    },
+    "80": {
+      "name": "honeybee articulated appendage cuticle",
+      "sha256": "6abb589bddf8f5a03a1ff2fabb68360f925488ad897b0c07a22ec3b3d9f57712",
+      "roughness_proxy": 0.45,
+      "normal_amplitude_proxy": 0.026,
+      "ao_proxy": 0.99
+    },
+    "81": {
+      "name": "honeybee wing membrane proxy/opaque native control only",
+      "sha256": "18e2abd6fc848c775bfefd969a20e4c8654d14f46cf88e494182fa6e86b0659e",
+      "roughness_proxy": 0.21,
+      "normal_amplitude_proxy": 0.007,
+      "ao_proxy": 1.0
+    },
+    "82": {
+      "name": "honeybee rooted setae proxy",
+      "sha256": "8f5ab6f3bbe823a2c56f20cb4c7f29d51e8b06870bc77fa5c06a1f2a5766843b",
+      "roughness_proxy": 0.7,
+      "normal_amplitude_proxy": 0.027,
+      "ao_proxy": 0.97
+    },
+    "83": {
+      "name": "honeybee antennal cuticle",
+      "sha256": "6ea914cce42a16d0bd878fc0e6c21a33d98fb69964970e70140d28c6c71f13b9",
+      "roughness_proxy": 0.49,
+      "normal_amplitude_proxy": 0.015,
+      "ao_proxy": 0.99
+    }
+  },
+  "scope": "Authored visual hypotheses only, no physical optical metrology, transparent wing material in Blender omitted from native opaque proof; isolated bank never replaces existing"
+}

@@ -1,0 +1,6 @@
+{'exact_collections': ['EL-HERB-001-juvenile | Caltha palustris', 'EL-HERB-001-fruit_seed | Caltha palustris', 'EL-HERB-002-juvenile | Lotus corniculatus', 'EL-HERB-002-fruit_seed | Lotus corniculatus', 'EL-HERB-003-juvenile | Centaurea nigra', 'EL-HERB-003-fruit_seed | Centaurea nigra'], 'exact_mesh_objects': 19, 'changed_collections': ['EL-HERB-001-flowering | Caltha palustris', 'EL-HERB-002-flowering | Lotus corniculatus', 'EL-HERB-003-flowering | Centaurea nigra'], 'sha256_baseline': 'b5bc4dabe4abbd29a34953e0f4f1cb1d1a58fc64155a195c7390d96545533d58', 'sha256_candidate': '4e155d16b2180cc04da5d3135563ebdeb91c8ff63defd7f49c90803ea9511846', 'checked': 'coords, topology, face material indices, smoothing, metric UV, organ roles, IDs, material node socket values, packed optical pixels', 'prior_geometry_exact': True, 'all_native': 768632}
+Blender 4.3.2
+Read blend: "/tmp/ecoflora-wave02/East-London-Herbaceous-003x3.blend"
+Read blend: "/tmp/ecoflora-wave02/East-London-Herbaceous-003x3-V2.blend"
+
+Blender quit

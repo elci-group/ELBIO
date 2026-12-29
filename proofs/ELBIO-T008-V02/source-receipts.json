@@ -1,0 +1,17 @@
+{
+ "taxon":"Euonymus europaeus L. cultivar Red Cascade, ELBIO-T008",
+ "local_evidence":{"source":"https://news.hackney.gov.uk/news/residents-asked-to-help-water-new-street-trees-as-borough-hits-2-500-mark","date":"2021-06-17","evidence":"Hackney Council explicitly lists cultivar Red Cascade amongst trees/shrubs planted in Crossway; no exact specimen geometry or placement."},
+ "anatomy":[
+ {"source":"https://forest.jrc.ec.europa.eu/media/atlas/Euonymus_europaeus.pdf#page=1","authority":"European Commission Joint Research Centre, Popescu/Caudullo/de Rigo","evidence":"2–6m deciduous multi-branched shrub/small tree; smooth grey older bark; green angular twigs; opposite simple slender ovate-elliptical blades 3–10cm by 2–3.5cm, fine serration, petiole 5–10mm, 1–1.5cm four-lobed pink capsule, four valves and red-orange aril."},
+ {"source":"https://vicflora.rbg.vic.gov.au/flora/taxon/95bc90a1-c787-419e-9a36-553121fc1e0f","authority":"Royal Botanic Gardens Victoria","evidence":"Four-lobed capsule 7–10mm long and 10–15mm wide, aril-covered seeds 7–9mm long; simple opposite glabrous blades."},
+ {"source":"https://www.rhs.org.uk/plants/99750/euonymus-europaeus-red-cascade/details","authority":"Royal Horticultural Society","evidence":"Cultivar spreading to 3m; oval leaves, red autumn pigment, numerous pink four-lobed fruits with orange exposed seeds."},
+ {"source":"https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/spindle","authority":"Woodland Trust","evidence":"Grey-green bark becoming darker with age, cork markings, characteristic capsule and seed morphology."}
+ ],
+ "visual_references":[
+ {"source":"https://commons.wikimedia.org/wiki/File:Spindle-tree_berries_and_leaves_-_geograph.org.uk_-_1003843.jpg","actual_image":"https://upload.wikimedia.org/wikipedia/commons/2/24/Spindle-tree_berries_and_leaves_-_geograph.org.uk_-_1003843.jpg","author":"Derek Harper","date":"2008-10-09","license":"https://creativecommons.org/licenses/by-sa/2.0/","inspection":"Actual image viewed: autumn reddish serrated ovate leaves with visible pinnate venation; numerous pink four-lobed fruit, some opening to orange arils. Not measured local cultivar."},
+ {"source":"https://commons.wikimedia.org/wiki/File:SpindelstrauchFrucht.jpg","actual_image":"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/SpindelstrauchFrucht.jpg/500px-SpindelstrauchFrucht.jpg","author":"Túrelio","date":"2007-09-28","license":"https://creativecommons.org/licenses/by-sa/3.0/de/","inspection":"Actual image viewed: leafy woody shrub with numerous pink fruit clusters and natural branch gaps; no exact specimen dimensions."}
+ ],
+ "source_pixels_redistributed":false,
+ "geometry_license":"Original authored procedural/modeled geometry informed by botanical facts, no copied source texture or photo; no source image packaged.",
+ "scope":"Anatomical candidate stages not measured specimen, no calibrated spectral/physical TexMat or location verification."
+}

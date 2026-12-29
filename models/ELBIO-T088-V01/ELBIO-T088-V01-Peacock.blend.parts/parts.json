@@ -1,0 +1,17 @@
+{
+  "output": "models/ELBIO-T088-V01/ELBIO-T088-V01-Peacock.blend",
+  "size": 10638476,
+  "sha256": "5e37ca5e137b709a6c4ff0e669a285539e72bc90118b3a363907aefde053ed91",
+  "parts": [
+    {
+      "path": "models/ELBIO-T088-V01/ELBIO-T088-V01-Peacock.blend.parts/part-000.bin",
+      "size": 10000000,
+      "sha256": "9fa4bd080d12179e188d06a7956820212f96532014d0bb31d85e1c583c5f5e60"
+    },
+    {
+      "path": "models/ELBIO-T088-V01/ELBIO-T088-V01-Peacock.blend.parts/part-001.bin",
+      "size": 638476,
+      "sha256": "40ee1c57df288e832cc67b76c601f58384da5b9ea77ee81782f0e770c2f010ce"
+    }
+  ]
+}

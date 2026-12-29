@@ -1,0 +1,56 @@
+{
+  "isolated_bank_sha256": "190fbd3fdffbc88576a132078f7a82d3ceb52b8fccce997429d5b2e32297c2fe",
+  "source_bank_sha256": "b17afa2c9147be3d3ef56c4937c7df39a036374683afdfcfaa98f758bb484056",
+  "pages": {
+    "77": {
+      "name": "tortoiseshell dorsal overlapping scales",
+      "roughness_proxy": 0.73,
+      "normal_amplitude_proxy": 0.049,
+      "ao_proxy": 0.99,
+      "sha256": "24a0db6942f8fb922d64c1166fd0b9364245085830f9a084267b01053e4f0022"
+    },
+    "78": {
+      "name": "tortoiseshell ventral scales",
+      "roughness_proxy": 0.79,
+      "normal_amplitude_proxy": 0.058,
+      "ao_proxy": 0.99,
+      "sha256": "f5eb3225c3d689547c4ccbed5cc3594ffe9beb356b1fa2bf794d48df6b3a0c46"
+    },
+    "79": {
+      "name": "wing edge and fringe",
+      "roughness_proxy": 0.83,
+      "normal_amplitude_proxy": 0.032,
+      "ao_proxy": 0.99,
+      "sha256": "538f8a6ab842d5fa30df30a96302760b8343aa657218aa58abee391acbb6e324"
+    },
+    "80": {
+      "name": "body chitin and dense scale field",
+      "roughness_proxy": 0.66,
+      "normal_amplitude_proxy": 0.048,
+      "ao_proxy": 0.98,
+      "sha256": "3e75bf0e2a45be8ee8e4eb7de2a0d37b275f5c7de755e4495f3ac9baefdc5f9a"
+    },
+    "81": {
+      "name": "compound eye visual proxy",
+      "roughness_proxy": 0.29,
+      "normal_amplitude_proxy": 0.016,
+      "ao_proxy": 1.0,
+      "sha256": "da45d49b8df2c0faee34a36da6d6a67892f0bdf541132272860254eeff4b40b8"
+    },
+    "82": {
+      "name": "antennae and segmented cuticle",
+      "roughness_proxy": 0.5,
+      "normal_amplitude_proxy": 0.027,
+      "ao_proxy": 0.99,
+      "sha256": "07ff3cfd8d13290b67f2f819f77b3c2b94af8d0d1e0e3cc8ece5c199b4a1c0bd"
+    },
+    "83": {
+      "name": "fine setae",
+      "roughness_proxy": 0.84,
+      "normal_amplitude_proxy": 0.04,
+      "ao_proxy": 0.97,
+      "sha256": "20f6ead76c75264a5cb85f16c1be380cb72143deb9d02692e267fb3930dbb522"
+    }
+  },
+  "scope": "Isolated art approximation of scales/cuticle/eye/setae, not measured photometric or thin-film optics, prior bank untouched."
+}

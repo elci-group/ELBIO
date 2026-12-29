@@ -1,0 +1,5 @@
+export.cpp: In function ‘void path(std::ostream&, const rugid::tree::curved::CubicBranch&, unsigned int, unsigned int)’:
+export.cpp:24:62: error: ‘cos’ is not a member of ‘std’; did you mean ‘ios’?
+   24 |     if(t<5000){int phase=(j*5+3)%32;float ridge=.5f+.5f*std::cos(phase*6.28318530718f/32.f);swell+=int32_t((5000-t)/5000.f*ridge*ridge*220000);}
+      |                                                              ^~~
+      |                                                              ios

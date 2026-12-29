@@ -1,0 +1,13 @@
+{
+  "source_sha256": "78db014ba58e863dbf8b9caaeb818d7262e341e5c8b268b58edf10ffe38c23c1",
+  "isolated_sha256": "ae3e4766a9d3ec2f25673ff37ffc56110e84c1e2c51d5ef4dbd698ffc02f512d",
+  "roles": {
+    "74": {
+      "name": "field maple bark art proxy",
+      "roughness_art_proxy": 0.81,
+      "normal_amplitude_proxy": 0.11,
+      "sha256": "81078ec7d827878e97d80a5dfd86f8ac9d8e2ab22fbc62f7a28f9d27a8d1f0da"
+    }
+  },
+  "unchanged_pages": 74
+}

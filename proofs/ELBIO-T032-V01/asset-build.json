@@ -1,0 +1,182 @@
+{
+  "species": "Gallinula chloropus",
+  "stage": "adult",
+  "sources": "Primary conservation and reviewed original field photos, shape observation only.",
+  "geometry": [
+    {
+      "name": "01 | continuous head neck thorax rump plumage loft",
+      "vertices": 6274,
+      "faces": 6328,
+      "triangles": 12544,
+      "pages": {
+        "66": 6328
+      },
+      "weights": 3
+    },
+    {
+      "name": "02 | ordered conforming breast, flank and rump feather vanes",
+      "vertices": 6888,
+      "faces": 6642,
+      "triangles": 13284,
+      "pages": {
+        "66": 6642
+      },
+      "weights": 2
+    },
+    {
+      "name": "03L | folded primary secondary and covert feather tracts",
+      "vertices": 4180,
+      "faces": 4080,
+      "triangles": 8160,
+      "pages": {
+        "68": 880,
+        "67": 3200
+      },
+      "weights": 3
+    },
+    {
+      "name": "03R | folded primary secondary and covert feather tracts",
+      "vertices": 4180,
+      "faces": 4080,
+      "triangles": 8160,
+      "pages": {
+        "68": 880,
+        "67": 3200
+      },
+      "weights": 3
+    },
+    {
+      "name": "04 | discrete white lateral stripe and undertail feather vanes",
+      "vertices": 1456,
+      "faces": 1408,
+      "triangles": 2816,
+      "pages": {
+        "69": 1408
+      },
+      "weights": 1
+    },
+    {
+      "name": "05 | individually layered rectrices",
+      "vertices": 810,
+      "faces": 792,
+      "triangles": 1584,
+      "pages": {
+        "77": 792
+      },
+      "weights": 1
+    },
+    {
+      "name": "06a | red yellow tapered upper mandible",
+      "vertices": 770,
+      "faces": 792,
+      "triangles": 1536,
+      "pages": {
+        "70": 552,
+        "71": 240
+      },
+      "weights": 1
+    },
+    {
+      "name": "06b | lower mandible and articulating gape",
+      "vertices": 770,
+      "faces": 792,
+      "triangles": 1536,
+      "pages": {
+        "70": 552,
+        "71": 240
+      },
+      "weights": 1
+    },
+    {
+      "name": "06c | frontal red shield",
+      "vertices": 108,
+      "faces": 106,
+      "triangles": 212,
+      "pages": {
+        "70": 106
+      },
+      "weights": 1
+    },
+    {
+      "name": "07L | scaled thigh-hock-tarsus and articulated spread digits",
+      "vertices": 2346,
+      "faces": 2432,
+      "triangles": 4656,
+      "pages": {
+        "72": 1952,
+        "73": 480
+      },
+      "weights": 10
+    },
+    {
+      "name": "07R | scaled thigh-hock-tarsus and articulated spread digits",
+      "vertices": 2346,
+      "faces": 2432,
+      "triangles": 4656,
+      "pages": {
+        "72": 1952,
+        "73": 480
+      },
+      "weights": 10
+    },
+    {
+      "name": "08L | eyelid iris corneal pupil and nostril",
+      "vertices": 1436,
+      "faces": 1542,
+      "triangles": 2856,
+      "pages": {
+        "76": 416,
+        "74": 512,
+        "75": 614
+      },
+      "weights": 1
+    },
+    {
+      "name": "08R | eyelid iris corneal pupil and nostril",
+      "vertices": 1436,
+      "faces": 1542,
+      "triangles": 2856,
+      "pages": {
+        "76": 416,
+        "74": 512,
+        "75": 614
+      },
+      "weights": 1
+    }
+  ],
+  "bounds_min_m": [
+    -0.16503076255321503,
+    -0.07683990150690079,
+    0.001441198750399053
+  ],
+  "bounds_max_m": [
+    0.1720000058412552,
+    0.07683900743722916,
+    0.2939996123313904
+  ],
+  "dimensions_m": [
+    0.3370307683944702,
+    0.15367890894412994,
+    0.29255841358099133
+  ],
+  "material_faces": {
+    "66": 12970,
+    "68": 1760,
+    "67": 6400,
+    "69": 1408,
+    "77": 792,
+    "70": 1210,
+    "71": 480,
+    "72": 3904,
+    "73": 960,
+    "76": 832,
+    "74": 1024,
+    "75": 1228
+  },
+  "rig_bones": 32,
+  "unweighted_vertices": 0,
+  "bad_weight_sums": 0,
+  "folded_wing_feather_count": 100,
+  "material_count": 22,
+  "asset_objects": 14
+}

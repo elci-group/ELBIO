@@ -1,0 +1,115 @@
+{
+  "sources": [
+    {
+      "title": "Dorsal 5007\u00d73468",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Paon-du-jour_MHNT_CUT_2013_3_14_Cahors_Dos.jpg",
+      "bytes": 9632838,
+      "sha256": "7844e2f300f32d223e97b1c298374037330af931be10a7d0b7bba6da961b3651",
+      "sha1": "be40b4abbea6a0fdc2361fb3f4836c3ea0af3b8d",
+      "photographer": "Didier Descouens",
+      "collection": "Mus\u00e9um de Toulouse MHNT CUT 2013 3 14",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "title": "Ventral 4988\u00d73470",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Paon-du-jour_MHNT_CUT_2013_3_14_Cahors_Ventre.jpg",
+      "bytes": 11419218,
+      "sha256": "329e98556f243feb4fd6ea367cc1319620062f814eb1c4791d62d65bc5eb2b99",
+      "sha1": "69f709a8eecd3d26111e543c4c539f7df0f5f7d8",
+      "photographer": "Didier Descouens",
+      "collection": "Mus\u00e9um de Toulouse MHNT CUT 2013 3 14",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "derived_file_pins": {
+    "top.png": {
+      "bytes": 4044534,
+      "sha256": "7b9f7d19646e6028ed60505c82a7f108212b62e1ace21cf4b2cd80316b220fee"
+    },
+    "bottom.png": {
+      "bytes": 4280665,
+      "sha256": "a345915b42d9c492f5e2a65df57b609bf0689bac93041b51d13ba1f212edbcb1"
+    },
+    "ELBIO-T088-V01-Peacock.blend": {
+      "bytes": 10638476,
+      "sha256": "5e37ca5e137b709a6c4ff0e669a285539e72bc90118b3a363907aefde053ed91"
+    },
+    "/tmp/p38-recovery/render.hpp": {
+      "bytes": 45497,
+      "sha256": "89ec1d7fef1bf2df83ed5ec50b6e9f5238903e256f23e7e0ef341b119c676e07"
+    },
+    "/tmp/p38-recovery/texmat.hpp": {
+      "bytes": 3902,
+      "sha256": "b85b5b30c193c8e568e12a51266fae1818c24dabc1dc82367f8fd920128a37ff"
+    },
+    "/tmp/p38-recovery/park-texmat.bin": {
+      "bytes": 1359912,
+      "sha256": "e539144e6c148f17718b9939fdfc750dc1f8a39dc957a7b7506763e0d854d9a3"
+    }
+  },
+  "native_include_pins": {
+    "/tmp/p36-recovered/native/water.hpp": "d7731b73de859a9dff77be4b25549fed1a3d14017b816ebf1f82cd650666ef16",
+    "/tmp/p36-recovered/native/tuning.hpp": "9921b90e5a264928798d38f0816580548d8f13b6e36423da67b18d47c3951ea3",
+    "/tmp/p36-recovered/native/track.hpp": "4d4ac4b914013517943370a39399084a29ce8f1bd4c0a78b0a734704f9d76220",
+    "/tmp/p36-recovered/native/topology-test.hpp": "58ed1e42cb1b4d2a10652ddc4aeff876a2faf3f584cc7432d14c0cee81347074",
+    "/tmp/p36-recovered/native/tissue-topology.hpp": "44cb715e1689ef1f543ef91ffa098d7763d14c39e83eeed13c28dfa496cdcd3c",
+    "/tmp/p36-recovered/native/tissue-texmat.hpp": "8f4e4c0f9597c340bdb06d0fb5755492eda85032be2729ca20b34161c4907996",
+    "/tmp/p36-recovered/native/tissue-test.hpp": "49299a790e984833310b34c9ccee432819235c53436b22a83a3fcad7bedd9786",
+    "/tmp/p36-recovered/native/tissue-seams.hpp": "da76277a702a63b6133e417a571533727fe1afbd5ded5f8d4e394dbc7c7760e3",
+    "/tmp/p36-recovered/native/tissue-cooked.hpp": "feca19cf706b76917489df47ee9d37b4a445a8c3632ce3f063c3735080c53e01",
+    "/tmp/p36-recovered/native/texmat.hpp": "a5c730cb7c3dfbcd347efe833e787fca7631a09c5ec8d58fc636d8c68e8312db",
+    "/tmp/p36-recovered/native/street_detail.hpp": "845230ec2210e73ce34ff426a09480ac4394f49960487e54cdaa35bd6389a648",
+    "/tmp/p36-recovered/native/route-surfaces.hpp": "7b5c7ca9fb222bff86d2ef60049862cd553573899e1f277623dc309e5a388225",
+    "/tmp/p36-recovered/native/route-context.hpp": "3f365a833084c68fe207df74edd09cfeb250ca804b74ea57b3e883aa81e196e4",
+    "/tmp/p36-recovered/native/render.hpp": "49270513e260bb44b25e8099faed3452ec00f824215e521dce9761ed5c621e0c",
+    "/tmp/p36-recovered/native/regional-road-light.hpp": "54448ad9a1694f00dcc1d0a0b723feedb28f384590a795f0545b6daa1fe0c68b",
+    "/tmp/p36-recovered/native/pose.hpp": "432a6c4a59316dd2f97203498b4a3202a10e63c8487a19308c9f94c139025def",
+    "/tmp/p36-recovered/native/platform_map_io.hpp": "bc59e1bc541db546226e936897738bb65a9752312fb1c02611cfe6a569cbd945",
+    "/tmp/p36-recovered/native/park.hpp": "40f6a2928caebd803d4b9e85f10e031176d67f23e100c7bc2b8f849694b2d674",
+    "/tmp/p36-recovered/native/native-gallery.hpp": "73d84efb73add1feef96fd233509dd9757422a2e2c3f549ecfd8d6e33d31e1dc",
+    "/tmp/p36-recovered/native/narrow-pedestrian.hpp": "aa1d1615a250bcf0f230c53bf37dfa0c360262a252442d7b104b374044811794",
+    "/tmp/p36-recovered/native/motion-filter.hpp": "0d98b456fff44836027a88e5aa18fdac6250d89223521c91d36f2aeaacb03c33",
+    "/tmp/p36-recovered/native/luminar_transport_scene.hpp": "2346af5689bbe4645d78d28473fd3d10d35f8cbd502788d1f87c7a536ca5defe",
+    "/tmp/p36-recovered/native/luminar_transport.hpp": "1ab77f29895632f418ce323c08009c8646e91603d961ffdc256f657473fc1165",
+    "/tmp/p36-recovered/native/luminar_moving.hpp": "a608de4d231c9c9fa53fe58a0a8b2db6c2a1055576e3c74100267662f43130f1",
+    "/tmp/p36-recovered/native/luminar_character.hpp": "ce7da9f23b16337e78ba31b856466e48284c1f3df65fa5965e007b95c92b4247",
+    "/tmp/p36-recovered/native/luminar.hpp": "b585cae41eb27b5b6a0df7f4cfe959f67d5bb749b5d044b3f72c91d3789ccd5b",
+    "/tmp/p36-recovered/native/junction-host.hpp": "c4002cc70ad31a3817bb3d980c6257e8925ddc47b396d8b06cb29af8ef8181dd",
+    "/tmp/p36-recovered/native/junction-combat-view.hpp": "39bf0ca5a224915c77f1300ea4a7bce011b5eba8c3da5aba301c907bec338435",
+    "/tmp/p36-recovered/native/junction-canvas.hpp": "67ebf6e59a1aeb02e14f1bf3c6b2ced80d4850181c96538492874f1c1d85e724",
+    "/tmp/p36-recovered/native/impacts.hpp": "c84271a584e42a962584b04a13325a764fea583e3950f22a4831e05dd951141b",
+    "/tmp/p36-recovered/native/human-render.hpp": "ea5f1361f11e364bf7ad943c99ff9135cc54091be0946ffc67375d20b4446410",
+    "/tmp/p36-recovered/native/human-pose.hpp": "9e00a1e434e7544bf6d59ad3c49951ed3982d84c02516bb61b2ad61be45df0e6",
+    "/tmp/p36-recovered/native/human-bank.hpp": "e40a8d63dfbd4932dd2bb755af08458dde6b1a9e6853b74c385c7da9b05997cb",
+    "/tmp/p36-recovered/native/hair_motion.hpp": "8d9bc7bdf047ccf24cb8594db7298be897f69902b5a093e7bb3132b4d3bdc29f",
+    "/tmp/p36-recovered/native/hackney_green_runs.hpp": "f282417c10e8c5a4827d6534712b8308567b1ae4d66d242ee43aed1e219cffcd",
+    "/tmp/p36-recovered/native/hackney-ground.hpp": "3e13b67291694dac3db111baea2a8a94dbc21aae5db5b0c7805391f1f9c1ba73",
+    "/tmp/p36-recovered/native/gpu_lens.hpp": "c5581f898efc5dca73e106308cf1420d2c3603d27d8402be6e7a3aff108e14a3",
+    "/tmp/p36-recovered/native/garage.hpp": "d1c4c9ce817fee849e6d334306d1ee4fd0864426dfd575cb584fd16ffbf9f26f",
+    "/tmp/p36-recovered/native/fight_input.hpp": "a3a752ccadb2e238688b9d48842ae6ccca1a83469179d1058d02b96a5c2b798b",
+    "/tmp/p36-recovered/native/east_terrain.hpp": "0c2fb12a4e79d4c926351574a40e795a54305534acf7b7d1599c8a3660157db1",
+    "/tmp/p36-recovered/native/east_structures.hpp": "1176ff5508e6c8d24fbbe7edf3805630ee2fb6e7a87f65d9b56ad3926c245cb2",
+    "/tmp/p36-recovered/native/east_london.hpp": "6fd28d83ae7fb20e964e100b456e6b9b09be7615be56129a8b4c5ce9506a762f",
+    "/tmp/p36-recovered/native/display.hpp": "5cdb8907d514184a4a7280516f9b1f6e25adbf1d953d6e476a63394e0acc1190",
+    "/tmp/p36-recovered/native/corner_balance.hpp": "b149dd34ed7603f61898dff472b64a1e1d3bcac838629d6306bc808b69d7463c",
+    "/tmp/p36-recovered/native/construction.hpp": "4153ccb247c5ab88dbc063185f494ab46644ead6f75bb16a9cc6b69b36b7199d",
+    "/tmp/p36-recovered/native/combat_motion.hpp": "950bb52ef833920ace26c8e4a17c970e6a8142a9fef0c8f8a38ca6610c476727",
+    "/tmp/p36-recovered/native/combat_dodge_test.hpp": "7464e3286ff485234abd243936674c79bd99ce26871caa16f0f3dc84fe0144db",
+    "/tmp/p36-recovered/native/combat.hpp": "923f0d0a5dc8e8ba7a00d3c9ab37ed41a9a0fa45a0bc63d9db5e997fe39ba8e2",
+    "/tmp/p36-recovered/native/chase.hpp": "63d6a0d058268f3edc1b7b6a7e2c6beeb551963b5e2eae0c4bc38b42b6ff05b2",
+    "/tmp/p36-recovered/native/building_detail.hpp": "bb7e6e832c2aec3eaf4238fb5cfe08ca3c2cb43e3570c1494c726e81df533a4f",
+    "/tmp/p36-recovered/native/brixton_lighting.hpp": "3883ab004f21f42edb7db8cb8c806455cce818cde28b7149c2cb420db33c96e4",
+    "/tmp/p36-recovered/native/bike_transition.hpp": "840b7c7eb174f48916f7bdd9b6ed9f5c849a0f6a67727d1af841c077768fdef8",
+    "/tmp/p36-recovered/native/ambient.hpp": "d12f53b8ae1980c5db2f176e9c6ca01a368f9c3577b6beeb1676ee260a61b2e8"
+  },
+  "discarded_sources": [
+    {
+      "url": "https://3dbutterflies.cs.ucy.ac.cy/faq.html",
+      "reason": "download usage research-only; no gameplay licence established"
+    },
+    {
+      "url": "https://zenodo.org/records/17823482",
+      "reason": "403 unusual traffic, no access circumvented; no specimen data used"
+    }
+  ]
+}

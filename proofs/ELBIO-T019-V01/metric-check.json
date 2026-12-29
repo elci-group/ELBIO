@@ -1,0 +1,105 @@
+{
+  "checks": 4698,
+  "summary": {
+    "leaf_authoring_nominal_length_m": {
+      "n": 30,
+      "min": 0.07135561116884705,
+      "max": 0.14288119269949112,
+      "source_range": [
+        0.045,
+        0.15
+      ]
+    },
+    "leaf_nominal_width_m": {
+      "n": 30,
+      "min": 0.0036312622832723566,
+      "max": 0.008792174217974924,
+      "source_range": [
+        0.003,
+        0.01
+      ]
+    },
+    "ligule_nominal_length_m": {
+      "n": 30,
+      "min": 0.0012046714341112698,
+      "max": 0.00253735387627898,
+      "source_range": [
+        0.001,
+        0.003
+      ]
+    },
+    "panicle_axis_centerline_m": {
+      "n": 4,
+      "min": 0.10713426756526004,
+      "max": 0.13999985523915964,
+      "source_range": [
+        0.04,
+        0.18
+      ]
+    },
+    "panicle_authoring_target_width_m": {
+      "n": 4,
+      "min": 0.037,
+      "max": 0.052,
+      "source_range": [
+        0.015,
+        0.07
+      ]
+    },
+    "spikelet_nominal_m": {
+      "n": 460,
+      "min": 0.004152074214482534,
+      "max": 0.005046580965627228,
+      "source_range": [
+        0.0038,
+        0.0055
+      ]
+    },
+    "lower_glume_nominal_m": {
+      "n": 460,
+      "min": 0.003835698728377708,
+      "max": 0.004913137187758626,
+      "source_range": [
+        0.0037,
+        0.0052
+      ]
+    },
+    "upper_glume_nominal_m": {
+      "n": 460,
+      "min": 0.004152074214482534,
+      "max": 0.005046580965627228,
+      "source_range": [
+        0.004,
+        0.0055
+      ]
+    },
+    "lower_lemma_nominal_m": {
+      "n": 460,
+      "min": 0.0020500551316125866,
+      "max": 0.00254792329356215,
+      "source_range": [
+        0.002,
+        0.0027
+      ]
+    },
+    "upper_lemma_nominal_m": {
+      "n": 460,
+      "min": 0.0019500705395023954,
+      "max": 0.002349753676181763,
+      "source_range": [
+        0.0019,
+        0.0027
+      ]
+    },
+    "upper_awn_arc_m": {
+      "n": 460,
+      "min": 0.0014001607791368261,
+      "max": 0.0014998476569146172,
+      "source_range": [
+        0.0014,
+        0.0028
+      ]
+    }
+  },
+  "scope": "Authoring nominal lengths and generated centerline arcs, source Flora of NZ and Kew/VicFlora descriptions; no specimen scale inferred. Fresh actual master geometry and head extent audit separate."
+}

@@ -1,0 +1,10 @@
+TEEF TexMat v1: on (80 cooked pages, 1813052 bytes resident)
+Luminar=0 input=35016 submitted=34147 visible=493294 changed=0 texmat_samples=0
+Luminar=1 input=35016 submitted=34147 visible=493294 changed=373656 texmat_samples=503412
+TEEF TexMat v1: on (80 cooked pages, 1813052 bytes resident)
+Luminar=0 input=35016 submitted=34147 visible=493294 changed=0 texmat_samples=0
+Luminar=1 input=35016 submitted=34147 visible=493294 changed=373656 texmat_samples=503412
+off.ppm: OK
+on.ppm: OK
+961e099fb30c376a92449ccc3209c51656d724b68b18ad83105f207fa8cc0bfe  off.ppm
+d2aec2f930a09d7876b940e0a92e632f56ab6805543e16fa496ab12da8906184  on.ppm

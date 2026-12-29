@@ -1,0 +1,87 @@
+{
+  "source_bank_sha256": "b17afa2c9147be3d3ef56c4937c7df39a036374683afdfcfaa98f758bb484056",
+  "isolated_bank_sha256": "6870a632512a48f25abaa4ce2ff68e268ced3b5612df7e95b9a96a9fa86e4bd2",
+  "pages": {
+    "77": {
+      "name": "juvenile grey-brown contour plumage",
+      "roughness_estimated": 0.76,
+      "normal_proxy_amplitude": [
+        0.065,
+        0.095
+      ],
+      "AO_assumed": 0.98,
+      "sha256": "4276c37f2229cfe96997fba34a40a179432ab482adb461f4d1a23af3bd279a88"
+    },
+    "78": {
+      "name": "juvenile olive-brown mantle/coverts",
+      "roughness_estimated": 0.71,
+      "normal_proxy_amplitude": [
+        0.075,
+        0.115
+      ],
+      "AO_assumed": 0.97,
+      "sha256": "9b504f233dafb6b2701706208b5410e7fb9bc32e87dc17c3be1f7930574aea97"
+    },
+    "79": {
+      "name": "juvenile retained primary/rectrix vanes",
+      "roughness_estimated": 0.67,
+      "normal_proxy_amplitude": [
+        0.055,
+        0.095
+      ],
+      "AO_assumed": 0.98,
+      "sha256": "b7e7d2a0fc66dbf904788111d769bbc513a4ef57d2b30e367479a6862083b0b4"
+    },
+    "80": {
+      "name": "ivory juvenile undertail coverts",
+      "roughness_estimated": 0.77,
+      "normal_proxy_amplitude": [
+        0.055,
+        0.085
+      ],
+      "AO_assumed": 0.98,
+      "sha256": "6c535d83bf72e84c2faaea12be22ae0b7040d47fc08d89889303b9911bdfe427"
+    },
+    "81": {
+      "name": "dull green-brown bill keratin",
+      "roughness_estimated": 0.45,
+      "normal_proxy_amplitude": [
+        0.025,
+        0.035
+      ],
+      "AO_assumed": 0.99,
+      "sha256": "4e62ba75ae907e6d5c8774176e8eb9a92b4acc72ecb17b3866129e0880829e8f"
+    },
+    "82": {
+      "name": "olive juvenile tarsal scutes",
+      "roughness_estimated": 0.63,
+      "normal_proxy_amplitude": [
+        0.065,
+        0.09
+      ],
+      "AO_assumed": 0.97,
+      "sha256": "b5251db654c85d86dd8f828948ff0cd78ec8cdef6fb4147c92edafb931e23e1d"
+    },
+    "83": {
+      "name": "dark horn claw",
+      "roughness_estimated": 0.44,
+      "normal_proxy_amplitude": [
+        0.022,
+        0.032
+      ],
+      "AO_assumed": 0.99,
+      "sha256": "8508cad2a31b920d1e85c3ee53cd84bc2bfb72a654a6e32db815fb2651f5c60a"
+    },
+    "84": {
+      "name": "grey-brown eye and lid",
+      "roughness_estimated": 0.2,
+      "normal_proxy_amplitude": [
+        0.004,
+        0.004
+      ],
+      "AO_assumed": 1.0,
+      "sha256": "5bb0d74bcde7a6399fbd4b96048e7f8430d71596f39b53e01d43901ed25b9c4b"
+    }
+  },
+  "scope": "Illustrative optical micro-patterns for isolated art proof; not measured barbule/keratin optics or production-bank replacements"
+}

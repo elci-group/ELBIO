@@ -1,0 +1,15 @@
+{
+  "source_actual_RGB8": [
+    203,
+    128,
+    45
+  ],
+  "loaded_sRGB_buffer": [
+    0.7960785031318665,
+    0.501960813999176,
+    0.1764705926179886
+  ],
+  "difference_max": 7.175931748815145e-08,
+  "color_space": "sRGB",
+  "scope": "Exact actual byte-image sample proves decode needed once for scene-linear native Pigment."
+}

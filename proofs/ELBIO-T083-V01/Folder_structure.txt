@@ -1,0 +1,44 @@
+FOLDER STRUCTURE
+
+Stream 1 (bees)
+	|
+	|----> \Insect species (English+Latin name)
+				|----> Homogeneous insect (.stl file)
+				|----> Raw scan model (.stl file)
+				|----> CT_Scan_Raw (folder of .tif CT slices)
+				|----> Individual insect metadata (.txt file)
+				|----> \Heterogeneous tissues (bumblebee only)
+							|----> \Two layer model
+										|----> internal tissues
+										|----> exoskeleton
+							|----> \anatomical components model
+										|---> exoskeleton, air sacs etc.
+Stream 2 (Other insects)
+	|
+	|----> \Insect species (English+Latin name)
+				|----> Homogeneous insect (.stl file)
+				|----> Raw scan model (.stl file)
+				|----> CT_Scan_Raw (folder of .tif CT slices)
+				|----> Individual insect metadata (.txt file)
+	|----> \Fruit fly(Drosophila melanogaster)
+				|---> Homogeneous adult model (.stl file)
+				|---> Adult raw scan model (.stl file)
+				|----> CT_Scan_Raw_Adult (folder of .tif CT slices)
+				|---> Homogeneous larva (.stl file)
+				|---> Homogeneous pupa (.stl file)
+				|----> Individual insect metadata (.txt file)
+				|----> \Heterogeneous tissues
+							|----> exoskeleton, air sacs etc.
+							
+Scripts (process CT scans into 3D models)
+	|
+	|---> CT_crop.py (cropping slices to a smaller window)
+	|---> CT_grid_stack.py (stack collection of separate slices into a single grid image)
+	|---> Scan Data Visualizer.blend (build 3D models from a CT scan grid)
+	|---> CT_scan_concise_workflow.txt (brief description on how to use these scripts)
+	
+CT scans (CT scans of insects without processed 3D models)
+	|
+	|---> ETAIN_CT_SCAN_SAMPLES_TABLE.csv (overview of insect CT-scans)
+	|---> Stream 1 (CT scans of insects belonging to stream 1)
+	|---> Stream 2 (CT scans of insects belonging to stream 2)

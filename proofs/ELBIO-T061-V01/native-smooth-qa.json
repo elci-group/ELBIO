@@ -1,0 +1,32 @@
+{
+  "sha256": "d585fcf0f7dc0ea7f885fc5074456c1a9acf91411cb66b49352b742be81028a0",
+  "actual_master_sha256": "8d56239fa1102969539dc05eb74d51ca69a885a094597dc5c47f1d55370cb6e8",
+  "native_static_triangles": 118536,
+  "bytes": 16120908,
+  "role_counts": {
+    "77": 6642,
+    "79": 16110,
+    "81": 7470,
+    "78": 2952,
+    "80": 17352,
+    "82": 32940,
+    "83": 35070
+  },
+  "normal_and_colour_samples": 355608,
+  "source_faces_planar_subdivision": 9,
+  "source_normal_texture_scope": "Actual donor tangent-space normal map sampled per interpolated source UV and blended at .36 with source posed split normal; art preview approximates source normal detail; arbitrary physical calibration not asserted. RGB source atlas sample per native Point.l with perspective-correct interpolation. Native TexMat page sampling occurs independently.",
+  "source_parts": {
+    "Object_48": {
+      "source_tangent_samples": 151578,
+      "fallback_tangent_samples": 0,
+      "source_normal_map_weight": 0.36,
+      "smooth_source_corner_normals": true
+    },
+    "Object_49": {
+      "source_tangent_samples": 98820,
+      "fallback_tangent_samples": 0,
+      "source_normal_map_weight": 0.36,
+      "smooth_source_corner_normals": true
+    }
+  }
+}

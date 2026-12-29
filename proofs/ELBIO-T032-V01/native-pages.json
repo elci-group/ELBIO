@@ -1,0 +1,80 @@
+{
+  "stock_sha256": "bcbbcb60f45abe4800a6e46a9739dd336a174afd760b37b87f69112c8142a510",
+  "bank_sha256": "60b4cc972a33c4b96cd30d9e136a9e4b5e0069729bc16e417a691e2dffa87287",
+  "stock_bytes_preserved": true,
+  "isolated_only": true,
+  "pages": [
+    {
+      "id": 66,
+      "semantic": "slate feather",
+      "roughness_visual_proxy": 0.64,
+      "page_sha256": "92e26f87da5cbf81566e42eaab4bff763ba773a3a0aa197c3b787a81fba152ca"
+    },
+    {
+      "id": 67,
+      "semantic": "olive mantle",
+      "roughness_visual_proxy": 0.66,
+      "page_sha256": "c6ef7b405cfdbeeda3712290e0b3a9491ab8ef728e05ee1ca726d7fb2f98504a"
+    },
+    {
+      "id": 68,
+      "semantic": "flight vanes",
+      "roughness_visual_proxy": 0.59,
+      "page_sha256": "09154c04f9ccbd01920bf3affa490dfafa35b97f8f64d03db7b00c397f33aee3"
+    },
+    {
+      "id": 69,
+      "semantic": "white flank feathers",
+      "roughness_visual_proxy": 0.72,
+      "page_sha256": "8d27f56f2869d9099e5b789f84a527773bada9a6a57c68576df2703da655384f"
+    },
+    {
+      "id": 70,
+      "semantic": "red frontal shield keratin",
+      "roughness_visual_proxy": 0.32,
+      "page_sha256": "0af72087edba5d2f1b809b18455b9365ea0109622cd17095c4c3403bb3c32ff4"
+    },
+    {
+      "id": 71,
+      "semantic": "yellow bill tip keratin",
+      "roughness_visual_proxy": 0.34,
+      "page_sha256": "2afda89e036ffafc96f74a29f7f8b8d2babaabe1e06523a4c5abee27a51432c9"
+    },
+    {
+      "id": 72,
+      "semantic": "olive leg scutes",
+      "roughness_visual_proxy": 0.57,
+      "page_sha256": "3b76665e293d9f7653498334077082b0aa2c2527c223a4d7115b57a9c151a3f0"
+    },
+    {
+      "id": 73,
+      "semantic": "horn claw",
+      "roughness_visual_proxy": 0.43,
+      "page_sha256": "50a45065dd5ec5795d0fcb29e1384c39401309c6090ef5f37b04418dfa7e48f1"
+    },
+    {
+      "id": 74,
+      "semantic": "iris",
+      "roughness_visual_proxy": 0.22,
+      "page_sha256": "8f984eb5d4b4399c645baf887b1d62f131bf03de17955167fce7c5e86deee2cc"
+    },
+    {
+      "id": 75,
+      "semantic": "pupil and gape",
+      "roughness_visual_proxy": 0.23,
+      "page_sha256": "7513e3d5ba559f22d39b8fc0db3339785120cd1f8aaae6afc362c8faca52d158"
+    },
+    {
+      "id": 76,
+      "semantic": "eyelid margin",
+      "roughness_visual_proxy": 0.43,
+      "page_sha256": "64208e945cc20b71721ff97ea9680a893595ec543229d2048b065abe4eb1dd87"
+    },
+    {
+      "id": 77,
+      "semantic": "tail rectrix vane",
+      "roughness_visual_proxy": 0.61,
+      "page_sha256": "251ebe9f3149960c78a1dc470ceb72540330c6557098b86dd40af15e610fbad0"
+    }
+  ]
+}

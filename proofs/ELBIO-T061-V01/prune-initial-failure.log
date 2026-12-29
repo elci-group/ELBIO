@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/tmp/elbio-fox-wave08/prune-groom.py", line 24, in <module>
+    for g,x in w.items():hair.vertex_groups[g].add([idx],x,'REPLACE')
+                         ~~~~~~~~~~~~~~~~~~^^^
+IndexError: bpy_prop_collection[index]: index 14 out of range, size 0
+
+Error: script failed, file: 'prune-groom.py', exiting.
+Blender 4.3.2
+Read blend: "/tmp/elbio-fox-wave08/ELBIO-T061-V01-RedFox-Source-Rig-Candidate.blend"
+
+Blender quit

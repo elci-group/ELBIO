@@ -1,0 +1,10 @@
+endpoint max 0.00013301812477651417
+Traceback (most recent call last):
+  File "/tmp/elbio-t001-wave02/v3/reopen-audit.py", line 30, in <module>
+    print("endpoint max",mx,flush=True);assert mx<.00005
+                                               ^^^^^^^^^
+AssertionError
+Blender 4.3.2
+Read blend: "/tmp/elbio-t001-wave02/v3/ELBIO-T001-Age45-V03.blend"
+
+Blender quit

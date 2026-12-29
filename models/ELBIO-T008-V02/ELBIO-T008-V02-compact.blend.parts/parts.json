@@ -1,0 +1,47 @@
+{
+  "output": "models/ELBIO-T008-V02/ELBIO-T008-V02-compact.blend",
+  "size": 75253542,
+  "sha256": "3a7af03b53710010e8888bed01fdaa277f6428a887394ac3e2f6cca46c40cac2",
+  "parts": [
+    {
+      "path": "models/ELBIO-T008-V02/ELBIO-T008-V02-compact.blend.parts/part-000.bin",
+      "size": 10000000,
+      "sha256": "8e1c353ad58ad93d1015bb0a3d76203c6f11c9cc94d92deaf95be1d57fffe9b9"
+    },
+    {
+      "path": "models/ELBIO-T008-V02/ELBIO-T008-V02-compact.blend.parts/part-001.bin",
+      "size": 10000000,
+      "sha256": "e37a4c3469141fbb517f5c4690f228a7a53c06a1463427a5be6796db695d55ff"
+    },
+    {
+      "path": "models/ELBIO-T008-V02/ELBIO-T008-V02-compact.blend.parts/part-002.bin",
+      "size": 10000000,
+      "sha256": "e577b930cab9eca04e6f0276f576c26f990bceeb576e004ea9824213151f8f90"
+    },
+    {
+      "path": "models/ELBIO-T008-V02/ELBIO-T008-V02-compact.blend.parts/part-003.bin",
+      "size": 10000000,
+      "sha256": "803bcd297aae6fbe0fb0f2bd4ab06bfeaea736ef95739e2afac7096b2bf0b55b"
+    },
+    {
+      "path": "models/ELBIO-T008-V02/ELBIO-T008-V02-compact.blend.parts/part-004.bin",
+      "size": 10000000,
+      "sha256": "28cad10950e832ded2644432599bc2b2d1fb77db774fb7544def2513715ec4b7"
+    },
+    {
+      "path": "models/ELBIO-T008-V02/ELBIO-T008-V02-compact.blend.parts/part-005.bin",
+      "size": 10000000,
+      "sha256": "736d64cee6925532dcc01bb9d81439a5eff24e56f9b12a57cae28a28d00855c0"
+    },
+    {
+      "path": "models/ELBIO-T008-V02/ELBIO-T008-V02-compact.blend.parts/part-006.bin",
+      "size": 10000000,
+      "sha256": "6cf57db8a7113a6cd8e93247294550ac296094f0ee6075c9058041bd3509bfb5"
+    },
+    {
+      "path": "models/ELBIO-T008-V02/ELBIO-T008-V02-compact.blend.parts/part-007.bin",
+      "size": 5253542,
+      "sha256": "fe6448c901995f301664e8a046098785c86d91741a7768000729b23bcd7aab34"
+    }
+  ]
+}

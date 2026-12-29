@@ -1,0 +1,38 @@
+{
+  "asset_id": "ELBIO-T008-V01",
+  "stage": "juvenile",
+  "collection": "ELBIO-T008-V01 \u00b7 Euonymus europaeus Red Cascade \u00b7 juvenile",
+  "organ_count": 1017,
+  "branches": 165,
+  "leaves": 852,
+  "capsules": 0,
+  "pairs": 426,
+  "height_m": 0.9977472424507141,
+  "width_xy_bound_m": 0.8039126992225647,
+  "mesh_stats": {
+    "Spindle \u00b7 grey woody stems and angular young shoots": {
+      "vertices": 9930,
+      "faces": 8850,
+      "triangles": 19128,
+      "degenerate": 0
+    },
+    "Spindle \u00b7 actual serrated laminae": {
+      "vertices": 116724,
+      "faces": 95424,
+      "triangles": 184032,
+      "degenerate": 0
+    },
+    "Spindle \u00b7 petioles and fruit pedicels": {
+      "vertices": 15336,
+      "faces": 11928,
+      "triangles": 27264,
+      "degenerate": 0
+    },
+    "Spindle \u00b7 raised pinnate veins": {
+      "vertices": 64752,
+      "faces": 16188,
+      "triangles": 32376,
+      "degenerate": 0
+    }
+  }
+}

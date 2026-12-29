@@ -1,0 +1,82 @@
+[
+  {
+    "key": "nettle-female",
+    "source": "https://commons.wikimedia.org/wiki/File:Urtica_dioica_female.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Urtica_dioica_female.jpg",
+    "author": "Jerome Prohaska",
+    "license": "CC BY 2.5",
+    "observation": "Macro individual female green clustered reproductive structures and stigma; photo not local site occurrence",
+    "retrieval": "200 347182",
+    "source_pixels_excluded": true,
+    "visually_inspected": true,
+    "sha256": "e35fdf32ffc466b415fcd88fdec6efffb37a69a15c758cea836eaa4bed0b7d4d",
+    "pixels": [
+      1280,
+      919
+    ]
+  },
+  {
+    "key": "nettle-clump",
+    "source": "https://commons.wikimedia.org/wiki/File:Urtica_dioica_fresh.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Urtica_dioica_fresh.jpg",
+    "author": "Andrew Dunn (Solipsist)",
+    "license": "CC BY-SA 2.0",
+    "observation": "Dense decussate foliage habit of nettle patch",
+    "retrieval": "200 246833",
+    "source_pixels_excluded": true,
+    "visually_inspected": true,
+    "sha256": "22319e567a653cd963d38965055873a325414119de1880af83f226aa0b679b62",
+    "pixels": [
+      1024,
+      768
+    ]
+  },
+  {
+    "key": "nettle-leaf",
+    "source": "https://commons.wikimedia.org/wiki/File:Stinging_Nettle_Leaf_Detail.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Stinging_Nettle_Leaf_Detail.jpg",
+    "author": "Flappy Pigeon",
+    "license": "CC BY-SA 4.0",
+    "observation": "Actual crenate-to-serrate blade edge and dense branching veins, Cornwall UK",
+    "retrieval": "200 7551751",
+    "source_pixels_excluded": true,
+    "visually_inspected": true,
+    "sha256": "c52ef646b59996bb2b19c6c3b24c83c6a12e2c4c770acbf2e74da062d526fdac",
+    "pixels": [
+      5152,
+      3864
+    ]
+  },
+  {
+    "key": "reed-panicle",
+    "source": "https://commons.wikimedia.org/wiki/File:Phragmites_australis_%28inflorescences%29.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Phragmites_australis_%28inflorescences%29.jpg",
+    "author": "Le.Loup.Gris",
+    "license": "CC BY-SA 3.0",
+    "observation": "Actual late-summer elongated feathery panicles and lanceolate leaves; Russian morphology reference only",
+    "retrieval": "200 857324",
+    "source_pixels_excluded": true,
+    "visually_inspected": true,
+    "sha256": "e52f12b726dde7182c32e3460f8c4add82d8a02c38aeab74715a240c239aa1b3",
+    "pixels": [
+      1712,
+      2288
+    ]
+  },
+  {
+    "key": "reed-stand",
+    "source": "https://commons.wikimedia.org/wiki/File:Phragmites_australis_-_geograph.org.uk_-_967009.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Phragmites_australis_-_geograph.org.uk_-_967009.jpg",
+    "author": "Jonathan Wilkins",
+    "license": "CC BY-SA 2.0",
+    "observation": "Welsh autumn reed stand; curved tapered panicles and long alternate blades",
+    "retrieval": "200 94111",
+    "source_pixels_excluded": true,
+    "visually_inspected": true,
+    "sha256": "6f8768a8723a930c0c2d9c98acd1f063575f450e3bc64867db543d9c722a2b52",
+    "pixels": [
+      640,
+      480
+    ]
+  }
+]

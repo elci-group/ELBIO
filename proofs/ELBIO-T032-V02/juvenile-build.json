@@ -1,0 +1,37 @@
+{
+  "slot": "ELBIO-T032-V02",
+  "authoring": "independent photo-silhouette loft and juvenile-specific physical biometrics, not derived by rescaling adult",
+  "source_photo": "Francis C. Franklin CC BY-SA4.0",
+  "biometrics": {
+    "wing_chord_L": 0.16899998766286448,
+    "tarsus_L": 0.05009999892590637,
+    "wing_chord_R": 0.16899998766286448,
+    "tarsus_R": 0.05009999885329202,
+    "tail_central_bone_m": 0.062000007135345335,
+    "source_naris_to_tip_chord_m": 0.015243359209832972,
+    "bill_naris_height_design_m": 0.0088,
+    "bill_naris_width_design_m": 0.0052
+  },
+  "bounds_min_m": [
+    -0.1519319862127304,
+    -0.06141170486807823,
+    0.0006517498986795545
+  ],
+  "bounds_max_m": [
+    0.151044562458992,
+    0.06141170486807823,
+    0.16987918317317963
+  ],
+  "dimensions_m": [
+    0.3029765486717224,
+    0.12282340973615646,
+    0.16922743327450007
+  ],
+  "mesh_objects": 51,
+  "vertices": 50274,
+  "triangles": 100344,
+  "bone_count": 32,
+  "weights": "semantic names adult compatible; verified separately",
+  "pose_scope": "head/tail only; foot contact/locomotion/wing extension unqualified",
+  "uncertainty": "widths visually inferred; composite juvenile art not actual local individual or calibrated scan"
+}

@@ -1,0 +1,49 @@
+{
+  "source_before_join": {
+    "vertices": 1542,
+    "faces": 2358,
+    "open": 796,
+    "nonmanifold": 0
+  },
+  "welded": {
+    "vertices": 1239,
+    "faces": 2358,
+    "open": 116,
+    "nonmanifold": 0
+  },
+  "subdivided": {
+    "vertices": 7192,
+    "faces": 7074,
+    "open": 232,
+    "nonmanifold": 0
+  },
+  "triangle_candidate": {
+    "vertices": 7192,
+    "faces": 14148,
+    "open": 232,
+    "nonmanifold": 0
+  },
+  "nominal_source_scale": 0.7233371801656285,
+  "bounds_m": [
+    [
+      -0.2888087332248688,
+      -0.15624220669269562,
+      0.00015672307927161455
+    ],
+    [
+      0.28920772671699524,
+      0.15390320122241974,
+      0.6757884621620178
+    ]
+  ],
+  "materials": [
+    "Material.001",
+    "baking_COLOR_0",
+    "Material.002"
+  ],
+  "roles": {
+    "75": 5893,
+    "76": 2495,
+    "77": 5760
+  }
+}

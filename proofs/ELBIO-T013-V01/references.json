@@ -1,0 +1,29 @@
+[
+  {
+    "name": "sturm",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Rumex_crispus_Sturm52.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rumex_crispus_Sturm52.jpg",
+    "author": "Johann Georg Sturm / Jacob Sturm, 1796",
+    "licence": "public domain",
+    "bytes": 274702,
+    "sha256": "13976be4b082a6e55e9d1c8f81d2ddcf4f620e7e1a28e3d39c7eb435867e3797"
+  },
+  {
+    "name": "fruit",
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Rumex_crispus_fruits.jpg/960px-Rumex_crispus_fruits.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rumex_crispus_fruits.jpg",
+    "author": "Show_ryu, 24 September 2010",
+    "licence": "CC BY-SA 3.0",
+    "bytes": 206979,
+    "sha256": "8bcdf3e65acc56c986b5d197c0410926cee2ee0374ad9ad497c9b0c20cd75d7b"
+  },
+  {
+    "name": "whole",
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Rumex_crispus_-_whole_plant,_leaves,_seedhead_(18875472578).jpg/330px-Rumex_crispus_-_whole_plant,_leaves,_seedhead_(18875472578).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rumex_crispus_-_whole_plant,_leaves,_seedhead_(18875472578).jpg",
+    "author": "NY State IPM Program at Cornell University, 11 July 2014",
+    "licence": "CC BY 2.0",
+    "bytes": 43935,
+    "sha256": "7283a5029a6a810d5a7d354e2ff48042a0ca3aebb84a2e317d28824fb2df2bb3"
+  }
+]

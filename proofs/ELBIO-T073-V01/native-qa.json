@@ -1,0 +1,11 @@
+{
+  "actual_mesh_triangles": 19996,
+  "pages": {
+    "73": 19692,
+    "76": 304
+  },
+  "degenerate_uv_triangles": 0,
+  "physical_scale_preserved_in_blend": true,
+  "view_scale": 20,
+  "texture_note": "Per-triangle sampled donor diffuse with approximate dorsal darkening; does not reproduce complete Blender procedural UV shader or sub-surface"
+}

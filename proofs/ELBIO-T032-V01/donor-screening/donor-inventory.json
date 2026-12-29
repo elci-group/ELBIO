@@ -1,0 +1,78 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "Innerscene Free Parts Library",
+    "copyright": "BULK DOWNLOADS ARE NOT ALLOWED. INNERSCENE.COM/TOOLS/LIBRARY. REF FCACD-4FE20",
+    "extras": {
+      "notice": "BULK DOWNLOADS ARE NOT ALLOWED",
+      "ref": "FCACD-4FE20"
+    }
+  },
+  "extensionsUsed": null,
+  "nodes": [
+    {
+      "name": "BULK DOWNLOADS ARE NOT ALLOWED. INNERSCENE.COM/TOOLS/LIBRARY. REF FCACD-4FE20",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "BULK DOWNLOADS ARE NOT ALLOWED. INNERSCENE.COM/TOOLS/LIBRARY. REF FCACD-4FE20",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1
+          },
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 2,
+            "NORMAL": 3
+          },
+          "material": 1
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "slab",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.92,
+          0.92,
+          0.9,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.8
+      }
+    },
+    {
+      "name": "notice",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.75,
+          0.05,
+          0.05,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.6
+      }
+    }
+  ],
+  "images": null,
+  "skins": null,
+  "scenes": [
+    {
+      "name": "BULK DOWNLOADS ARE NOT ALLOWED. INNERSCENE.COM/TOOLS/LIBRARY. REF FCACD-4FE20",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "accessors_count": 4
+}

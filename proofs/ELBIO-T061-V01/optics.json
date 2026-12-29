@@ -1,0 +1,56 @@
+{
+  "isolated_bank_sha256": "bf2b56beae66169e76d51f47c6e7f587efeac5b27b7d5d45c369ecb058fb88eb",
+  "source_bank_sha256": "b17afa2c9147be3d3ef56c4937c7df39a036374683afdfcfaa98f758bb484056",
+  "pages": {
+    "77": {
+      "name": "Coat underfur",
+      "roughness_proxy": 0.78,
+      "normal_amplitude_proxy": 0.06,
+      "ao_proxy": 0.97,
+      "sha256": "e6cab2c5feb0f988b0778ac816198a41a781bd9dc323588566370924737e6311"
+    },
+    "78": {
+      "name": "Tail plume and throat mantle",
+      "roughness_proxy": 0.82,
+      "normal_amplitude_proxy": 0.078,
+      "ao_proxy": 0.97,
+      "sha256": "29abaf3ad7bae3abacd8714f5636f55c7b25e847da26081b60e6e1e2a2a31545"
+    },
+    "79": {
+      "name": "Face and ear short coat",
+      "roughness_proxy": 0.64,
+      "normal_amplitude_proxy": 0.038,
+      "ao_proxy": 0.99,
+      "sha256": "be37e91bbaa3e570e8bbdd9bad1fba1e96ae079913c7a2081ae6b1759c63ab49"
+    },
+    "80": {
+      "name": "Dark lower legs and paws",
+      "roughness_proxy": 0.72,
+      "normal_amplitude_proxy": 0.04,
+      "ao_proxy": 0.98,
+      "sha256": "89947b9d8fbdce87e68497ab1c67d4379b67372c32dfcccb68218225b65a6faa"
+    },
+    "81": {
+      "name": "Small facial dark/muzzle art proxy",
+      "roughness_proxy": 0.46,
+      "normal_amplitude_proxy": 0.014,
+      "ao_proxy": 0.99,
+      "sha256": "ff6c7d4cd6b21c9c3df9141ddb68b8ff37187092169673fc2a03a049c9a7e59c"
+    },
+    "82": {
+      "name": "Donor outer fur surface",
+      "roughness_proxy": 0.82,
+      "normal_amplitude_proxy": 0.078,
+      "ao_proxy": 0.97,
+      "sha256": "29abaf3ad7bae3abacd8714f5636f55c7b25e847da26081b60e6e1e2a2a31545"
+    },
+    "83": {
+      "name": "Art guard hair geometry",
+      "roughness_proxy": 0.77,
+      "normal_amplitude_proxy": 0.042,
+      "ao_proxy": 0.99,
+      "sha256": "f6e3e742238ccb5c3cdfe54d15fc0e51a2fe86bfad2c7a5d9b36661bccd059d9"
+    }
+  },
+  "scope": "Isolated native art approximation of fur/short coat/muzzle optics; not measured fox optical constants, source bank unmodified; packed source PBR texture retained in Blender."
+}

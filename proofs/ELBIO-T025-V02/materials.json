@@ -1,0 +1,104 @@
+{
+  "pages": [
+    {
+      "page": 66,
+      "organ": "leaf",
+      "roughness": 0.4,
+      "micro_depth_m": 0.00018,
+      "repeat_m": 0.035,
+      "sha256": "fab7b70523e4bb27b7857d045fff724ec83d509401dd5280d9601994fab422a5"
+    },
+    {
+      "page": 67,
+      "organ": "stem",
+      "roughness": 0.6,
+      "micro_depth_m": 0.0001,
+      "repeat_m": 0.02,
+      "sha256": "185e29ae79e6655b27b202309877eb84b1d71ad57ed61e89e80be489bdf4c8b7"
+    },
+    {
+      "page": 68,
+      "organ": "vein",
+      "roughness": 0.57,
+      "micro_depth_m": 8e-05,
+      "repeat_m": 0.02,
+      "sha256": "2311d47fef0323e979b2126eec992f837c71b27cf33d153e0f083edb05ba140b"
+    },
+    {
+      "page": 69,
+      "organ": "sepal",
+      "roughness": 0.31,
+      "micro_depth_m": 4.5e-05,
+      "repeat_m": 0.01,
+      "sha256": "b7a0b44615b616e26ce7311a4037e64527af83b4041dac31c9e2ab8d6180049b"
+    },
+    {
+      "page": 70,
+      "organ": "keel",
+      "roughness": 0.36,
+      "micro_depth_m": 5e-05,
+      "repeat_m": 0.01,
+      "sha256": "6ac04c650eac766df13ae5e12f5c641523316610e0f4df84801fdcd6acbf101c"
+    },
+    {
+      "page": 71,
+      "organ": "pollen",
+      "roughness": 0.76,
+      "micro_depth_m": 8e-05,
+      "repeat_m": 0.006,
+      "sha256": "5b0ccffe84ce11680fe9c853438d90a6fbf00d55efd5f83b212a3da66e1a8cfa"
+    },
+    {
+      "page": 72,
+      "organ": "follicle",
+      "roughness": 0.54,
+      "micro_depth_m": 0.00012,
+      "repeat_m": 0.015,
+      "sha256": "ccdebea6c0c9a37c9bea2b0529f9eaafab44cfe8f016b140de89972e54b8d566"
+    },
+    {
+      "page": 73,
+      "organ": "floret",
+      "roughness": 0.45,
+      "micro_depth_m": 5e-05,
+      "repeat_m": 0.008,
+      "sha256": "85cdf5f03effc78f9a4a758cf784db0d64345748eb1812aa6d54ebadf7fe81fe"
+    },
+    {
+      "page": 74,
+      "organ": "bract",
+      "roughness": 0.76,
+      "micro_depth_m": 0.00015,
+      "repeat_m": 0.012,
+      "sha256": "2da9b21268989537fae538d3dd9d4b5889247e6102da3ff19e99f38de7811017"
+    },
+    {
+      "page": 75,
+      "organ": "pod",
+      "roughness": 0.68,
+      "micro_depth_m": 0.00012,
+      "repeat_m": 0.015,
+      "sha256": "3c529b63359211d891d8632ee312679178d3d563551062907e4314ba81b42594"
+    },
+    {
+      "page": 76,
+      "organ": "dryleaf",
+      "roughness": 0.76,
+      "micro_depth_m": 0.00018,
+      "repeat_m": 0.035,
+      "sha256": "5c660f0dfcfdf5450030a443cca4818370257b70addd92bfcf3ddbea9f4e8da4"
+    },
+    {
+      "page": 77,
+      "organ": "bud",
+      "roughness": 0.5,
+      "micro_depth_m": 0.0001,
+      "repeat_m": 0.014,
+      "sha256": "2f5e247f36dd76a18622f101cb82d4444fd4712e76c7b45b0cc444c72645bf7a"
+    }
+  ],
+  "source_bank_sha256": "70ddce6e5e81584a78b83236f616128e259f2de7e16299427a263bcec404358a",
+  "isolated_bank_sha256": "4c4353657730989336faf3b93e1cd4709361a8f1b1be85ee2b1782b0971d3be6",
+  "source_stock_66_pages_exact": true,
+  "scope": "authored optical proxy pages; no source photo or measured leaf BRDF; temporary isolated role IDs not production"
+}
