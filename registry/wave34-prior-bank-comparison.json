@@ -1,0 +1,16 @@
+{
+  "0": {
+    "changed_rgb_pixels": 124586,
+    "previous_bank_on": "d94f9df64c1386863514a24a4a8dce9eae9b42bf1c4196093b3a07c237064084",
+    "previous_bank_off": "32aee5307ce970f144b443c762b7e24894476f8fb6ba54cce38953fda5527ff8",
+    "revised_bank_on": "b98719ac7b01142c3275151e358f3b23665350c79110caf5ce46012ad60af596",
+    "revised_bank_off": "32aee5307ce970f144b443c762b7e24894476f8fb6ba54cce38953fda5527ff8"
+  },
+  "1": {
+    "changed_rgb_pixels": 363572,
+    "previous_bank_on": "ac680c5b6a63d293324c0e0b1f30202e9e5fd41de9e95744f5296fe540d4fc46",
+    "previous_bank_off": "3d26bcb60a18d9f2508b3841a02657a5e84ccbcd64d386fa69d966521a8f953f",
+    "revised_bank_on": "caa4fce15aa693e750b0b7aceabc4188346250e0da0dc4d1dea69b129af06a46",
+    "revised_bank_off": "3d26bcb60a18d9f2508b3841a02657a5e84ccbcd64d386fa69d966521a8f953f"
+  }
+}

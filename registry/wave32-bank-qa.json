@@ -1,0 +1,162 @@
+{
+  "isolated_roles": {
+    "71": {
+      "sha256": "90a0d82b2142d2e6c0d3a47e44f2b698ad343630d59c85d332a720ae0602fbae",
+      "surface": "older bark longitudinal striae and irregular ridges",
+      "rgba_ranges": [
+        [
+          110,
+          146
+        ],
+        [
+          123,
+          133
+        ],
+        [
+          182,
+          195
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "72": {
+      "sha256": "a255c8dca5ab8958ebce2c897b86946206eef465e1d27c1c275024b5e6d96216",
+      "surface": "young woody twig and smooth spine cuticle",
+      "rgba_ranges": [
+        [
+          122,
+          134
+        ],
+        [
+          127,
+          129
+        ],
+        [
+          134,
+          147
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "73": {
+      "sha256": "c32ecc067917cba989003b2bf2a6b51743ac70af1aee8e7a3e2c4325478e0ddb",
+      "surface": "glabrous glossy adaxial leaf microcell relief",
+      "rgba_ranges": [
+        [
+          123,
+          133
+        ],
+        [
+          125,
+          131
+        ],
+        [
+          88,
+          101
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "74": {
+      "sha256": "97dac4057fe117d5577d2f46e270425b00b135c438d11cfc2dbc4ad0987cae2e",
+      "surface": "pale abaxial leaf relief and fine veins",
+      "rgba_ranges": [
+        [
+          123,
+          133
+        ],
+        [
+          125,
+          131
+        ],
+        [
+          142,
+          154
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "75": {
+      "sha256": "d154df68e1481c81d49ae45b43fa74a84e91ff9a32fa44d9a2ec0da362af22fb",
+      "surface": "petiole and pedicel longitudinal fibre proxy",
+      "rgba_ranges": [
+        [
+          122,
+          134
+        ],
+        [
+          127,
+          129
+        ],
+        [
+          129,
+          142
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "76": {
+      "sha256": "fb3aa59f371b515ac49841490034d9856774072d0a3b22b7536dcd371dfedfe0",
+      "surface": "dark red haw pome smooth cuticle pore proxy",
+      "rgba_ranges": [
+        [
+          126,
+          130
+        ],
+        [
+          127,
+          129
+        ],
+        [
+          47,
+          60
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "77": {
+      "sha256": "ecb749e2863b63cec5131601a94f56be0e27aeb8762871f3b55c5c2a98b38350",
+      "surface": "dry persistent calyx relief",
+      "rgba_ranges": [
+        [
+          112,
+          144
+        ],
+        [
+          122,
+          134
+        ],
+        [
+          167,
+          180
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    }
+  },
+  "unchanged_prior_pages": 71,
+  "source_sha256": "78db014ba58e863dbf8b9caaeb818d7262e341e5c8b268b58edf10ffe38c23c1",
+  "output_sha256": "3f7bbf67d7a7abfcb4f800dac1bb03b28e5b4aaaf4c6f223cae0fedb85b7d099",
+  "material_scope": "Role-specific periodic external relief, roughness and AO proxies. Independent upper and lower leaf faces. No measured BRDF, transmission or histology."
+}

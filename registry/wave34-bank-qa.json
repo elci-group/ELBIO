@@ -1,0 +1,162 @@
+{
+  "isolated_roles": {
+    "71": {
+      "sha256": "00ed7cbcc661ba4989c405e2e04e248be94d55b075b98e3335c6bc352e73a149",
+      "surface": "forewing overlapping scale ridges",
+      "rgba_ranges": [
+        [
+          117,
+          139
+        ],
+        [
+          124,
+          132
+        ],
+        [
+          131,
+          144
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "72": {
+      "sha256": "1dc8b2e144f7cacadbcd6613a5be6ece0530e66a3ab009e903cf25bde6fdb37d",
+      "surface": "dark pigmented scale longitudinal ridges",
+      "rgba_ranges": [
+        [
+          110,
+          146
+        ],
+        [
+          122,
+          134
+        ],
+        [
+          85,
+          98
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "73": {
+      "sha256": "ef04d82d1715ca84904ec4511cb8567c84ebbe465e4fa2dd6e1739357c15a07f",
+      "surface": "sparse hindwing scales and compliant cuticular film",
+      "rgba_ranges": [
+        [
+          125,
+          131
+        ],
+        [
+          126,
+          130
+        ],
+        [
+          144,
+          157
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "74": {
+      "sha256": "9222e26470e56ee6102401494b75db3734dc7f90bcb364369f31d140f0c7ea13",
+      "surface": "pale piliform scale aligned striation",
+      "rgba_ranges": [
+        [
+          112,
+          144
+        ],
+        [
+          125,
+          131
+        ],
+        [
+          190,
+          203
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "75": {
+      "sha256": "cef02806c5366d08847c9c9dba403e6443e6757542e8cfb3fb12f6f825493195",
+      "surface": "vein and appendage-joint longitudinal cuticle",
+      "rgba_ranges": [
+        [
+          122,
+          134
+        ],
+        [
+          127,
+          129
+        ],
+        [
+          116,
+          129
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "76": {
+      "sha256": "6bcd1effc8cf1db32c2fc862a1d33bed40dd502ea32da6e44e1d5190ee31aff6",
+      "surface": "sclerite exterior and leg annulations",
+      "rgba_ranges": [
+        [
+          123,
+          133
+        ],
+        [
+          123,
+          133
+        ],
+        [
+          93,
+          106
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "77": {
+      "sha256": "11b6ffdd8cb7e6017a31fd8a8ef3091f236812b63ba57038e4cc50f583e116e0",
+      "surface": "compound eye staggered corneal facet proxy",
+      "rgba_ranges": [
+        [
+          125,
+          131
+        ],
+        [
+          125,
+          131
+        ],
+        [
+          53,
+          62
+        ],
+        [
+          248,
+          251
+        ]
+      ]
+    }
+  },
+  "unchanged_prior_pages": 71,
+  "source_sha256": "78db014ba58e863dbf8b9caaeb818d7262e341e5c8b268b58edf10ffe38c23c1",
+  "output_sha256": "b0c064a076eb180d163b81225d92c24a3bc6db2c881d6c7aa12c201675cd5777",
+  "material_scope": "Role-specific periodic external relief, roughness and AO proxies. Original external lepidopteran proxy profiles. No measured BRDF, transmission or histology."
+}

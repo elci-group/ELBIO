@@ -1,0 +1,632 @@
+{
+  "asset_id": "ELBIO-T024-V01",
+  "collection": "ELBIO-T024-V01 | lesser trefoil",
+  "master_sha256": "f9d5d46e73a662fde0f9c47760cb6ca66678fbd9d97af1746a9691078409eba5",
+  "source_geometry_uv_role_digest": "9f8bdcabdb6a53ce34e6bfc419b159489d41e7fba0be72ec351d2578a59a006f",
+  "mesh_objects": 36,
+  "triangles": 187238,
+  "closed_components": 2033,
+  "nonpositive_volume_components": 0,
+  "role_counts": {
+    "74": 34356,
+    "75": 23408,
+    "76": 40656,
+    "77": 19848,
+    "73": 30624,
+    "71": 5610,
+    "72": 32736
+  },
+  "bounds_min_m": [
+    -0.08115667849779129,
+    -0.05896100029349327,
+    -0.03551183640956879
+  ],
+  "bounds_max_m": [
+    0.07860343158245087,
+    0.05444665625691414,
+    0.06537406891584396
+  ],
+  "meshes": [
+    {
+      "name": "Axillary head 00 | flowering",
+      "vertices": 7998,
+      "triangles": 15368,
+      "closed_components": 157,
+      "component_volume_min_m3": 1.0383952933871484e-12,
+      "component_volume_max_m3": 1.456745490728296e-10,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 2.999375513600465e-10,
+      "min_double_UV_area": 2.9995450556131204e-10,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "74": 4552,
+        "75": 3952,
+        "76": 6864
+      }
+    },
+    {
+      "name": "Axillary head 01 | flowering",
+      "vertices": 6770,
+      "triangles": 13008,
+      "closed_components": 133,
+      "component_volume_min_m3": 1.038176488185465e-12,
+      "component_volume_max_m3": 1.5132723408490102e-10,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 2.999055120642842e-10,
+      "min_double_UV_area": 2.999039603945379e-10,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "74": 3856,
+        "75": 3344,
+        "76": 5808
+      }
+    },
+    {
+      "name": "Axillary head 02 | flowering",
+      "vertices": 7384,
+      "triangles": 14188,
+      "closed_components": 145,
+      "component_volume_min_m3": 1.0384322664897875e-12,
+      "component_volume_max_m3": 1.4853246638030225e-10,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 2.9993663018680616e-10,
+      "min_double_UV_area": 2.9995805259055935e-10,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "74": 4204,
+        "75": 3648,
+        "76": 6336
+      }
+    },
+    {
+      "name": "Axillary head 03 | spent",
+      "vertices": 7998,
+      "triangles": 15368,
+      "closed_components": 157,
+      "component_volume_min_m3": 1.038359984813546e-12,
+      "component_volume_max_m3": 1.50043769396132e-10,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 2.9994196679880636e-10,
+      "min_double_UV_area": 2.99955278631789e-10,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "74": 4552,
+        "77": 10816
+      }
+    },
+    {
+      "name": "Axillary head 04 | flowering",
+      "vertices": 5542,
+      "triangles": 10648,
+      "closed_components": 109,
+      "component_volume_min_m3": 1.0382456728801684e-12,
+      "component_volume_max_m3": 1.3449702523190053e-10,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 2.999072808964327e-10,
+      "min_double_UV_area": 2.999437053120013e-10,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "74": 3160,
+        "75": 2736,
+        "76": 4752
+      }
+    },
+    {
+      "name": "Axillary head 05 | flowering",
+      "vertices": 6770,
+      "triangles": 13008,
+      "closed_components": 133,
+      "component_volume_min_m3": 1.0384152637489555e-12,
+      "component_volume_max_m3": 1.3429409576856318e-10,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 2.9993556858312343e-10,
+      "min_double_UV_area": 2.9996166783190757e-10,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "74": 3856,
+        "75": 3344,
+        "76": 5808
+      }
+    },
+    {
+      "name": "Axillary head 06 | flowering",
+      "vertices": 6156,
+      "triangles": 11828,
+      "closed_components": 121,
+      "component_volume_min_m3": 1.0382799404620914e-12,
+      "component_volume_max_m3": 1.469379837566376e-10,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 2.998925355594376e-10,
+      "min_double_UV_area": 2.999120548971792e-10,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "74": 3508,
+        "75": 3040,
+        "76": 5280
+      }
+    },
+    {
+      "name": "Axillary head 07 | spent",
+      "vertices": 4928,
+      "triangles": 9468,
+      "closed_components": 97,
+      "component_volume_min_m3": 1.0384370269646946e-12,
+      "component_volume_max_m3": 1.3615698630776744e-10,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 2.9994757909435594e-10,
+      "min_double_UV_area": 2.99957575105853e-10,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "74": 2812,
+        "77": 6656
+      }
+    },
+    {
+      "name": "Axillary head 08 | flowering",
+      "vertices": 6770,
+      "triangles": 13008,
+      "closed_components": 133,
+      "component_volume_min_m3": 1.0383313519602614e-12,
+      "component_volume_max_m3": 1.499284968965182e-10,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 2.9992632365123836e-10,
+      "min_double_UV_area": 2.9994406910987284e-10,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "74": 3856,
+        "75": 3344,
+        "76": 5808
+      }
+    },
+    {
+      "name": "Crown | slender primary and fibrous laterals",
+      "vertices": 1274,
+      "triangles": 2376,
+      "closed_components": 43,
+      "component_volume_min_m3": 7.00748756601991e-12,
+      "component_volume_max_m3": 1.3800457358087943e-08,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 2.2499083241174818e-10,
+      "min_double_UV_area": 2.2499998863204397e-10,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "77": 2376
+      }
+    },
+    {
+      "name": "Leaf 00 | 3 serrate notched blades",
+      "vertices": 1546,
+      "triangles": 2952,
+      "closed_components": 35,
+      "component_volume_min_m3": 5.451965324473429e-13,
+      "component_volume_max_m3": 2.03476506404362e-09,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 4.198662733978333e-11,
+      "min_double_UV_area": 4.199040179176761e-11,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "73": 1392,
+        "71": 72,
+        "72": 1488
+      }
+    },
+    {
+      "name": "Leaf 01 | 3 serrate notched blades",
+      "vertices": 1546,
+      "triangles": 2952,
+      "closed_components": 35,
+      "component_volume_min_m3": 5.015381269788846e-13,
+      "component_volume_max_m3": 1.8013161031581095e-09,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 4.1984884480020084e-11,
+      "min_double_UV_area": 4.199040179176761e-11,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "73": 1392,
+        "71": 72,
+        "72": 1488
+      }
+    },
+    {
+      "name": "Leaf 02 | 3 serrate notched blades",
+      "vertices": 1546,
+      "triangles": 2952,
+      "closed_components": 35,
+      "component_volume_min_m3": 4.975443655228226e-13,
+      "component_volume_max_m3": 1.821855072139163e-09,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 4.1980116724853837e-11,
+      "min_double_UV_area": 4.199040179176761e-11,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "73": 1392,
+        "71": 72,
+        "72": 1488
+      }
+    },
+    {
+      "name": "Leaf 03 | 3 serrate notched blades",
+      "vertices": 1546,
+      "triangles": 2952,
+      "closed_components": 35,
+      "component_volume_min_m3": 5.179175402934243e-13,
+      "component_volume_max_m3": 1.3163867654779489e-09,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 4.1978023222234695e-11,
+      "min_double_UV_area": 4.199040179176761e-11,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "73": 1392,
+        "71": 72,
+        "72": 1488
+      }
+    },
+    {
+      "name": "Leaf 04 | 3 serrate notched blades",
+      "vertices": 1546,
+      "triangles": 2952,
+      "closed_components": 35,
+      "component_volume_min_m3": 5.911237583014822e-13,
+      "component_volume_max_m3": 1.4616682449529193e-09,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 4.196935295512819e-11,
+      "min_double_UV_area": 4.199040179176761e-11,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "73": 1392,
+        "71": 72,
+        "72": 1488
+      }
+    },
+    {
+      "name": "Leaf 05 | 3 serrate notched blades",
+      "vertices": 1546,
+      "triangles": 2952,
+      "closed_components": 35,
+      "component_volume_min_m3": 6.739060153054942e-13,
+      "component_volume_max_m3": 1.8619893130456845e-09,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 4.196695107630086e-11,
+      "min_double_UV_area": 4.199040179176761e-11,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "73": 1392,
+        "71": 72,
+        "72": 1488
+      }
+    },
+    {
+      "name": "Leaf 06 | 3 serrate notched blades",
+      "vertices": 1546,
+      "triangles": 2952,
+      "closed_components": 35,
+      "component_volume_min_m3": 5.34964655335468e-13,
+      "component_volume_max_m3": 2.0439728712967194e-09,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 4.198689176388257e-11,
+      "min_double_UV_area": 4.199040179176761e-11,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "73": 1392,
+        "71": 72,
+        "72": 1488
+      }
+    },
+    {
+      "name": "Leaf 07 | 3 serrate notched blades",
+      "vertices": 1546,
+      "triangles": 2952,
+      "closed_components": 35,
+      "component_volume_min_m3": 5.02049228631503e-13,
+      "component_volume_max_m3": 1.7803627796760436e-09,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 4.198391673862205e-11,
+      "min_double_UV_area": 4.199040179176761e-11,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "73": 1392,
+        "71": 72,
+        "72": 1488
+      }
+    },
+    {
+      "name": "Leaf 08 | 3 serrate notched blades",
+      "vertices": 1546,
+      "triangles": 2952,
+      "closed_components": 35,
+      "component_volume_min_m3": 5.212790865230212e-13,
+      "component_volume_max_m3": 1.9462433852241583e-09,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 4.197403184809422e-11,
+      "min_double_UV_area": 4.199040179176761e-11,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "73": 1392,
+        "71": 72,
+        "72": 1488
+      }
+    },
+    {
+      "name": "Leaf 09 | 3 serrate notched blades",
+      "vertices": 1546,
+      "triangles": 2952,
+      "closed_components": 35,
+      "component_volume_min_m3": 6.511903522056373e-13,
+      "component_volume_max_m3": 2.3764700461999076e-09,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 4.198291619681393e-11,
+      "min_double_UV_area": 4.199040179176761e-11,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "73": 1392,
+        "71": 72,
+        "72": 1488
+      }
+    },
+    {
+      "name": "Leaf 10 | 3 serrate notched blades",
+      "vertices": 1546,
+      "triangles": 2952,
+      "closed_components": 35,
+      "component_volume_min_m3": 4.651860636050329e-13,
+      "component_volume_max_m3": 1.4184771213073513e-09,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 4.196815799395924e-11,
+      "min_double_UV_area": 4.199040179176761e-11,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "73": 1392,
+        "71": 72,
+        "72": 1488
+      }
+    },
+    {
+      "name": "Leaf 11 | 3 serrate notched blades",
+      "vertices": 1546,
+      "triangles": 2952,
+      "closed_components": 35,
+      "component_volume_min_m3": 5.192906947732634e-13,
+      "component_volume_max_m3": 2.0853892220542524e-09,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 4.1978439675833034e-11,
+      "min_double_UV_area": 4.199040179176761e-11,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "73": 1392,
+        "71": 72,
+        "72": 1488
+      }
+    },
+    {
+      "name": "Leaf 12 | 3 serrate notched blades",
+      "vertices": 1546,
+      "triangles": 2952,
+      "closed_components": 35,
+      "component_volume_min_m3": 5.893202473114999e-13,
+      "component_volume_max_m3": 1.5117612920676322e-09,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 4.198687750833431e-11,
+      "min_double_UV_area": 4.199040179176761e-11,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "73": 1392,
+        "71": 72,
+        "72": 1488
+      }
+    },
+    {
+      "name": "Leaf 13 | 3 serrate notched blades",
+      "vertices": 1546,
+      "triangles": 2952,
+      "closed_components": 35,
+      "component_volume_min_m3": 5.353078991775288e-13,
+      "component_volume_max_m3": 1.3942720815554717e-09,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 4.198282172955198e-11,
+      "min_double_UV_area": 4.199040179176761e-11,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "73": 1392,
+        "71": 72,
+        "72": 1488
+      }
+    },
+    {
+      "name": "Leaf 14 | 3 serrate notched blades",
+      "vertices": 1546,
+      "triangles": 2952,
+      "closed_components": 35,
+      "component_volume_min_m3": 6.205643520996496e-13,
+      "component_volume_max_m3": 1.8000849488366763e-09,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 4.197987603026593e-11,
+      "min_double_UV_area": 4.199040179176761e-11,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "73": 1392,
+        "71": 72,
+        "72": 1488
+      }
+    },
+    {
+      "name": "Leaf 15 | 3 serrate notched blades",
+      "vertices": 1546,
+      "triangles": 2952,
+      "closed_components": 35,
+      "component_volume_min_m3": 4.894031350841493e-13,
+      "component_volume_max_m3": 2.074041312181174e-09,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 4.197582443720166e-11,
+      "min_double_UV_area": 4.199040179176761e-11,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "73": 1392,
+        "71": 72,
+        "72": 1488
+      }
+    },
+    {
+      "name": "Leaf 16 | 3 serrate notched blades",
+      "vertices": 1546,
+      "triangles": 2952,
+      "closed_components": 35,
+      "component_volume_min_m3": 5.098096557380327e-13,
+      "component_volume_max_m3": 1.2129897251996407e-09,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 4.196606912013853e-11,
+      "min_double_UV_area": 4.199040179176761e-11,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "73": 1392,
+        "71": 72,
+        "72": 1488
+      }
+    },
+    {
+      "name": "Leaf 17 | 3 serrate notched blades",
+      "vertices": 1546,
+      "triangles": 2952,
+      "closed_components": 35,
+      "component_volume_min_m3": 6.235218602333639e-13,
+      "component_volume_max_m3": 2.052471745431143e-09,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 4.198723996796935e-11,
+      "min_double_UV_area": 4.199040179176761e-11,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "73": 1392,
+        "71": 72,
+        "72": 1488
+      }
+    },
+    {
+      "name": "Leaf 18 | 3 serrate notched blades",
+      "vertices": 1546,
+      "triangles": 2952,
+      "closed_components": 35,
+      "component_volume_min_m3": 4.974420911058649e-13,
+      "component_volume_max_m3": 1.2475658143925778e-09,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 4.198473424360767e-11,
+      "min_double_UV_area": 4.199040179176761e-11,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "73": 1392,
+        "71": 72,
+        "72": 1488
+      }
+    },
+    {
+      "name": "Leaf 19 | 3 serrate notched blades",
+      "vertices": 1546,
+      "triangles": 2952,
+      "closed_components": 35,
+      "component_volume_min_m3": 5.770238251530753e-13,
+      "component_volume_max_m3": 2.2229014131977054e-09,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 4.197439333570141e-11,
+      "min_double_UV_area": 4.199040179176761e-11,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "73": 1392,
+        "71": 72,
+        "72": 1488
+      }
+    },
+    {
+      "name": "Leaf 20 | 3 serrate notched blades",
+      "vertices": 1546,
+      "triangles": 2952,
+      "closed_components": 35,
+      "component_volume_min_m3": 5.381841987106845e-13,
+      "component_volume_max_m3": 1.8878764642930925e-09,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 4.1978537077528765e-11,
+      "min_double_UV_area": 4.199040179176761e-11,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "73": 1392,
+        "71": 72,
+        "72": 1488
+      }
+    },
+    {
+      "name": "Leaf 21 | 3 serrate notched blades",
+      "vertices": 1546,
+      "triangles": 2952,
+      "closed_components": 35,
+      "component_volume_min_m3": 4.890816009224731e-13,
+      "component_volume_max_m3": 1.4931089706734493e-09,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 4.19725700001208e-11,
+      "min_double_UV_area": 4.199040179176761e-11,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "73": 1392,
+        "71": 72,
+        "72": 1488
+      }
+    },
+    {
+      "name": "Non-rooting shoot 00",
+      "vertices": 508,
+      "triangles": 980,
+      "closed_components": 9,
+      "component_volume_min_m3": 1.2253211821166454e-10,
+      "component_volume_max_m3": 3.0076658790912934e-08,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 8.660082601012894e-09,
+      "min_double_UV_area": 8.660254170038365e-09,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "71": 980
+      }
+    },
+    {
+      "name": "Non-rooting shoot 01",
+      "vertices": 587,
+      "triangles": 1134,
+      "closed_components": 10,
+      "component_volume_min_m3": 1.2769828297688724e-10,
+      "component_volume_max_m3": 2.8023182757745607e-08,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 8.66004974324701e-09,
+      "min_double_UV_area": 8.660254170038365e-09,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "71": 1134
+      }
+    },
+    {
+      "name": "Non-rooting shoot 02",
+      "vertices": 494,
+      "triangles": 956,
+      "closed_components": 8,
+      "component_volume_min_m3": 1.276840312136091e-10,
+      "component_volume_max_m3": 2.9377904348412765e-08,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 8.660146748059337e-09,
+      "min_double_UV_area": 8.660254170038365e-09,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "71": 956
+      }
+    },
+    {
+      "name": "Non-rooting shoot 03",
+      "vertices": 494,
+      "triangles": 956,
+      "closed_components": 8,
+      "component_volume_min_m3": 1.3297956432934855e-10,
+      "component_volume_max_m3": 2.4439013981088705e-08,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 8.660041661190295e-09,
+      "min_double_UV_area": 8.660254170038365e-09,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "71": 956
+      }
+    }
+  ],
+  "scope": "Independent fresh Blender reopen, exact finite world-space mesh/metric UV, manifold and per-component orientation; not optical/lifecycle/site/production qualification."
+}

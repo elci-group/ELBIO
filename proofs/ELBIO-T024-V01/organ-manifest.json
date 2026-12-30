@@ -1,0 +1,1336 @@
+{
+  "asset_id": "ELBIO-T024-V01",
+  "shoots": [
+    {
+      "object": "Non-rooting shoot 00",
+      "nodes": 6
+    },
+    {
+      "object": "Non-rooting shoot 01",
+      "nodes": 6
+    },
+    {
+      "object": "Non-rooting shoot 02",
+      "nodes": 5
+    },
+    {
+      "object": "Non-rooting shoot 03",
+      "nodes": 5
+    }
+  ],
+  "leaves": [
+    {
+      "object": "Leaf 00 | 3 serrate notched blades",
+      "leaflet_mm": [
+        8.20692860448677,
+        8.500994531661993,
+        6.251330332554249
+      ],
+      "petiolule_mm": [
+        0.3796217913345291,
+        2.2281448356460056,
+        0.4631925846333894
+      ],
+      "petiole_mm": 4.434382872828154,
+      "node_m": [
+        0.005384559743106365,
+        0.007452850230038166,
+        0.003262757556512952
+      ]
+    },
+    {
+      "object": "Leaf 01 | 3 serrate notched blades",
+      "leaflet_mm": [
+        5.3462036636277395,
+        7.822812797837519,
+        8.091744845707215
+      ],
+      "petiolule_mm": [
+        0.6780630655424794,
+        1.9636622085749746,
+        0.3385135826060481
+      ],
+      "petiole_mm": 2.021255091177116,
+      "node_m": [
+        0.017691347748041153,
+        0.016981903463602066,
+        0.008090853691101074
+      ]
+    },
+    {
+      "object": "Leaf 02 | 3 serrate notched blades",
+      "leaflet_mm": [
+        8.040264542045461,
+        5.825791802670493,
+        7.820210034366849
+      ],
+      "petiolule_mm": [
+        0.6683827542847983,
+        1.6500982252204157,
+        0.650404188869516
+      ],
+      "petiole_mm": 3.6567479414296886,
+      "node_m": [
+        0.029238609597086906,
+        0.01987447589635849,
+        0.010515564121305943
+      ]
+    },
+    {
+      "object": "Leaf 03 | 3 serrate notched blades",
+      "leaflet_mm": [
+        6.317891361996803,
+        5.887759344894176,
+        7.611730830695473
+      ],
+      "petiolule_mm": [
+        0.5601696383716372,
+        2.0291805471036533,
+        0.4625013788584563
+      ],
+      "petiole_mm": 3.4747652547024837,
+      "node_m": [
+        0.042951539158821106,
+        0.02216845005750656,
+        0.014204814098775387
+      ]
+    },
+    {
+      "object": "Leaf 04 | 3 serrate notched blades",
+      "leaflet_mm": [
+        6.577772435780735,
+        6.8250988167101525,
+        7.443972914128826
+      ],
+      "petiolule_mm": [
+        0.38599636966893874,
+        1.5985502083894425,
+        0.42694582448710733
+      ],
+      "petiole_mm": 4.639997651372166,
+      "node_m": [
+        0.05474305897951126,
+        0.021164024248719215,
+        0.021234732121229172
+      ]
+    },
+    {
+      "object": "Leaf 05 | 3 serrate notched blades",
+      "leaflet_mm": [
+        7.811582427674333,
+        8.9492510465347,
+        7.89960903966914
+      ],
+      "petiolule_mm": [
+        0.4486650311086524,
+        1.618286573636771,
+        0.6297128114189613
+      ],
+      "petiole_mm": 3.415656358835199,
+      "node_m": [
+        0.06972061097621918,
+        0.014879642985761166,
+        0.03565185144543648
+      ]
+    },
+    {
+      "object": "Leaf 06 | 3 serrate notched blades",
+      "leaflet_mm": [
+        8.610972852482243,
+        5.578882996063825,
+        7.087057583826465
+      ],
+      "petiolule_mm": [
+        0.5215891169587132,
+        1.7377317486444055,
+        0.5437607236976554
+      ],
+      "petiole_mm": 3.4847417294046283,
+      "node_m": [
+        -0.0017331631388515234,
+        0.006346535868942738,
+        0.003650355152785778
+      ]
+    },
+    {
+      "object": "Leaf 07 | 3 serrate notched blades",
+      "leaflet_mm": [
+        6.356393058564469,
+        5.800949546460358,
+        8.134366986621973
+      ],
+      "petiolule_mm": [
+        0.6159642017525936,
+        2.1234400437261276,
+        0.5974347059650954
+      ],
+      "petiole_mm": 4.1008084063219545,
+      "node_m": [
+        -0.003528257366269827,
+        0.02003416046500206,
+        0.010060482658445835
+      ]
+    },
+    {
+      "object": "Leaf 08 | 3 serrate notched blades",
+      "leaflet_mm": [
+        8.103818092815684,
+        9.074948579088002,
+        5.652079134597411
+      ],
+      "petiolule_mm": [
+        0.39468448540646933,
+        2.287162078354102,
+        0.5577550075712453
+      ],
+      "petiole_mm": 3.612314491420651,
+      "node_m": [
+        -0.006322828121483326,
+        0.030308961868286133,
+        0.01462532952427864
+      ]
+    },
+    {
+      "object": "Leaf 09 | 3 serrate notched blades",
+      "leaflet_mm": [
+        8.348001685012337,
+        9.01846815001154,
+        7.710487598110444
+      ],
+      "petiolule_mm": [
+        0.44330903669142446,
+        2.267843092508155,
+        0.34249889170833775
+      ],
+      "petiole_mm": 3.8267291023349035,
+      "node_m": [
+        -0.016579337418079376,
+        0.03752903640270233,
+        0.021868877112865448
+      ]
+    },
+    {
+      "object": "Leaf 10 | 3 serrate notched blades",
+      "leaflet_mm": [
+        7.297846494781579,
+        5.88021257266086,
+        5.395459355045467
+      ],
+      "petiolule_mm": [
+        0.6324997163321197,
+        1.776092824708908,
+        0.354212919998078
+      ],
+      "petiole_mm": 3.7465510476799997,
+      "node_m": [
+        -0.02742602489888668,
+        0.04148368164896965,
+        0.03268248587846756
+      ]
+    },
+    {
+      "object": "Leaf 11 | 3 serrate notched blades",
+      "leaflet_mm": [
+        6.54428554704245,
+        6.089327333620811,
+        8.552147728952034
+      ],
+      "petiolule_mm": [
+        0.5077175506811498,
+        2.011211539763389,
+        0.6085037923552891
+      ],
+      "petiole_mm": 2.1064638963768636,
+      "node_m": [
+        -0.03713681921362877,
+        0.047712959349155426,
+        0.05262616649270058
+      ]
+    },
+    {
+      "object": "Leaf 12 | 3 serrate notched blades",
+      "leaflet_mm": [
+        7.287308463947618,
+        6.98973379864967,
+        7.194624476563504
+      ],
+      "petiolule_mm": [
+        0.45308333146514795,
+        1.9378746718823137,
+        0.608172255742191
+      ],
+      "petiole_mm": 2.106240239473496,
+      "node_m": [
+        -0.0061497315764427185,
+        -0.006270069163292646,
+        0.003133558202534914
+      ]
+    },
+    {
+      "object": "Leaf 13 | 3 serrate notched blades",
+      "leaflet_mm": [
+        6.07438256800714,
+        5.552772160123193,
+        6.906364885344054
+      ],
+      "petiolule_mm": [
+        0.5377014896048881,
+        2.290281560556023,
+        0.5946642543261156
+      ],
+      "petiole_mm": 3.2080633235995464,
+      "node_m": [
+        -0.02203233726322651,
+        -0.01442398689687252,
+        0.007889828644692898
+      ]
+    },
+    {
+      "object": "Leaf 14 | 3 serrate notched blades",
+      "leaflet_mm": [
+        6.534268711291349,
+        7.813379486777983,
+        7.706259031630071
+      ],
+      "petiolule_mm": [
+        0.4514047875756633,
+        1.5476769910536639,
+        0.38179988869159853
+      ],
+      "petiole_mm": 2.4087005735752007,
+      "node_m": [
+        -0.038760412484407425,
+        -0.017276447266340256,
+        0.010043746791779995
+      ]
+    },
+    {
+      "object": "Leaf 15 | 3 serrate notched blades",
+      "leaflet_mm": [
+        8.143734192721684,
+        5.599766959243262,
+        8.49084045928092
+      ],
+      "petiolule_mm": [
+        0.6337608752707898,
+        1.5244555066075542,
+        0.5842105402723287
+      ],
+      "petiole_mm": 4.822144278276496,
+      "node_m": [
+        -0.05489758402109146,
+        -0.01905934326350689,
+        0.01590000092983246
+      ]
+    },
+    {
+      "object": "Leaf 16 | 3 serrate notched blades",
+      "leaflet_mm": [
+        5.933993480396749,
+        6.457837315363746,
+        5.751530723411505
+      ],
+      "petiolule_mm": [
+        0.5967060491994193,
+        2.1772441645847986,
+        0.5222580835810325
+      ],
+      "petiole_mm": 3.99280855206436,
+      "node_m": [
+        -0.07178515940904617,
+        -0.013882048428058624,
+        0.029993746429681778
+      ]
+    },
+    {
+      "object": "Leaf 17 | 3 serrate notched blades",
+      "leaflet_mm": [
+        7.271030051678884,
+        8.60906246413969,
+        7.133851106795472
+      ],
+      "petiolule_mm": [
+        0.3528373697654597,
+        1.7793587820990922,
+        0.6410236270106531
+      ],
+      "petiole_mm": 2.2724066728775383,
+      "node_m": [
+        0.0005517976824194193,
+        -0.005779165308922529,
+        0.003413490019738674
+      ]
+    },
+    {
+      "object": "Leaf 18 | 3 serrate notched blades",
+      "leaflet_mm": [
+        6.388658963648695,
+        7.028761286436136,
+        5.239038160284481
+      ],
+      "petiolule_mm": [
+        0.38853318271970194,
+        1.7842613547105433,
+        0.3433081938719012
+      ],
+      "petiole_mm": 3.507029643484957,
+      "node_m": [
+        -0.0007940479554235935,
+        -0.020051732659339905,
+        0.009578305296599865
+      ]
+    },
+    {
+      "object": "Leaf 19 | 3 serrate notched blades",
+      "leaflet_mm": [
+        6.3053254174508435,
+        9.042569230853234,
+        7.706113211573899
+      ],
+      "petiolule_mm": [
+        0.6144453956645642,
+        1.9372255385183885,
+        0.5657694016539943
+      ],
+      "petiole_mm": 2.5290920693940873,
+      "node_m": [
+        0.0022071702405810356,
+        -0.032373037189245224,
+        0.014198287390172482
+      ]
+    },
+    {
+      "object": "Leaf 20 | 3 serrate notched blades",
+      "leaflet_mm": [
+        5.938170397830468,
+        6.480125003376381,
+        8.322061191831438
+      ],
+      "petiolule_mm": [
+        0.4538209905518852,
+        1.99896072905774,
+        0.49401552601557464
+      ],
+      "petiole_mm": 2.557479168198748,
+      "node_m": [
+        0.01352405920624733,
+        -0.04110674560070038,
+        0.02357812412083149
+      ]
+    },
+    {
+      "object": "Leaf 21 | 3 serrate notched blades",
+      "leaflet_mm": [
+        5.438160761230031,
+        7.543351240103085,
+        5.6227134300609345
+      ],
+      "petiolule_mm": [
+        0.4710762250026198,
+        2.1667061569712334,
+        0.5993510643103646
+      ],
+      "petiole_mm": 2.1935943727698057,
+      "node_m": [
+        0.02123451977968216,
+        -0.05027312412858009,
+        0.042252976447343826
+      ]
+    }
+  ],
+  "heads": [
+    {
+      "object": "Axillary head 00 | flowering",
+      "top_m": [
+        0.043691057711839676,
+        0.02605564333498478,
+        0.023137563839554787
+      ],
+      "flowers": 13,
+      "spent": false,
+      "peduncle_arc_mm": 10.581092055791466
+    },
+    {
+      "object": "Axillary head 01 | flowering",
+      "top_m": [
+        0.07164090126752853,
+        0.021889224648475647,
+        0.046503182500600815
+      ],
+      "flowers": 11,
+      "spent": false,
+      "peduncle_arc_mm": 14.216980910666987
+    },
+    {
+      "object": "Axillary head 02 | flowering",
+      "top_m": [
+        -0.001300020725466311,
+        0.03585393726825714,
+        0.022474005818367004
+      ],
+      "flowers": 12,
+      "spent": false,
+      "peduncle_arc_mm": 11.33463595471886
+    },
+    {
+      "object": "Axillary head 03 | spent",
+      "top_m": [
+        -0.02324056439101696,
+        0.04091367498040199,
+        0.031248731538653374
+      ],
+      "flowers": 13,
+      "spent": true,
+      "peduncle_arc_mm": 12.789267505080854
+    },
+    {
+      "object": "Axillary head 04 | flowering",
+      "top_m": [
+        -0.040426548570394516,
+        0.04748006910085678,
+        0.06150167062878609
+      ],
+      "flowers": 9,
+      "spent": false,
+      "peduncle_arc_mm": 10.291105914060442
+    },
+    {
+      "object": "Axillary head 05 | flowering",
+      "top_m": [
+        -0.04366755113005638,
+        -0.012865575961768627,
+        0.024707568809390068
+      ],
+      "flowers": 11,
+      "spent": false,
+      "peduncle_arc_mm": 18.27252194355273
+    },
+    {
+      "object": "Axillary head 06 | flowering",
+      "top_m": [
+        -0.07412668317556381,
+        -0.012211027555167675,
+        0.04094221442937851
+      ],
+      "flowers": 10,
+      "spent": false,
+      "peduncle_arc_mm": 12.684089894280051
+    },
+    {
+      "object": "Axillary head 07 | spent",
+      "top_m": [
+        -0.0021101043093949556,
+        -0.03849208727478981,
+        0.02644207514822483
+      ],
+      "flowers": 8,
+      "spent": true,
+      "peduncle_arc_mm": 15.856743106072441
+    },
+    {
+      "object": "Axillary head 08 | flowering",
+      "top_m": [
+        0.01776641234755516,
+        -0.054045259952545166,
+        0.05804433673620224
+      ],
+      "flowers": 11,
+      "spent": false,
+      "peduncle_arc_mm": 19.152151021232577
+    }
+  ],
+  "flowers": [
+    {
+      "head": 0,
+      "corolla_mm": 3.563179444989428,
+      "pedicel_mm": 0.5961915378014865,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 0,
+      "corolla_mm": 2.841698427488464,
+      "pedicel_mm": 0.3174464444605564,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 0,
+      "corolla_mm": 3.17261732242375,
+      "pedicel_mm": 0.21376397150891582,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 0,
+      "corolla_mm": 3.287297542965819,
+      "pedicel_mm": 0.2175266112700354,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 0,
+      "corolla_mm": 3.030996913023501,
+      "pedicel_mm": 0.35355897761377236,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 0,
+      "corolla_mm": 2.938598488737154,
+      "pedicel_mm": 0.3457986117795098,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 0,
+      "corolla_mm": 3.1652512093390346,
+      "pedicel_mm": 0.4550633508375629,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 0,
+      "corolla_mm": 3.254733598193797,
+      "pedicel_mm": 0.3237861880559344,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 0,
+      "corolla_mm": 2.882799240122601,
+      "pedicel_mm": 0.23601267858597882,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 0,
+      "corolla_mm": 2.8832136695512376,
+      "pedicel_mm": 0.41828931604464226,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 0,
+      "corolla_mm": 2.812656902333892,
+      "pedicel_mm": 0.4912989446751194,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 0,
+      "corolla_mm": 3.292628842669073,
+      "pedicel_mm": 0.42745690118738866,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 0,
+      "corolla_mm": 2.865500278826569,
+      "pedicel_mm": 0.2962473908297255,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 1,
+      "corolla_mm": 3.0323440098968906,
+      "pedicel_mm": 0.3449460127411449,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 1,
+      "corolla_mm": 3.0847044376049366,
+      "pedicel_mm": 0.4236324873399409,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 1,
+      "corolla_mm": 3.631565134330689,
+      "pedicel_mm": 0.42780330754559914,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 1,
+      "corolla_mm": 2.987231359055317,
+      "pedicel_mm": 0.5046804236174759,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 1,
+      "corolla_mm": 2.6775203610628813,
+      "pedicel_mm": 0.2465848805029556,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 1,
+      "corolla_mm": 2.9349712532393903,
+      "pedicel_mm": 0.3061755989886701,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 1,
+      "corolla_mm": 3.334221857655966,
+      "pedicel_mm": 0.2892506111227914,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 1,
+      "corolla_mm": 3.603175291360156,
+      "pedicel_mm": 0.23202341384904898,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 1,
+      "corolla_mm": 3.275613999637221,
+      "pedicel_mm": 0.21484139043211117,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 1,
+      "corolla_mm": 2.9541712575744405,
+      "pedicel_mm": 0.5957776640824897,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 1,
+      "corolla_mm": 3.400481616697517,
+      "pedicel_mm": 0.48543811900475836,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 2,
+      "corolla_mm": 3.323756389716296,
+      "pedicel_mm": 0.3733762511052584,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 2,
+      "corolla_mm": 3.137518530010146,
+      "pedicel_mm": 0.39941135551049034,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 2,
+      "corolla_mm": 2.8797988053288837,
+      "pedicel_mm": 0.482784981175531,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 2,
+      "corolla_mm": 3.261696421122906,
+      "pedicel_mm": 0.3661256617477197,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 2,
+      "corolla_mm": 3.598085439448863,
+      "pedicel_mm": 0.5803177212558973,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 2,
+      "corolla_mm": 2.699199334467391,
+      "pedicel_mm": 0.5443450224643629,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 2,
+      "corolla_mm": 3.155354565615143,
+      "pedicel_mm": 0.40289041785807744,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 2,
+      "corolla_mm": 3.194181453464259,
+      "pedicel_mm": 0.5389740138786422,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 2,
+      "corolla_mm": 3.174070401830784,
+      "pedicel_mm": 0.24931449032531544,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 2,
+      "corolla_mm": 2.6903193591580794,
+      "pedicel_mm": 0.6376886440310503,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 2,
+      "corolla_mm": 3.131589088899228,
+      "pedicel_mm": 0.6124510068346756,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 2,
+      "corolla_mm": 3.379033673862921,
+      "pedicel_mm": 0.3687647079953992,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 3,
+      "corolla_mm": 3.516132888051418,
+      "pedicel_mm": 0.48502686710106296,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": true
+    },
+    {
+      "head": 3,
+      "corolla_mm": 2.8849687467625365,
+      "pedicel_mm": 0.5033071953663921,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": true
+    },
+    {
+      "head": 3,
+      "corolla_mm": 3.5297034503409876,
+      "pedicel_mm": 0.24010648141395083,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": true
+    },
+    {
+      "head": 3,
+      "corolla_mm": 3.332067809483642,
+      "pedicel_mm": 0.5681804645323837,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": true
+    },
+    {
+      "head": 3,
+      "corolla_mm": 3.5301799858294745,
+      "pedicel_mm": 0.3472052856759506,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": true
+    },
+    {
+      "head": 3,
+      "corolla_mm": 3.4008182548651655,
+      "pedicel_mm": 0.4439778506281666,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": true
+    },
+    {
+      "head": 3,
+      "corolla_mm": 3.337125569511417,
+      "pedicel_mm": 0.3963578242855914,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": true
+    },
+    {
+      "head": 3,
+      "corolla_mm": 3.179438598381592,
+      "pedicel_mm": 0.5974081523269608,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": true
+    },
+    {
+      "head": 3,
+      "corolla_mm": 3.374498748947087,
+      "pedicel_mm": 0.5545083217747627,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": true
+    },
+    {
+      "head": 3,
+      "corolla_mm": 2.8859096354924336,
+      "pedicel_mm": 0.20703506942275496,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": true
+    },
+    {
+      "head": 3,
+      "corolla_mm": 3.6161987439835337,
+      "pedicel_mm": 0.37319759596900026,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": true
+    },
+    {
+      "head": 3,
+      "corolla_mm": 3.4911964454063367,
+      "pedicel_mm": 0.32947167787805615,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": true
+    },
+    {
+      "head": 3,
+      "corolla_mm": 3.002337010863664,
+      "pedicel_mm": 0.37988864498335134,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": true
+    },
+    {
+      "head": 4,
+      "corolla_mm": 3.280190057406652,
+      "pedicel_mm": 0.460221881061085,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 4,
+      "corolla_mm": 3.423778423508744,
+      "pedicel_mm": 0.3404500958044766,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 4,
+      "corolla_mm": 2.8006309842076647,
+      "pedicel_mm": 0.2255495532109976,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 4,
+      "corolla_mm": 2.8667083185943785,
+      "pedicel_mm": 0.44344280487032883,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 4,
+      "corolla_mm": 3.1703696401637655,
+      "pedicel_mm": 0.34363816926329743,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 4,
+      "corolla_mm": 2.8854502612475894,
+      "pedicel_mm": 0.3235944111235127,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 4,
+      "corolla_mm": 2.7316891171313347,
+      "pedicel_mm": 0.25868080605243704,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 4,
+      "corolla_mm": 2.659718962934326,
+      "pedicel_mm": 0.5609200127953489,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 4,
+      "corolla_mm": 2.9354261202582204,
+      "pedicel_mm": 0.6042637130722142,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 5,
+      "corolla_mm": 2.7935897693141007,
+      "pedicel_mm": 0.5491289685939481,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 5,
+      "corolla_mm": 3.3739110455779837,
+      "pedicel_mm": 0.20180579869636614,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 5,
+      "corolla_mm": 3.105884184511113,
+      "pedicel_mm": 0.4912469398245577,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 5,
+      "corolla_mm": 2.8177067238849576,
+      "pedicel_mm": 0.44279836732270084,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 5,
+      "corolla_mm": 3.027336991608487,
+      "pedicel_mm": 0.3067729036377811,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 5,
+      "corolla_mm": 3.3586062370654255,
+      "pedicel_mm": 0.5464265044241371,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 5,
+      "corolla_mm": 2.852435725480509,
+      "pedicel_mm": 0.2891636192606716,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 5,
+      "corolla_mm": 3.195240998315142,
+      "pedicel_mm": 0.578273296719506,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 5,
+      "corolla_mm": 2.963851841931283,
+      "pedicel_mm": 0.42851489719808894,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 5,
+      "corolla_mm": 2.858211979211644,
+      "pedicel_mm": 0.3700782930577314,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 5,
+      "corolla_mm": 3.3010821337642993,
+      "pedicel_mm": 0.5094247567091098,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 6,
+      "corolla_mm": 3.2740260046782392,
+      "pedicel_mm": 0.4991269095309639,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 6,
+      "corolla_mm": 3.048781711407382,
+      "pedicel_mm": 0.36367528045425973,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 6,
+      "corolla_mm": 3.0142463413462073,
+      "pedicel_mm": 0.5358981297064082,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 6,
+      "corolla_mm": 2.7557496412994493,
+      "pedicel_mm": 0.4419785633335942,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 6,
+      "corolla_mm": 3.1845578032390702,
+      "pedicel_mm": 0.35160415045368115,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 6,
+      "corolla_mm": 3.5786330076197617,
+      "pedicel_mm": 0.32244702056008606,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 6,
+      "corolla_mm": 3.569421872915281,
+      "pedicel_mm": 0.24481070089361023,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 6,
+      "corolla_mm": 3.414090738685729,
+      "pedicel_mm": 0.3352796782729665,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 6,
+      "corolla_mm": 3.4740618006273767,
+      "pedicel_mm": 0.3387723218968474,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 6,
+      "corolla_mm": 2.8160166397955257,
+      "pedicel_mm": 0.3838961571406205,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 7,
+      "corolla_mm": 2.8050228592101614,
+      "pedicel_mm": 0.4236578207700033,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": true
+    },
+    {
+      "head": 7,
+      "corolla_mm": 2.8956126899683583,
+      "pedicel_mm": 0.3230440737494786,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": true
+    },
+    {
+      "head": 7,
+      "corolla_mm": 3.189296259928767,
+      "pedicel_mm": 0.33924625405284176,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": true
+    },
+    {
+      "head": 7,
+      "corolla_mm": 3.4448711608874367,
+      "pedicel_mm": 0.599496717993358,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": true
+    },
+    {
+      "head": 7,
+      "corolla_mm": 3.032299116875811,
+      "pedicel_mm": 0.6048341767143944,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": true
+    },
+    {
+      "head": 7,
+      "corolla_mm": 2.9825378257538406,
+      "pedicel_mm": 0.29773187234284165,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": true
+    },
+    {
+      "head": 7,
+      "corolla_mm": 2.9716594391800384,
+      "pedicel_mm": 0.37905834665940763,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": true
+    },
+    {
+      "head": 7,
+      "corolla_mm": 3.066274769257672,
+      "pedicel_mm": 0.5081776490523476,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": true
+    },
+    {
+      "head": 8,
+      "corolla_mm": 2.782235879692825,
+      "pedicel_mm": 0.2529575973397544,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 8,
+      "corolla_mm": 3.0237568567582804,
+      "pedicel_mm": 0.26109772303114914,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 8,
+      "corolla_mm": 2.9500590535731,
+      "pedicel_mm": 0.497734535716631,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 8,
+      "corolla_mm": 3.1853571700604495,
+      "pedicel_mm": 0.25283670743795944,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 8,
+      "corolla_mm": 3.2523149854020836,
+      "pedicel_mm": 0.4173478797606452,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 8,
+      "corolla_mm": 3.246134393373114,
+      "pedicel_mm": 0.42793453461672276,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 8,
+      "corolla_mm": 3.00096913299215,
+      "pedicel_mm": 0.25138578753311297,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 8,
+      "corolla_mm": 3.614876081165712,
+      "pedicel_mm": 0.5970250083488924,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 8,
+      "corolla_mm": 2.7282438120821477,
+      "pedicel_mm": 0.4022591684879191,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 8,
+      "corolla_mm": 2.8443605033128847,
+      "pedicel_mm": 0.27001797386047005,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    },
+    {
+      "head": 8,
+      "corolla_mm": 3.233428820242454,
+      "pedicel_mm": 0.3764213417700674,
+      "calyx_upper_mm": 0.31,
+      "calyx_lower_mm": 0.68,
+      "spent": false
+    }
+  ],
+  "root": {
+    "object": "Crown | slender primary and fibrous laterals",
+    "main_root_mm_nominal": 36,
+    "laterals": 14,
+    "secondary_fibres": 28,
+    "scope": "descriptive topology; size, branching, surface and optics inferred, not measured or site-specific"
+  },
+  "component_winding_corrections": 0
+}

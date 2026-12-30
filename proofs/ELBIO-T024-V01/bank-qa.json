@@ -1,0 +1,162 @@
+{
+  "isolated_roles": {
+    "71": {
+      "sha256": "098930cdc7098f128d523bbf602ae15373102ac677ef0a4de5136b7bd7c488bd",
+      "surface": "axial cuticle ridges",
+      "rgba_ranges": [
+        [
+          123,
+          133
+        ],
+        [
+          127,
+          129
+        ],
+        [
+          137,
+          149
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "72": {
+      "sha256": "a8171db0b37e99112c2c19f192a59f91681ac29e4feeba242df8e9a5f921e2c9",
+      "surface": "leaf adaxial wax and fine oblique veinlets",
+      "rgba_ranges": [
+        [
+          125,
+          131
+        ],
+        [
+          125,
+          131
+        ],
+        [
+          132,
+          144
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "73": {
+      "sha256": "b2894c47f7bdce21ce15a249166d785c9146dcc8d0606475d653345751d7f816",
+      "surface": "raised vein and stipule fibres",
+      "rgba_ranges": [
+        [
+          127,
+          129
+        ],
+        [
+          122,
+          134
+        ],
+        [
+          152,
+          164
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "74": {
+      "sha256": "ab549251fcc44c09c6787cc1d42e1fde556fc5dece4604d35ce31d7c717be6c9",
+      "surface": "calyx longitudinal grooves",
+      "rgba_ranges": [
+        [
+          127,
+          129
+        ],
+        [
+          124,
+          132
+        ],
+        [
+          142,
+          154
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "75": {
+      "sha256": "cd885f9327423b6e21711ea2203b7708ca1808d5aff285c7dbb8ae084a8edcbe",
+      "surface": "gently fanned banner cuticle",
+      "rgba_ranges": [
+        [
+          127,
+          129
+        ],
+        [
+          124,
+          132
+        ],
+        [
+          111,
+          124
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "76": {
+      "sha256": "2b15fbe001cd16156552ce83e3795307aced9ad600eba41c1a35f46c4f31dae9",
+      "surface": "wing and keel longitudinal silk",
+      "rgba_ranges": [
+        [
+          128,
+          128
+        ],
+        [
+          125,
+          131
+        ],
+        [
+          119,
+          131
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "77": {
+      "sha256": "ab1ccfc2165679df08f7603836c161242c0ba64842530d6d36dae6cd1b7a7441",
+      "surface": "dry optical matrix: more matte corrugated surface",
+      "rgba_ranges": [
+        [
+          124,
+          134
+        ],
+        [
+          125,
+          132
+        ],
+        [
+          185,
+          197
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    }
+  },
+  "unchanged_prior_pages": 71,
+  "source_sha256": "78db014ba58e863dbf8b9caaeb818d7262e341e5c8b268b58edf10ffe38c23c1",
+  "output_sha256": "a5f9ce69771f8a88b58731072af9edad2043e4edb4da15f5bb466d7f1144f4da",
+  "material_scope": "Role-specific periodic external relief, roughness and AO proxies. Root and spent corolla use same dry-role relief but distinct painted base values. No measured BRDF, transmission or histology."
+}

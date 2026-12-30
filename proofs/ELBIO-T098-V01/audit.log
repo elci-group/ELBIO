@@ -1,0 +1,38 @@
+{
+  "asset_id": "ELBIO-T098-V01",
+  "mesh_objects": 25,
+  "closed_consistent_manifold_components": 2317,
+  "triangles": 123756,
+  "roles": {
+    "74": 66032,
+    "77": 3680,
+    "72": 11036,
+    "76": 11868,
+    "75": 14752,
+    "71": 8948,
+    "73": 7440
+  },
+  "min_double_triangle_area_m2": 4.89950129078931e-11,
+  "min_double_UV_area": 4.900000197261001e-11,
+  "aabb_min_m": [
+    -0.007792450953274965,
+    -0.019933996722102165,
+    1.9578805222408846e-05
+  ],
+  "aabb_max_m": [
+    0.007793170399963856,
+    0.010656244121491909,
+    0.0050803376361727715
+  ],
+  "native_stream_sha256": "8fc576ba5c5db98c2cf3713cf7bd7e0a5a257ca398d9d07a0292862603ec59a2",
+  "native_gzip_bytes": 3379794,
+  "native_gzip_sha256": "51409d53502cfcb649dc9fdfd8cc5dc8d88ea4350f3e48318d5052e467f7d8fd",
+  "blend_sha256": "a54a3dfcb9dc1d2f75f420f6c7a379f3ecd987a5e60333fcd04ab60fb841d251",
+  "native_uv_period_m": 0.0006666666666666666,
+  "declared_source": "fresh independent read of .blend, not build memory",
+  "note": "Closed individual external geometric organ volumes; no measured internal histology/cross sections."
+}
+Blender 4.3.2
+Read blend: "/tmp/elbio-wave34-new/ELBIO-T098-V01.blend"
+
+Blender quit

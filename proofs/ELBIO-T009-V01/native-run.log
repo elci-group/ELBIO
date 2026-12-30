@@ -1,0 +1,26 @@
+AUDIT_READY
+TEEF TexMat v1: on (75 cooked pages, 1703832 bytes resident)
+Luminar=0 triangles=464146 submitted=456555 visible=26287 changed=0 samples=0 ms=230.31
+role[71]=0 role[72]=0 role[73]=0 role[74]=0 role[75]=0 role[76]=0 role[77]=0 
+Luminar=1 triangles=464146 submitted=456555 visible=26287 changed=16098 samples=43159 ms=131.92
+role[71]=13249 role[72]=4148 role[73]=14190 role[74]=6002 role[75]=1179 role[76]=4074 role[77]=317 
+
+TEEF TexMat v1: on (75 cooked pages, 1703832 bytes resident)
+Luminar=0 triangles=464146 submitted=456555 visible=26287 changed=0 samples=0 ms=194.02
+role[71]=0 role[72]=0 role[73]=0 role[74]=0 role[75]=0 role[76]=0 role[77]=0 
+Luminar=1 triangles=464146 submitted=456555 visible=26287 changed=16098 samples=43159 ms=129.26
+role[71]=13249 role[72]=4148 role[73]=14190 role[74]=6002 role[75]=1179 role[76]=4074 role[77]=317 
+
+TEEF TexMat v1: on (75 cooked pages, 1703832 bytes resident)
+Luminar=0 triangles=464146 submitted=90275 visible=315455 changed=0 samples=0 ms=61.04
+role[71]=0 role[72]=0 role[73]=0 role[74]=0 role[75]=0 role[76]=0 role[77]=0 
+Luminar=1 triangles=464146 submitted=90275 visible=315455 changed=223193 samples=598748 ms=147.74
+role[71]=93169 role[72]=71233 role[73]=172999 role[74]=121239 role[75]=10775 role[76]=121031 role[77]=8302 
+
+TEEF TexMat v1: on (75 cooked pages, 1703832 bytes resident)
+Luminar=0 triangles=464146 submitted=90275 visible=315455 changed=0 samples=0 ms=75.67
+role[71]=0 role[72]=0 role[73]=0 role[74]=0 role[75]=0 role[76]=0 role[77]=0 
+Luminar=1 triangles=464146 submitted=90275 visible=315455 changed=223193 samples=598748 ms=145.92
+role[71]=93169 role[72]=71233 role[73]=172999 role[74]=121239 role[75]=10775 role[76]=121031 role[77]=8302 
+
+EXACT REPEATS AND CORRUPT REJECTION

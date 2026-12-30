@@ -1,0 +1,45 @@
+{
+  "asset_id": "ELBIO-T024-V01",
+  "source": "independent fresh read of final blend; per-component topology and vertex coordinates, plus manifest for peduncle arc only",
+  "mesh_assertions": 2229,
+  "counts": {
+    "shoots": 4,
+    "compound_leaves": 22,
+    "blades": 66,
+    "heads": 9,
+    "spent_heads": 2,
+    "florets": 98,
+    "banner_petals": 98,
+    "wing_petals": 196,
+    "keel_halves": 196,
+    "calyx_teeth": 490,
+    "root_components": 43
+  },
+  "ranges_mm": {
+    "blade_chord": [
+      5.174001106774078,
+      8.929373951515743
+    ],
+    "lateral_petiolule_including_radius": [
+      0.37880427906421466,
+      0.6990502580762776
+    ],
+    "terminal_petiolule_including_radius": [
+      1.533905090823594,
+      2.2965827746700795
+    ],
+    "banner_chord_excluding_basal_portion": [
+      2.3846721511510296,
+      3.253212888841671
+    ],
+    "calyx_teeth_chord": [
+      0.35517566366664877,
+      0.70176096214759
+    ],
+    "peduncle_arc_manifest": [
+      10.291105914060442,
+      19.152151021232577
+    ]
+  },
+  "limits": "Flower whole-corolla base-to-tip nominal 2.65\u20133.64 mm; banner chord excludes basal overlap. No tissue measurement, collection-level extent or photographic fit certification."
+}

@@ -1,0 +1,4 @@
+AUDIT 3 1797626
+LOD 3 MODE 0 [{'enabled': 0, 'triangles': 66106, 'submitted': 64148, 'visible': 6693, 'changed': 0, 'samples': 0, 'ms': 13.37}, {'enabled': 1, 'triangles': 66106, 'submitted': 64148, 'visible': 6693, 'changed': 2157, 'samples': 13326, 'ms': 17.8}]
+LOD 3 MODE 1 [{'enabled': 0, 'triangles': 66106, 'submitted': 10225, 'visible': 46939, 'changed': 0, 'samples': 0, 'ms': 15.93}, {'enabled': 1, 'triangles': 66106, 'submitted': 10225, 'visible': 46939, 'changed': 28084, 'samples': 95215, 'ms': 21.86}]
+LOD 3 MODE 2 [{'enabled': 0, 'triangles': 66106, 'submitted': 55299, 'visible': 760, 'changed': 0, 'samples': 0, 'ms': 11.31}, {'enabled': 1, 'triangles': 66106, 'submitted': 55299, 'visible': 760, 'changed': 230, 'samples': 1489, 'ms': 16.46}]

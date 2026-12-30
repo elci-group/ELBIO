@@ -1,0 +1,162 @@
+{
+  "isolated_roles": {
+    "71": {
+      "sha256": "6d832551fd3cff69a919cee01ef58c032c6ec2f237ce3015e97f1cf2aa90208d",
+      "surface": "slender culm and branching longitudinal striae",
+      "rgba_ranges": [
+        [
+          121,
+          135
+        ],
+        [
+          127,
+          129
+        ],
+        [
+          116,
+          129
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "72": {
+      "sha256": "f15deb0c91db7ac2aba83c5abb329fb8c82bd1c708868c4c8b58ee3c9b5f5bf3",
+      "surface": "fine folded blade adaxial parallel corrugation",
+      "rgba_ranges": [
+        [
+          115,
+          141
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          127,
+          139
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "73": {
+      "sha256": "d47bccaa4cde31a3a5684c1410ee7e1d09369435bf102a48afe9a9a6fee0616e",
+      "surface": "glaucous rounded outer blade",
+      "rgba_ranges": [
+        [
+          126,
+          130
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          93,
+          106
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "74": {
+      "sha256": "88b51bad47807594416711196085dd34a10d1243b098c75f127c7d8e47eefd11",
+      "surface": "dry red basal sheath fibrous texture",
+      "rgba_ranges": [
+        [
+          110,
+          146
+        ],
+        [
+          127,
+          129
+        ],
+        [
+          159,
+          172
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "75": {
+      "sha256": "e293d20eb793c63410228a588d803475ec005d1df023bf28363ed83280cb0ca2",
+      "surface": "lemma rounded purple-suffused fibre relief",
+      "rgba_ranges": [
+        [
+          127,
+          129
+        ],
+        [
+          123,
+          133
+        ],
+        [
+          119,
+          131
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "76": {
+      "sha256": "a8c5f7a811fc7af829b04d81e45486afd26c3451e48fdb93e52ca0a63768b030",
+      "surface": "unequal glume and pale valve membrane",
+      "rgba_ranges": [
+        [
+          127,
+          129
+        ],
+        [
+          124,
+          132
+        ],
+        [
+          126,
+          139
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "77": {
+      "sha256": "92a3887bdff3a364e28f9f10882de3c7c48212f644540a30ea35c4d3979a71a4",
+      "surface": "tiny awn axial fibres",
+      "rgba_ranges": [
+        [
+          123,
+          133
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          116,
+          129
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    }
+  },
+  "unchanged_prior_pages": 71,
+  "source_sha256": "78db014ba58e863dbf8b9caaeb818d7262e341e5c8b268b58edf10ffe38c23c1",
+  "output_sha256": "f7b34230a704210f5e4fca1af02cab38c5f855fa280c611e4c73ee6f5a906207",
+  "material_scope": "Role-specific periodic external relief, roughness and AO proxies. Folded leaf sides have separate relief and roughness. No measured BRDF, transmission or histology."
+}

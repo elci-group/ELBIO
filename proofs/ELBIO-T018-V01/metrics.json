@@ -1,0 +1,120 @@
+{
+  "checks": 2218,
+  "ranges": {
+    "culm_m": {
+      "count": 7,
+      "min": 0.22666875760823355,
+      "max": 0.3634729007993226,
+      "lower": 0.1,
+      "upper": 0.45
+    },
+    "blade_path_m": {
+      "count": 101,
+      "min": 0.0739378665922314,
+      "max": 0.21373809266763494,
+      "lower": 0.02,
+      "upper": 0.25
+    },
+    "nominal_folded_width_m": {
+      "count": 101,
+      "min": 0.0004206519182463257,
+      "max": 0.0006833526583073611,
+      "lower": 0.0003,
+      "upper": 0.0007
+    },
+    "sheath_m": {
+      "count": 101,
+      "min": 0.030048894295223585,
+      "max": 0.051931430258591045,
+      "lower": 0.01,
+      "upper": 0.1
+    },
+    "ligule_m": {
+      "count": 101,
+      "min": 0.00025,
+      "max": 0.00025,
+      "lower": 0.00025,
+      "upper": 0.00025
+    },
+    "panicle_axis_m": {
+      "count": 7,
+      "min": 0.07785606400652535,
+      "max": 0.12084332075500814,
+      "lower": 0.01,
+      "upper": 0.2
+    },
+    "nodes": {
+      "count": 7,
+      "min": 8,
+      "max": 11,
+      "lower": 6,
+      "upper": 13
+    },
+    "spikelet_count": {
+      "count": 7,
+      "min": 15,
+      "max": 21,
+      "lower": 3,
+      "upper": 30
+    },
+    "spikelet_m": {
+      "count": 121,
+      "min": 0.006253474714864255,
+      "max": 0.011330725243519153,
+      "lower": 0.005,
+      "upper": 0.013
+    },
+    "florets_per_spikelet": {
+      "count": 121,
+      "min": 3,
+      "max": 6,
+      "lower": 3,
+      "upper": 6
+    },
+    "lower_glume_m": {
+      "count": 121,
+      "min": 0.002650427231550723,
+      "max": 0.0033928723462145084,
+      "lower": 0.0025,
+      "upper": 0.0035
+    },
+    "upper_glume_m": {
+      "count": 121,
+      "min": 0.0036582734275610092,
+      "max": 0.00514190947797613,
+      "lower": 0.003,
+      "upper": 0.0055
+    },
+    "lemma_m": {
+      "count": 550,
+      "min": 0.0036030418493231916,
+      "max": 0.00491646782100723,
+      "lower": 0.0035,
+      "upper": 0.005
+    },
+    "awn_m": {
+      "count": 550,
+      "min": 0.0005211356762142639,
+      "max": 0.001459326199049522,
+      "lower": 0.0005,
+      "upper": 0.0025
+    },
+    "reopened_max_w_m": {
+      "count": 101,
+      "min": 0.00040680644060827963,
+      "max": 0.0006608622923796293,
+      "lower": 0.0003,
+      "upper": 0.0007
+    },
+    "reopened_arc_m": {
+      "count": 101,
+      "min": 0.07390093258075148,
+      "max": 0.21370822851830848,
+      "lower": 0.02,
+      "upper": 0.25
+    }
+  },
+  "fresh_tubular_sheaths_genus1": 101,
+  "fresh_membranous_ligules_genus0": 101,
+  "scope": "Actual reopened blade geometry and sheath topology; other organ values authored centerline metrics, NOT claimed as measured ranges from photographs. No microscopically measured optical thickness."
+}

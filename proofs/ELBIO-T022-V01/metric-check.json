@@ -1,0 +1,27 @@
+{
+  "shoot_rise_m": [
+    0.4,
+    0.57
+  ],
+  "leaflet_nominal_mm": [
+    21.3451638019625,
+    33.21004662374588
+  ],
+  "leaflet_width_nominal_mm": [
+    5.819813757873359,
+    9.449111359255971
+  ],
+  "flowers_per_raceme": [
+    5,
+    8
+  ],
+  "nominal_corolla_axis_mm": [
+    11.957523144613182,
+    14.316731123259032
+  ],
+  "raceme_peduncle_mm": [
+    77.07216970905974,
+    110.34987709045693
+  ],
+  "note": "Checks authoring parameters against botanical ranges. Does not equate to independent biometric measurement or actual specimen."
+}

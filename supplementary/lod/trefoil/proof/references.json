@@ -1,0 +1,12 @@
+{
+ "species":"Lotus pedunculatus Cav.",
+ "local_occurrence": {"url":"https://www.wildlondon.org.uk/nature-reserves/woodberry-wetlands/wildlife","scope":"reserve wildflower meadow occurrence, not surveyed point"},
+ "botanical_reference": [
+ {"url":"https://floraseries.landcareresearch.co.nz/taxa/f6dc1128-a872-4805-b20b-f3c59dccfbd9","traits":"hollow ascending stems, stolons, obovate 8–22 mm usual leaflets, conspicuous veins, axillary peduncles, 5–12-flowered usual umbels, yellow corolla 10–13 mm"},
+ {"url":"https://naturblick.museumfuernaturkunde.berlin/species/portrait/525?lang=en","traits":"five leaflets with two basal directly on stem, round hollow stem, margin hairs, 5 petals, yellow umbels, approximately 90 cm maximum height"}
+ ],
+ "photo_refs":[{"path":"ref/flower.jpg","url":"https://commons.wikimedia.org/wiki/File:Lotus_pedunculatus_-_blossom_(aka).jpg","sha256":"fc73d716d78d1e4045e9219366b9fd2e66efeb7a536658d8e50652993d956697"},{"path":"ref/habit.jpg","url":"https://commons.wikimedia.org/wiki/File:Lotus_pedunculatus_-_one_plant_(aka).jpg","sha256":"cfb4f73037d2c119dcfeeef59ae45c882f2e624344c71c17c48971cc1a7aa41a"}],
+ "photo_author":"André Karwath aka Aka",
+ "photo_licence":"CC BY-SA 2.5 Generic",
+ "scope":"both source photographs visually inspected; original art, not scanned reconstruction; no exact local placement"
+}

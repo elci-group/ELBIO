@@ -646,5 +646,149 @@
     "license_note": "Didier Descouens, Mus\u00e9um de Toulouse; source-derived wing/texture art.",
     "storage": "direct",
     "published_path": "models/ELBIO-T092-V01/ELBIO-T092-V01-Red-Admiral.blend"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T009-V01"
+    ],
+    "path": "models/ELBIO-T009-V01/ELBIO-T009-V01.blend",
+    "name": "ELBIO-T009-V01.blend",
+    "sha256": "d1b4504bd8bdf7896ea80f9f98e1a7f4160f852e88e8c72fdfa0923f6b670662",
+    "size": 9918427,
+    "license_field": "Original ELBIO master and authoring/native review; separately attributed Em\u0151ke D\u00e9nes CC BY-SA4 and AnRo0002 CC0 reference photos inspected; no photographic pixels included",
+    "proof_path": "proofs/ELBIO-T009-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "MIT",
+    "license_note": "Original authored ELBIO geometry/optical art. External references attributed separately and no photographic pixels redistributed.",
+    "storage": "direct",
+    "published_path": "models/ELBIO-T009-V01/ELBIO-T009-V01.blend"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T012-V01"
+    ],
+    "path": "models/ELBIO-T012-V01/ELBIO-T012-V01.blend",
+    "name": "ELBIO-T012-V01.blend",
+    "sha256": "a1d02e78a95656407d1201e0b6e263b6e92b0cbb1943b480058b366d5b24d7b7",
+    "size": 7836796,
+    "license_field": "ELBIO original master and authoring/native review; attributed separate Em\u0151ke D\u00e9nes 2011 CC BY-SA 4.0 and MargaretAndArmand CC0 reference images viewed; no photographic pixels included",
+    "proof_path": "proofs/ELBIO-T012-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "MIT",
+    "license_note": "Original authored ELBIO geometry/optical art. External references attributed separately and no photographic pixels redistributed.",
+    "storage": "direct",
+    "published_path": "models/ELBIO-T012-V01/ELBIO-T012-V01.blend"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T018-V01"
+    ],
+    "path": "models/ELBIO-T018-V01/ELBIO-T018-V01.blend",
+    "name": "ELBIO-T018-V01.blend",
+    "sha256": "e7780b7f49647550f2758dde0e10ac76ddb55b0832846ae4ca06e3a23eddab5f",
+    "size": 6623428,
+    "license_field": "ELBIO original master; separately attributed oliveoligarchy CC BY 2.0 and Dmitriy Bochkov CC BY 4.0 reference photographs; no baked photographic pixels",
+    "proof_path": "proofs/ELBIO-T018-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "MIT",
+    "license_note": "Original authored ELBIO geometry/optical art. External references attributed separately and no photographic pixels redistributed.",
+    "storage": "direct",
+    "published_path": "models/ELBIO-T018-V01/ELBIO-T018-V01.blend"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T020-V01"
+    ],
+    "path": "models/ELBIO-T020-V01/ELBIO-T020-V01.blend",
+    "name": "ELBIO-T020-V01.blend",
+    "sha256": "77b6f67e0666625a045b61d39150570ecca1caea4b4220f1daf429e14035a6aa",
+    "size": 2670876,
+    "license_field": "Original authored geometry; Alvesgaspar reference photo CC BY-SA 3.0 attributed separately, no photo pixels in model.",
+    "proof_path": "proofs/ELBIO-T020-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "MIT",
+    "license_note": "Original authored ELBIO geometry/optical art. External references attributed separately and no photographic pixels redistributed.",
+    "storage": "direct",
+    "published_path": "models/ELBIO-T020-V01/ELBIO-T020-V01.blend"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T021-V01"
+    ],
+    "path": "models/ELBIO-T021-V01/ELBIO-T021-V01.blend",
+    "name": "ELBIO-T021-V01.blend",
+    "sha256": "2062093f9421c6985027cab82395f69437ae74eab538d5a24b6ee5aa3701c0be",
+    "size": 3547990,
+    "license_field": "ELBIO original master; separate attributed Harry Rose CC BY 2.0 reference photographs, no pixels baked",
+    "proof_path": "proofs/ELBIO-T021-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "MIT",
+    "license_note": "Original authored ELBIO geometry/optical art. External references attributed separately and no photographic pixels redistributed.",
+    "storage": "direct",
+    "published_path": "models/ELBIO-T021-V01/ELBIO-T021-V01.blend"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T022-V01"
+    ],
+    "path": "models/ELBIO-T022-V01/ELBIO-T022-V01.blend",
+    "name": "ELBIO-T022-V01.blend",
+    "sha256": "2f82e746977e33950a963fffc7719255017c98486d84a97ccf873458415db3af",
+    "size": 5280434,
+    "license_field": "Original authored botanical geometry. Reference: Robert Flogaus-Faust CC BY 4.0 and Marina Potapova CC0 1.0, photos in proof with attribution, no photo pixels in model.",
+    "proof_path": "proofs/ELBIO-T022-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "MIT",
+    "license_note": "Original authored ELBIO geometry/optical art. External references attributed separately and no photographic pixels redistributed.",
+    "storage": "direct",
+    "published_path": "models/ELBIO-T022-V01/ELBIO-T022-V01.blend"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T023-V01"
+    ],
+    "path": "models/ELBIO-T023-V01/ELBIO-T023-V01.blend",
+    "name": "ELBIO-T023-V01.blend",
+    "sha256": "06df7729a535b512e9de847d84123ffed8add9b0631652d427d5280ae6113b1b",
+    "size": 8797381,
+    "license_field": "Original authored botanical geometry. Reference: Andr\u00e9 Karwath CC BY-SA 2.5 Generic, photos in proof with attribution, no photo pixels in model.",
+    "proof_path": "proofs/ELBIO-T023-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "MIT",
+    "license_note": "Original authored ELBIO geometry/optical art. External references attributed separately and no photographic pixels redistributed.",
+    "storage": "direct",
+    "published_path": "models/ELBIO-T023-V01/ELBIO-T023-V01.blend"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T024-V01"
+    ],
+    "path": "models/ELBIO-T024-V01/ELBIO-T024-V01.blend",
+    "name": "ELBIO-T024-V01.blend",
+    "sha256": "f9d5d46e73a662fde0f9c47760cb6ca66678fbd9d97af1746a9691078409eba5",
+    "size": 2411447,
+    "license_field": "ELBIO original master; separately attributed CC BY 2.0 reference photographs, no source pixels baked into model",
+    "proof_path": "proofs/ELBIO-T024-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "MIT",
+    "license_note": "Original authored ELBIO geometry/optical art. External references attributed separately and no photographic pixels redistributed.",
+    "storage": "direct",
+    "published_path": "models/ELBIO-T024-V01/ELBIO-T024-V01.blend"
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T098-V01"
+    ],
+    "path": "models/ELBIO-T098-V01/ELBIO-T098-V01.blend",
+    "name": "ELBIO-T098-V01.blend",
+    "sha256": "a54a3dfcb9dc1d2f75f420f6c7a379f3ecd987a5e60333fcd04ab60fb841d251",
+    "size": 2343200,
+    "license_field": "Original geometry and code; separate CC BY-SA 2.5 and 2.0 photos for reference only, not packaged.",
+    "proof_path": "proofs/ELBIO-T098-V01",
+    "status": "candidate/HOLD",
+    "distribution_license": "MIT",
+    "license_note": "Original authored ELBIO geometry/optical art. External references attributed separately and no photographic pixels redistributed.",
+    "storage": "direct",
+    "published_path": "models/ELBIO-T098-V01/ELBIO-T098-V01.blend"
   }
 ]

@@ -1,0 +1,12 @@
+AUDIT 0 12412026
+LOD 0 MODE 0 [{'enabled': 0, 'triangles': 455672, 'submitted': 409646, 'visible': 6998, 'changed': 0, 'samples': 0, 'ms': 122.71}, {'enabled': 1, 'triangles': 455672, 'submitted': 409646, 'visible': 6998, 'changed': 2341, 'samples': 14132, 'ms': 120.28}]
+LOD 0 MODE 1 [{'enabled': 0, 'triangles': 455672, 'submitted': 71815, 'visible': 48828, 'changed': 0, 'samples': 0, 'ms': 64.48}, {'enabled': 1, 'triangles': 455672, 'submitted': 71815, 'visible': 48828, 'changed': 28502, 'samples': 100049, 'ms': 103.94}]
+LOD 0 MODE 2 [{'enabled': 0, 'triangles': 455672, 'submitted': 346077, 'visible': 801, 'changed': 0, 'samples': 0, 'ms': 163.93}, {'enabled': 1, 'triangles': 455672, 'submitted': 346077, 'visible': 801, 'changed': 267, 'samples': 1588, 'ms': 105.57}]
+AUDIT 1 6000338
+LOD 1 MODE 0 [{'enabled': 0, 'triangles': 219990, 'submitted': 184094, 'visible': 6948, 'changed': 0, 'samples': 0, 'ms': 44.82}, {'enabled': 1, 'triangles': 219990, 'submitted': 184094, 'visible': 6948, 'changed': 2262, 'samples': 13999, 'ms': 50.57}]
+LOD 1 MODE 1 [{'enabled': 0, 'triangles': 219990, 'submitted': 35504, 'visible': 48051, 'changed': 0, 'samples': 0, 'ms': 34.06}, {'enabled': 1, 'triangles': 219990, 'submitted': 35504, 'visible': 48051, 'changed': 29096, 'samples': 98393, 'ms': 70.88}]
+LOD 1 MODE 2 [{'enabled': 0, 'triangles': 219990, 'submitted': 146073, 'visible': 796, 'changed': 0, 'samples': 0, 'ms': 59.65}, {'enabled': 1, 'triangles': 219990, 'submitted': 146073, 'visible': 796, 'changed': 240, 'samples': 1581, 'ms': 69.41}]
+AUDIT 2 4730678
+LOD 2 MODE 0 [{'enabled': 0, 'triangles': 173688, 'submitted': 139293, 'visible': 6802, 'changed': 0, 'samples': 0, 'ms': 36.33}, {'enabled': 1, 'triangles': 173688, 'submitted': 139293, 'visible': 6802, 'changed': 2132, 'samples': 13677, 'ms': 41.5}]
+LOD 2 MODE 1 [{'enabled': 0, 'triangles': 173688, 'submitted': 28346, 'visible': 47484, 'changed': 0, 'samples': 0, 'ms': 24.02}, {'enabled': 1, 'triangles': 173688, 'submitted': 28346, 'visible': 47484, 'changed': 28344, 'samples': 96931, 'ms': 49.98}]
+LOD 2 MODE 2 [{'enabled': 0, 'triangles': 173688, 'submitted': 105885, 'visible': 781, 'changed': 0, 'samples': 0, 'ms': 111.94}, {'enabled': 1, 'triangles': 173688, 'submitted': 105885, 'visible': 781, 'changed': 235, 'samples': 1547, 'ms': 50.03}]

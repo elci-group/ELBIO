@@ -1,0 +1,215 @@
+{
+  "asset_id": "ELBIO-T018-V01",
+  "collection": "ELBIO-T018-V01 | tufted red fescue",
+  "master_sha256": "e7780b7f49647550f2758dde0e10ac76ddb55b0832846ae4ca06e3a23eddab5f",
+  "source_geometry_uv_role_digest": "f1d64b70df8a38b4f547d85e28565825b9cfe6d9b2213c96163e7eb8c67d707a",
+  "mesh_objects": 6,
+  "triangles": 329440,
+  "closed_components": 2544,
+  "nonpositive_volume_components": 0,
+  "role_counts": {
+    "75": 85800,
+    "76": 131228,
+    "73": 22018,
+    "72": 24240,
+    "77": 16500,
+    "71": 15718,
+    "74": 33936
+  },
+  "bounds_min_m": [
+    -0.20623113214969635,
+    -0.17312678694725037,
+    0.0005417810752987862
+  ],
+  "bounds_max_m": [
+    0.1805308312177658,
+    0.1481250673532486,
+    0.4545409083366394
+  ],
+  "meshes": [
+    {
+      "name": "Distichous florets / purple lemmas and pale paleas",
+      "vertices": 88000,
+      "triangles": 171600,
+      "closed_components": 1100,
+      "component_volume_min_m3": 5.7591432906915736e-11,
+      "component_volume_max_m3": 1.7621768831406016e-10,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 2.7108890616729575e-10,
+      "min_double_UV_area": 2.7111567075689067e-10,
+      "uv_layer": "MetricUV",
+      "bounds_min_m": [
+        -0.09339020401239395,
+        -0.15486371517181396,
+        0.23528486490249634
+      ],
+      "bounds_max_m": [
+        0.10970450937747955,
+        0.0851822942495346,
+        0.4533579349517822
+      ],
+      "bounds_extent_mm": [
+        203.0947133898735,
+        240.04600942134857,
+        218.0730700492859
+      ],
+      "roles": {
+        "75": 85800,
+        "76": 85800
+      }
+    },
+    {
+      "name": "Filiform folded and grooved blade sections",
+      "vertices": 23331,
+      "triangles": 46258,
+      "closed_components": 101,
+      "component_volume_min_m3": 4.740583796470455e-09,
+      "component_volume_max_m3": 2.4622563563672618e-08,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 7.691934511192318e-12,
+      "min_double_UV_area": 7.665725213049568e-12,
+      "uv_layer": "MetricUV",
+      "bounds_min_m": [
+        -0.20623113214969635,
+        -0.17312678694725037,
+        0.005602414719760418
+      ],
+      "bounds_max_m": [
+        0.1805308312177658,
+        0.1481250673532486,
+        0.23155103623867035
+      ],
+      "bounds_extent_mm": [
+        386.76196336746216,
+        321.25185430049896,
+        225.94862151890993
+      ],
+      "roles": {
+        "73": 22018,
+        "72": 24240
+      }
+    },
+    {
+      "name": "Short projecting lemma awns",
+      "vertices": 9350,
+      "triangles": 16500,
+      "closed_components": 550,
+      "component_volume_min_m3": 1.3733852622689011e-12,
+      "component_volume_max_m3": 3.610557895255405e-12,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 7.68949510377745e-11,
+      "min_double_UV_area": 7.70355772745674e-11,
+      "uv_layer": "MetricUV",
+      "bounds_min_m": [
+        -0.09379346668720245,
+        -0.1554122269153595,
+        0.2394915372133255
+      ],
+      "bounds_max_m": [
+        0.11032098531723022,
+        0.08547405153512955,
+        0.4545409083366394
+      ],
+      "bounds_extent_mm": [
+        204.11445200443268,
+        240.88627845048904,
+        215.0493711233139
+      ],
+      "roles": {
+        "77": 16500
+      }
+    },
+    {
+      "name": "Tiller axes / panicle rachides and pedicels",
+      "vertices": 8557,
+      "triangles": 15718,
+      "closed_components": 349,
+      "component_volume_min_m3": 9.354540903266062e-12,
+      "component_volume_max_m3": 2.190280429634699e-07,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 2.875997710340264e-09,
+      "min_double_UV_area": 2.876945841523149e-09,
+      "uv_layer": "MetricUV",
+      "bounds_min_m": [
+        -0.09182022511959076,
+        -0.15341590344905853,
+        0.0005417810752987862
+      ],
+      "bounds_max_m": [
+        0.107969731092453,
+        0.08475450426340103,
+        0.45004016160964966
+      ],
+      "bounds_extent_mm": [
+        199.78995621204376,
+        238.17040771245956,
+        449.4983805343509
+      ],
+      "roles": {
+        "71": 15718
+      }
+    },
+    {
+      "name": "Tubular red basal sheaths and low ligules",
+      "vertices": 21008,
+      "triangles": 41612,
+      "closed_components": 202,
+      "component_volume_min_m3": 5.3266663559271165e-12,
+      "component_volume_max_m3": 1.4695690291222777e-08,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 2.7575079283162375e-09,
+      "min_double_UV_area": 2.7574789640723233e-09,
+      "uv_layer": "MetricUV",
+      "bounds_min_m": [
+        -0.0482928641140461,
+        -0.04761909693479538,
+        0.0009846698958426714
+      ],
+      "bounds_max_m": [
+        0.05938931927084923,
+        0.04624412953853607,
+        0.1458480805158615
+      ],
+      "bounds_extent_mm": [
+        107.68218338489532,
+        93.86322647333145,
+        144.86341062001884
+      ],
+      "roles": {
+        "74": 33936,
+        "76": 7676
+      }
+    },
+    {
+      "name": "Unequal lower and upper glumes",
+      "vertices": 19360,
+      "triangles": 37752,
+      "closed_components": 242,
+      "component_volume_min_m3": 6.342481727070802e-11,
+      "component_volume_max_m3": 1.48305819829209e-10,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 3.7288059656993423e-10,
+      "min_double_UV_area": 3.7291977572911496e-10,
+      "uv_layer": "MetricUV",
+      "bounds_min_m": [
+        -0.09241575747728348,
+        -0.15313832461833954,
+        0.23523174226284027
+      ],
+      "bounds_max_m": [
+        0.10865285992622375,
+        0.08468122780323029,
+        0.45023486018180847
+      ],
+      "bounds_extent_mm": [
+        201.06861740350723,
+        237.81955242156982,
+        215.0031179189682
+      ],
+      "roles": {
+        "76": 37752
+      }
+    }
+  ],
+  "scope": "Independent fresh Blender reopen, exact finite world-space mesh/metric UV, manifold and per-component orientation; not optical/lifecycle/site/production qualification."
+}

@@ -1,0 +1,970 @@
+{
+  "0": {
+    "0": [
+      {
+        "hashes": {
+          "on": "0b91b656a4a8eb385a01abf883b92a8a513bb2af0b0b9102b7445887d6d951b2",
+          "off": "50ff2456b12c13d8e22049cefe8590331bdeae614cfc6efb45acac85d09772af"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 455672,
+            "submitted": 409646,
+            "visible": 6998,
+            "changed": 0,
+            "samples": 0,
+            "ms": 122.71
+          },
+          {
+            "enabled": 1,
+            "triangles": 455672,
+            "submitted": 409646,
+            "visible": 6998,
+            "changed": 2341,
+            "samples": 14132,
+            "ms": 120.28
+          }
+        ]
+      },
+      {
+        "hashes": {
+          "on": "0b91b656a4a8eb385a01abf883b92a8a513bb2af0b0b9102b7445887d6d951b2",
+          "off": "50ff2456b12c13d8e22049cefe8590331bdeae614cfc6efb45acac85d09772af"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 455672,
+            "submitted": 409646,
+            "visible": 6998,
+            "changed": 0,
+            "samples": 0,
+            "ms": 111.39
+          },
+          {
+            "enabled": 1,
+            "triangles": 455672,
+            "submitted": 409646,
+            "visible": 6998,
+            "changed": 2341,
+            "samples": 14132,
+            "ms": 103.04
+          }
+        ]
+      },
+      {
+        "hashes": {
+          "on": "0b91b656a4a8eb385a01abf883b92a8a513bb2af0b0b9102b7445887d6d951b2",
+          "off": "50ff2456b12c13d8e22049cefe8590331bdeae614cfc6efb45acac85d09772af"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 455672,
+            "submitted": 409646,
+            "visible": 6998,
+            "changed": 0,
+            "samples": 0,
+            "ms": 118.91
+          },
+          {
+            "enabled": 1,
+            "triangles": 455672,
+            "submitted": 409646,
+            "visible": 6998,
+            "changed": 2341,
+            "samples": 14132,
+            "ms": 124.05
+          }
+        ]
+      }
+    ],
+    "1": [
+      {
+        "hashes": {
+          "on": "cbb773fa364cd4db3ae5d5ebb0e18e494bc7c9cb43d85e313403120715252b48",
+          "off": "689c7fd245c7a78734bb3c275548c739c73fe13b255a1e885880a806e8b39c7b"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 455672,
+            "submitted": 71815,
+            "visible": 48828,
+            "changed": 0,
+            "samples": 0,
+            "ms": 64.48
+          },
+          {
+            "enabled": 1,
+            "triangles": 455672,
+            "submitted": 71815,
+            "visible": 48828,
+            "changed": 28502,
+            "samples": 100049,
+            "ms": 103.94
+          }
+        ]
+      },
+      {
+        "hashes": {
+          "on": "cbb773fa364cd4db3ae5d5ebb0e18e494bc7c9cb43d85e313403120715252b48",
+          "off": "689c7fd245c7a78734bb3c275548c739c73fe13b255a1e885880a806e8b39c7b"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 455672,
+            "submitted": 71815,
+            "visible": 48828,
+            "changed": 0,
+            "samples": 0,
+            "ms": 71.24
+          },
+          {
+            "enabled": 1,
+            "triangles": 455672,
+            "submitted": 71815,
+            "visible": 48828,
+            "changed": 28502,
+            "samples": 100049,
+            "ms": 117.24
+          }
+        ]
+      },
+      {
+        "hashes": {
+          "on": "cbb773fa364cd4db3ae5d5ebb0e18e494bc7c9cb43d85e313403120715252b48",
+          "off": "689c7fd245c7a78734bb3c275548c739c73fe13b255a1e885880a806e8b39c7b"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 455672,
+            "submitted": 71815,
+            "visible": 48828,
+            "changed": 0,
+            "samples": 0,
+            "ms": 54.18
+          },
+          {
+            "enabled": 1,
+            "triangles": 455672,
+            "submitted": 71815,
+            "visible": 48828,
+            "changed": 28502,
+            "samples": 100049,
+            "ms": 123.47
+          }
+        ]
+      }
+    ],
+    "2": [
+      {
+        "hashes": {
+          "on": "b53784225cdb054772d498f5c9903e7850a049b65fe798d2feefeac2aa1ed0d1",
+          "off": "58d23db4017ee17267e320615da6f15971b009ec03d50bf03945fc581c1d5ab2"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 455672,
+            "submitted": 346077,
+            "visible": 801,
+            "changed": 0,
+            "samples": 0,
+            "ms": 163.93
+          },
+          {
+            "enabled": 1,
+            "triangles": 455672,
+            "submitted": 346077,
+            "visible": 801,
+            "changed": 267,
+            "samples": 1588,
+            "ms": 105.57
+          }
+        ]
+      },
+      {
+        "hashes": {
+          "on": "b53784225cdb054772d498f5c9903e7850a049b65fe798d2feefeac2aa1ed0d1",
+          "off": "58d23db4017ee17267e320615da6f15971b009ec03d50bf03945fc581c1d5ab2"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 455672,
+            "submitted": 346077,
+            "visible": 801,
+            "changed": 0,
+            "samples": 0,
+            "ms": 156.98
+          },
+          {
+            "enabled": 1,
+            "triangles": 455672,
+            "submitted": 346077,
+            "visible": 801,
+            "changed": 267,
+            "samples": 1588,
+            "ms": 115.72
+          }
+        ]
+      },
+      {
+        "hashes": {
+          "on": "b53784225cdb054772d498f5c9903e7850a049b65fe798d2feefeac2aa1ed0d1",
+          "off": "58d23db4017ee17267e320615da6f15971b009ec03d50bf03945fc581c1d5ab2"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 455672,
+            "submitted": 346077,
+            "visible": 801,
+            "changed": 0,
+            "samples": 0,
+            "ms": 303.4
+          },
+          {
+            "enabled": 1,
+            "triangles": 455672,
+            "submitted": 346077,
+            "visible": 801,
+            "changed": 267,
+            "samples": 1588,
+            "ms": 94.73
+          }
+        ]
+      }
+    ]
+  },
+  "1": {
+    "0": [
+      {
+        "hashes": {
+          "on": "908f38cfb0c37950a2f91a928d6b10efc02ecb223ebe4592673d5ac885425f73",
+          "off": "348066930a33f0d209a181daec66c1be3452a0239d78def35b8688a58f74d915"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 219990,
+            "submitted": 184094,
+            "visible": 6948,
+            "changed": 0,
+            "samples": 0,
+            "ms": 44.82
+          },
+          {
+            "enabled": 1,
+            "triangles": 219990,
+            "submitted": 184094,
+            "visible": 6948,
+            "changed": 2262,
+            "samples": 13999,
+            "ms": 50.57
+          }
+        ]
+      },
+      {
+        "hashes": {
+          "on": "908f38cfb0c37950a2f91a928d6b10efc02ecb223ebe4592673d5ac885425f73",
+          "off": "348066930a33f0d209a181daec66c1be3452a0239d78def35b8688a58f74d915"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 219990,
+            "submitted": 184094,
+            "visible": 6948,
+            "changed": 0,
+            "samples": 0,
+            "ms": 133.62
+          },
+          {
+            "enabled": 1,
+            "triangles": 219990,
+            "submitted": 184094,
+            "visible": 6948,
+            "changed": 2262,
+            "samples": 13999,
+            "ms": 62.15
+          }
+        ]
+      },
+      {
+        "hashes": {
+          "on": "908f38cfb0c37950a2f91a928d6b10efc02ecb223ebe4592673d5ac885425f73",
+          "off": "348066930a33f0d209a181daec66c1be3452a0239d78def35b8688a58f74d915"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 219990,
+            "submitted": 184094,
+            "visible": 6948,
+            "changed": 0,
+            "samples": 0,
+            "ms": 53.18
+          },
+          {
+            "enabled": 1,
+            "triangles": 219990,
+            "submitted": 184094,
+            "visible": 6948,
+            "changed": 2262,
+            "samples": 13999,
+            "ms": 56.45
+          }
+        ]
+      }
+    ],
+    "1": [
+      {
+        "hashes": {
+          "on": "92d27701d1b6bfb3fa4d69f36848a6182dc7a12bbdec17701d4924427f505ee8",
+          "off": "3ca25690398e65d3a2da9211a7fa1a36f85cfc55c5566f699b751c6491b81dac"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 219990,
+            "submitted": 35504,
+            "visible": 48051,
+            "changed": 0,
+            "samples": 0,
+            "ms": 34.06
+          },
+          {
+            "enabled": 1,
+            "triangles": 219990,
+            "submitted": 35504,
+            "visible": 48051,
+            "changed": 29096,
+            "samples": 98393,
+            "ms": 70.88
+          }
+        ]
+      },
+      {
+        "hashes": {
+          "on": "92d27701d1b6bfb3fa4d69f36848a6182dc7a12bbdec17701d4924427f505ee8",
+          "off": "3ca25690398e65d3a2da9211a7fa1a36f85cfc55c5566f699b751c6491b81dac"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 219990,
+            "submitted": 35504,
+            "visible": 48051,
+            "changed": 0,
+            "samples": 0,
+            "ms": 34.73
+          },
+          {
+            "enabled": 1,
+            "triangles": 219990,
+            "submitted": 35504,
+            "visible": 48051,
+            "changed": 29096,
+            "samples": 98393,
+            "ms": 73.53
+          }
+        ]
+      },
+      {
+        "hashes": {
+          "on": "92d27701d1b6bfb3fa4d69f36848a6182dc7a12bbdec17701d4924427f505ee8",
+          "off": "3ca25690398e65d3a2da9211a7fa1a36f85cfc55c5566f699b751c6491b81dac"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 219990,
+            "submitted": 35504,
+            "visible": 48051,
+            "changed": 0,
+            "samples": 0,
+            "ms": 34.82
+          },
+          {
+            "enabled": 1,
+            "triangles": 219990,
+            "submitted": 35504,
+            "visible": 48051,
+            "changed": 29096,
+            "samples": 98393,
+            "ms": 71.07
+          }
+        ]
+      }
+    ],
+    "2": [
+      {
+        "hashes": {
+          "on": "f1ecb06d781023e7262f1603cf895ec7c3606e85ee54b9cc5e21432f33b6879c",
+          "off": "dc130c3ddece57d9e5571a9bde4a8b776f28cbcc2823e9bfe660926db74ea324"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 219990,
+            "submitted": 146073,
+            "visible": 796,
+            "changed": 0,
+            "samples": 0,
+            "ms": 59.65
+          },
+          {
+            "enabled": 1,
+            "triangles": 219990,
+            "submitted": 146073,
+            "visible": 796,
+            "changed": 240,
+            "samples": 1581,
+            "ms": 69.41
+          }
+        ]
+      },
+      {
+        "hashes": {
+          "on": "f1ecb06d781023e7262f1603cf895ec7c3606e85ee54b9cc5e21432f33b6879c",
+          "off": "dc130c3ddece57d9e5571a9bde4a8b776f28cbcc2823e9bfe660926db74ea324"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 219990,
+            "submitted": 146073,
+            "visible": 796,
+            "changed": 0,
+            "samples": 0,
+            "ms": 54.03
+          },
+          {
+            "enabled": 1,
+            "triangles": 219990,
+            "submitted": 146073,
+            "visible": 796,
+            "changed": 240,
+            "samples": 1581,
+            "ms": 166.67
+          }
+        ]
+      },
+      {
+        "hashes": {
+          "on": "f1ecb06d781023e7262f1603cf895ec7c3606e85ee54b9cc5e21432f33b6879c",
+          "off": "dc130c3ddece57d9e5571a9bde4a8b776f28cbcc2823e9bfe660926db74ea324"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 219990,
+            "submitted": 146073,
+            "visible": 796,
+            "changed": 0,
+            "samples": 0,
+            "ms": 61.83
+          },
+          {
+            "enabled": 1,
+            "triangles": 219990,
+            "submitted": 146073,
+            "visible": 796,
+            "changed": 240,
+            "samples": 1581,
+            "ms": 69.03
+          }
+        ]
+      }
+    ]
+  },
+  "2": {
+    "0": [
+      {
+        "hashes": {
+          "on": "7d8d6058ebea72a5fecb9ee20095ff9583ab2e0baaa078e36a546584c61906c5",
+          "off": "750424abbf574255278ee028d7fe7777852039300c46e259243e6c843190d798"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 173688,
+            "submitted": 139293,
+            "visible": 6802,
+            "changed": 0,
+            "samples": 0,
+            "ms": 36.33
+          },
+          {
+            "enabled": 1,
+            "triangles": 173688,
+            "submitted": 139293,
+            "visible": 6802,
+            "changed": 2132,
+            "samples": 13677,
+            "ms": 41.5
+          }
+        ]
+      },
+      {
+        "hashes": {
+          "on": "7d8d6058ebea72a5fecb9ee20095ff9583ab2e0baaa078e36a546584c61906c5",
+          "off": "750424abbf574255278ee028d7fe7777852039300c46e259243e6c843190d798"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 173688,
+            "submitted": 139293,
+            "visible": 6802,
+            "changed": 0,
+            "samples": 0,
+            "ms": 44.51
+          },
+          {
+            "enabled": 1,
+            "triangles": 173688,
+            "submitted": 139293,
+            "visible": 6802,
+            "changed": 2132,
+            "samples": 13677,
+            "ms": 44.16
+          }
+        ]
+      },
+      {
+        "hashes": {
+          "on": "7d8d6058ebea72a5fecb9ee20095ff9583ab2e0baaa078e36a546584c61906c5",
+          "off": "750424abbf574255278ee028d7fe7777852039300c46e259243e6c843190d798"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 173688,
+            "submitted": 139293,
+            "visible": 6802,
+            "changed": 0,
+            "samples": 0,
+            "ms": 44.97
+          },
+          {
+            "enabled": 1,
+            "triangles": 173688,
+            "submitted": 139293,
+            "visible": 6802,
+            "changed": 2132,
+            "samples": 13677,
+            "ms": 50.54
+          }
+        ]
+      }
+    ],
+    "1": [
+      {
+        "hashes": {
+          "on": "a2b4a18635254665074294b46febf90e9834b2eec656f2931edb9e83e38c9f1c",
+          "off": "f0f57ae6407da076420a72804dce465afbfebeeb5566a48830445f8247849e20"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 173688,
+            "submitted": 28346,
+            "visible": 47484,
+            "changed": 0,
+            "samples": 0,
+            "ms": 24.02
+          },
+          {
+            "enabled": 1,
+            "triangles": 173688,
+            "submitted": 28346,
+            "visible": 47484,
+            "changed": 28344,
+            "samples": 96931,
+            "ms": 49.98
+          }
+        ]
+      },
+      {
+        "hashes": {
+          "on": "a2b4a18635254665074294b46febf90e9834b2eec656f2931edb9e83e38c9f1c",
+          "off": "f0f57ae6407da076420a72804dce465afbfebeeb5566a48830445f8247849e20"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 173688,
+            "submitted": 28346,
+            "visible": 47484,
+            "changed": 0,
+            "samples": 0,
+            "ms": 21.23
+          },
+          {
+            "enabled": 1,
+            "triangles": 173688,
+            "submitted": 28346,
+            "visible": 47484,
+            "changed": 28344,
+            "samples": 96931,
+            "ms": 52.74
+          }
+        ]
+      },
+      {
+        "hashes": {
+          "on": "a2b4a18635254665074294b46febf90e9834b2eec656f2931edb9e83e38c9f1c",
+          "off": "f0f57ae6407da076420a72804dce465afbfebeeb5566a48830445f8247849e20"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 173688,
+            "submitted": 28346,
+            "visible": 47484,
+            "changed": 0,
+            "samples": 0,
+            "ms": 23.37
+          },
+          {
+            "enabled": 1,
+            "triangles": 173688,
+            "submitted": 28346,
+            "visible": 47484,
+            "changed": 28344,
+            "samples": 96931,
+            "ms": 43.95
+          }
+        ]
+      }
+    ],
+    "2": [
+      {
+        "hashes": {
+          "on": "f45f5e33ae0b6988775e721127e0aa5bb8e426202dfb7c4e8ae6bfdcf409dffe",
+          "off": "d5ec5a732f41dd11f0436db604faf2c4c45a256f799a4192e912df59cd1e6c40"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 173688,
+            "submitted": 105885,
+            "visible": 781,
+            "changed": 0,
+            "samples": 0,
+            "ms": 111.94
+          },
+          {
+            "enabled": 1,
+            "triangles": 173688,
+            "submitted": 105885,
+            "visible": 781,
+            "changed": 235,
+            "samples": 1547,
+            "ms": 50.03
+          }
+        ]
+      },
+      {
+        "hashes": {
+          "on": "f45f5e33ae0b6988775e721127e0aa5bb8e426202dfb7c4e8ae6bfdcf409dffe",
+          "off": "d5ec5a732f41dd11f0436db604faf2c4c45a256f799a4192e912df59cd1e6c40"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 173688,
+            "submitted": 105885,
+            "visible": 781,
+            "changed": 0,
+            "samples": 0,
+            "ms": 42.78
+          },
+          {
+            "enabled": 1,
+            "triangles": 173688,
+            "submitted": 105885,
+            "visible": 781,
+            "changed": 235,
+            "samples": 1547,
+            "ms": 49.24
+          }
+        ]
+      },
+      {
+        "hashes": {
+          "on": "f45f5e33ae0b6988775e721127e0aa5bb8e426202dfb7c4e8ae6bfdcf409dffe",
+          "off": "d5ec5a732f41dd11f0436db604faf2c4c45a256f799a4192e912df59cd1e6c40"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 173688,
+            "submitted": 105885,
+            "visible": 781,
+            "changed": 0,
+            "samples": 0,
+            "ms": 28.81
+          },
+          {
+            "enabled": 1,
+            "triangles": 173688,
+            "submitted": 105885,
+            "visible": 781,
+            "changed": 235,
+            "samples": 1547,
+            "ms": 43.37
+          }
+        ]
+      }
+    ]
+  },
+  "3": {
+    "0": [
+      {
+        "hashes": {
+          "on": "9ab71bc80d13aae0111d2cba400e21c59d873cd2bb44a2fcb381b480a514e48e",
+          "off": "229588aa222594cca1a0a6b966ce89af37e2132a1ded1e80d54e8375309542a3"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 66106,
+            "submitted": 64148,
+            "visible": 6693,
+            "changed": 0,
+            "samples": 0,
+            "ms": 13.37
+          },
+          {
+            "enabled": 1,
+            "triangles": 66106,
+            "submitted": 64148,
+            "visible": 6693,
+            "changed": 2157,
+            "samples": 13326,
+            "ms": 17.8
+          }
+        ]
+      },
+      {
+        "hashes": {
+          "on": "9ab71bc80d13aae0111d2cba400e21c59d873cd2bb44a2fcb381b480a514e48e",
+          "off": "229588aa222594cca1a0a6b966ce89af37e2132a1ded1e80d54e8375309542a3"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 66106,
+            "submitted": 64148,
+            "visible": 6693,
+            "changed": 0,
+            "samples": 0,
+            "ms": 14.16
+          },
+          {
+            "enabled": 1,
+            "triangles": 66106,
+            "submitted": 64148,
+            "visible": 6693,
+            "changed": 2157,
+            "samples": 13326,
+            "ms": 21.78
+          }
+        ]
+      },
+      {
+        "hashes": {
+          "on": "9ab71bc80d13aae0111d2cba400e21c59d873cd2bb44a2fcb381b480a514e48e",
+          "off": "229588aa222594cca1a0a6b966ce89af37e2132a1ded1e80d54e8375309542a3"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 66106,
+            "submitted": 64148,
+            "visible": 6693,
+            "changed": 0,
+            "samples": 0,
+            "ms": 52.56
+          },
+          {
+            "enabled": 1,
+            "triangles": 66106,
+            "submitted": 64148,
+            "visible": 6693,
+            "changed": 2157,
+            "samples": 13326,
+            "ms": 19.12
+          }
+        ]
+      }
+    ],
+    "1": [
+      {
+        "hashes": {
+          "on": "3e739c0463ec951269c21eac02dba33c46d656694c439284d3b8a5c40d08d5c2",
+          "off": "37b13eed15a0a8903c3192fcdc7fc8253dd263fef31d7690aeee95e3f30c858d"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 66106,
+            "submitted": 10225,
+            "visible": 46939,
+            "changed": 0,
+            "samples": 0,
+            "ms": 15.93
+          },
+          {
+            "enabled": 1,
+            "triangles": 66106,
+            "submitted": 10225,
+            "visible": 46939,
+            "changed": 28084,
+            "samples": 95215,
+            "ms": 21.86
+          }
+        ]
+      },
+      {
+        "hashes": {
+          "on": "3e739c0463ec951269c21eac02dba33c46d656694c439284d3b8a5c40d08d5c2",
+          "off": "37b13eed15a0a8903c3192fcdc7fc8253dd263fef31d7690aeee95e3f30c858d"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 66106,
+            "submitted": 10225,
+            "visible": 46939,
+            "changed": 0,
+            "samples": 0,
+            "ms": 18.86
+          },
+          {
+            "enabled": 1,
+            "triangles": 66106,
+            "submitted": 10225,
+            "visible": 46939,
+            "changed": 28084,
+            "samples": 95215,
+            "ms": 21.49
+          }
+        ]
+      },
+      {
+        "hashes": {
+          "on": "3e739c0463ec951269c21eac02dba33c46d656694c439284d3b8a5c40d08d5c2",
+          "off": "37b13eed15a0a8903c3192fcdc7fc8253dd263fef31d7690aeee95e3f30c858d"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 66106,
+            "submitted": 10225,
+            "visible": 46939,
+            "changed": 0,
+            "samples": 0,
+            "ms": 9.34
+          },
+          {
+            "enabled": 1,
+            "triangles": 66106,
+            "submitted": 10225,
+            "visible": 46939,
+            "changed": 28084,
+            "samples": 95215,
+            "ms": 21.06
+          }
+        ]
+      }
+    ],
+    "2": [
+      {
+        "hashes": {
+          "on": "6aa3ceb21c65b3b831e2bdff000fa8d5f3ae1ad7cd379477d2da1e324ee31a32",
+          "off": "c7f2cbebc9f2f33c4d3443a422d8db06991c582098f1b080f232246ed2cb4b39"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 66106,
+            "submitted": 55299,
+            "visible": 760,
+            "changed": 0,
+            "samples": 0,
+            "ms": 11.31
+          },
+          {
+            "enabled": 1,
+            "triangles": 66106,
+            "submitted": 55299,
+            "visible": 760,
+            "changed": 230,
+            "samples": 1489,
+            "ms": 16.46
+          }
+        ]
+      },
+      {
+        "hashes": {
+          "on": "6aa3ceb21c65b3b831e2bdff000fa8d5f3ae1ad7cd379477d2da1e324ee31a32",
+          "off": "c7f2cbebc9f2f33c4d3443a422d8db06991c582098f1b080f232246ed2cb4b39"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 66106,
+            "submitted": 55299,
+            "visible": 760,
+            "changed": 0,
+            "samples": 0,
+            "ms": 13.01
+          },
+          {
+            "enabled": 1,
+            "triangles": 66106,
+            "submitted": 55299,
+            "visible": 760,
+            "changed": 230,
+            "samples": 1489,
+            "ms": 16.75
+          }
+        ]
+      },
+      {
+        "hashes": {
+          "on": "6aa3ceb21c65b3b831e2bdff000fa8d5f3ae1ad7cd379477d2da1e324ee31a32",
+          "off": "c7f2cbebc9f2f33c4d3443a422d8db06991c582098f1b080f232246ed2cb4b39"
+        },
+        "metrics": [
+          {
+            "enabled": 0,
+            "triangles": 66106,
+            "submitted": 55299,
+            "visible": 760,
+            "changed": 0,
+            "samples": 0,
+            "ms": 14.11
+          },
+          {
+            "enabled": 1,
+            "triangles": 66106,
+            "submitted": 55299,
+            "visible": 760,
+            "changed": 230,
+            "samples": 1489,
+            "ms": 18.1
+          }
+        ]
+      }
+    ]
+  }
+}

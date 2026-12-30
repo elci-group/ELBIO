@@ -1,0 +1,31 @@
+{
+  "local_record": {
+    "url": "https://www.wildlondon.org.uk/nature-reserves/woodberry-wetlands/wildlife",
+    "claim": "Lists wall barley among dominant nutrient-rich grassland species at Woodberry Wetlands."
+  },
+  "local_name_confirmation": {
+    "url": "https://www.newham.gov.uk/downloads/file/9458/eb070-newham-sinc-review-lwt-april-2025#page=119",
+    "claim": "Newham SINC Review April 2025, NeL18 St Mary\u2019s Churchyard Little Ilford: wall/grave vegetation includes Hordeum murinum."
+  },
+  "taxonomy_metrics": {
+    "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:405301-1/general-information",
+    "claim": "Kew POWO/GrassBase: species, elongated compressed spike length 20\u201370 (occasionally 120) mm, blade width 2\u20138 mm length up to 200 mm, companion lemma length 7\u201311 mm, lemma awn 10\u201340 mm."
+  },
+  "subspecies_reference_only": {
+    "url": "https://www.nzflora.info/factsheet/Taxon/Hordeum-murinum-subsp-murinum.html",
+    "claim": "Edgar and Connor: central lemma awns 15\u201345 mm; lateral 8.5\u201340 mm; paired glumes. Used for shape only, not assigning local subspecies."
+  },
+  "culm_range": {
+    "url": "https://ausgrass.org/content/hordeum-murinum",
+    "claim": "Herbarium-derived key gives culm 60\u2013600 mm, 3\u20135 nodes, 2\u20138 mm blades and triplet spikelet architecture."
+  },
+  "photo": {
+    "url": "https://commons.wikimedia.org/wiki/File:Hordeum_April_2010-1.jpg",
+    "creator": "Alvesgaspar",
+    "license": "CC BY-SA 3.0 Unported",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Hordeum_April_2010-1.jpg/500px-Hordeum_April_2010-1.jpg",
+    "sha256": "2069d2f1a8f324bfaf27ca653bebc09aa9501ffbdc41f66d6783d4b5262fbbcb",
+    "usage": "Reference only; no image pixels used as textures or donor geometry."
+  }
+}

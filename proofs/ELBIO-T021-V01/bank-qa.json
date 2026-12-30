@@ -1,0 +1,162 @@
+{
+  "isolated_roles": {
+    "71": {
+      "sha256": "bc5fd8bf28c0efd6168d3ce13639ec1983524a6730d4a77bd2516f63d3b281f5",
+      "surface": "culm rachis and rachilla longitudinal striae",
+      "rgba_ranges": [
+        [
+          122,
+          134
+        ],
+        [
+          127,
+          129
+        ],
+        [
+          121,
+          134
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "72": {
+      "sha256": "4c516678326209a7d9a7e6bc4c66aed31aaf9cb8d68a60a7b33a54c97c5a4abe",
+      "surface": "adaxial folded blade ribs",
+      "rgba_ranges": [
+        [
+          126,
+          130
+        ],
+        [
+          118,
+          138
+        ],
+        [
+          130,
+          142
+        ],
+        [
+          246,
+          251
+        ]
+      ]
+    },
+    "73": {
+      "sha256": "de1c408330b2edd8c86292782a50d2e376255f0dfca1e49b16dd743719f392e7",
+      "surface": "smooth waxy abaxial blade",
+      "rgba_ranges": [
+        [
+          128,
+          128
+        ],
+        [
+          126,
+          130
+        ],
+        [
+          68,
+          80
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "74": {
+      "sha256": "dd54fa9f98f633171acc27bb447f57631cc94e604b0e5b21b31794c3ff9a3d09",
+      "surface": "overlapping sheath laminate",
+      "rgba_ranges": [
+        [
+          127,
+          129
+        ],
+        [
+          123,
+          133
+        ],
+        [
+          129,
+          142
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "75": {
+      "sha256": "0767576cdc59de0e5a39f1720145cac42d0d60d3e5dc2b9ccdd25777ac268718",
+      "surface": "lemma and palea keeled fibre relief",
+      "rgba_ranges": [
+        [
+          127,
+          129
+        ],
+        [
+          122,
+          134
+        ],
+        [
+          116,
+          129
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "76": {
+      "sha256": "fe36837e198fd1809fd9e03ecf6b3b921a7b86d83257b8a5ed51c0503122ce2b",
+      "surface": "glume longitudinal veins and margin",
+      "rgba_ranges": [
+        [
+          127,
+          129
+        ],
+        [
+          121,
+          135
+        ],
+        [
+          129,
+          139
+        ],
+        [
+          248,
+          251
+        ]
+      ]
+    },
+    "77": {
+      "sha256": "9665706626fbe2e7ee5fc21a3183cfcb4808aa0c1789676e5969b45cffbcafc8",
+      "surface": "thin wavy ligule and auricle cuticle",
+      "rgba_ranges": [
+        [
+          127,
+          129
+        ],
+        [
+          126,
+          130
+        ],
+        [
+          111,
+          124
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    }
+  },
+  "unchanged_prior_pages": 71,
+  "source_sha256": "78db014ba58e863dbf8b9caaeb818d7262e341e5c8b268b58edf10ffe38c23c1",
+  "output_sha256": "4431ebf4c36560b81192e95ea189bb2bc0051155d1195b21f9b009b34bed60b2",
+  "material_scope": "Role-specific periodic external relief, roughness and AO proxies. Blade sides have separate roughness and relief. No measured BRDF, transmission or histology."
+}

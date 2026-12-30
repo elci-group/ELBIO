@@ -1,0 +1,4 @@
+# Reference photographs
+André Karwath aka Aka, **Lotus pedunculatus - blossom (aka).jpg**, [source](https://commons.wikimedia.org/wiki/File:Lotus_pedunculatus_-_blossom_(aka).jpg), CC BY-SA 2.5 Generic (https://creativecommons.org/licenses/by-sa/2.5/). Original 2248 × 1548, SHA256 fc73d716d78d1e4045e9219366b9fd2e66efeb7a536658d8e50652993d956697.
+André Karwath aka Aka, **Lotus pedunculatus - one plant (aka).jpg**, [source](https://commons.wikimedia.org/wiki/File:Lotus_pedunculatus_-_one_plant_(aka).jpg), CC BY-SA 2.5 Generic. Original 2000 × 3008, SHA256 cfb4f73037d2c119dcfeeef59ae45c882f2e624344c71c17c48971cc1a7aa41a.
+Both original photos kept unmodified in ref/ for source comparison. The review includes a resized flower photo, labelled and under its original licence; no photo pixels in Blender master, TexMat bank or native rendered geometry. No endorsement implied.

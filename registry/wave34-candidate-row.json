@@ -1,0 +1,15 @@
+{
+  "asset_id": "ELBIO-T098-V01",
+  "evidence": "London Wildlife Trust names leopard moth at Woodberry Wetlands. Townsend & Waring forewing 22\u201335 mm; two actual licensed male references independently viewed, not London specimens.",
+  "physical_variant_definition": "One authored adult male in resting pose; four closed wings with shared membrane/marking topology, six dark thoracic patches, combed antennae, piliform scales, six articulated-looking multi-part legs. Static, not rigged.",
+  "status": "candidate",
+  "blend_file": "ELBIO-T098-V01.blend",
+  "collection": "ELBIO-T098-V01 | male leopard moth",
+  "sha256": "a54a3dfcb9dc1d2f75f420f6c7a379f3ecd987a5e60333fcd04ab60fb841d251",
+  "quality": "HOLD: simplified eyes, limbs, venation, relatively even wing spots and coarse pile; no measured optical constants, certified morphology, native transmission, animation, lifecycle, site placement or production qualification.",
+  "integration": "Isolated historical Frame/Luminar/TexMat CPU inspection at 35\u00d7 magnification; not installed",
+  "license": "Original geometry and code; separate CC BY-SA 2.5 and 2.0 photos for reference only, not packaged.",
+  "reference_source_url": "https://commons.wikimedia.org/wiki/File:Zeuzera.pyrina.7335.jpg",
+  "biometric_source_url": "https://api.pageplace.de/preview/DT0400.9781472957306_A38656406/preview-9781472957306_A38656406.pdf#page=12",
+  "native_stage_scope": "123756 triangles; 2317 individually positive closed components, 25 stable-ID meshes; 22.671mm forewing chord, six distinct thoracic pigment patches. 237211/833830 native samples, 107180/332910 changed vs opt-out, 124586/363572 changed vs pristine bank ON, exact repeats, matching depth, zero opt-out sampling, CRC/geometry guards. No live placement or PS4 claim."
+}

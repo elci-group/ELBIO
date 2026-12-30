@@ -1,0 +1,24 @@
+{
+  "asset_id": "ELBIO-T024-V01",
+  "status": "candidate",
+  "blend_file": "ELBIO-T024-V01.blend",
+  "collection": "ELBIO-T024-V01 | lesser trefoil",
+  "sha256": "f9d5d46e73a662fde0f9c47760cb6ca66678fbd9d97af1746a9691078409eba5",
+  "physical_variant_definition": "One flowering/partly spent annual with 4 non-rooting shoots, 22 strongly trifoliate leaves, 9 axillary racemose heads/98 florets, illustrative attached slender taproot/fibres",
+  "quality": "HOLD: petal tips and foliage still stylised; root dimensions inferred; seasonal, LOD, optical calibration, surveyed placement and production unqualified",
+  "integration": "Historical CPU Frame/Luminar/TexMat isolated A/B only; not installed",
+  "evidence": "LWT Woodberry meadow common-name record; Bexley Howbury Lane independent historic scientific-name record, no surveyed coordinates",
+  "license": "ELBIO original master; separately attributed CC BY 2.0 reference photographs, no source pixels baked into model",
+  "reference_source_url": "https://commons.wikimedia.org/wiki/File:Trifolium_dubium_flower2_(10640455666).jpg",
+  "biometric_source_url": "https://floraseries.landcareresearch.co.nz/taxa/9482a275-5463-4b48-8909-e7ccaf5e914d",
+  "library_file_id": "[private delivery reference omitted]",
+  "proof_library_file_id": "[private delivery reference omitted]",
+  "native_stage_proof_library_id": "[private delivery reference omitted]",
+  "preview_library_file_id": "[private delivery reference omitted]",
+  "native_stage_scope": "187238 native triangles,2033 closed positive components,7 roles sampled whole; whole/macro62757/242355 TexMat writes,27129/88348 RGB changes,prior-bank AB38665/123708 changed,OFF0,depth/repeat exact,corruption rejected,isolated historical CPU host",
+  "_meta": {
+    "metrics": "187238T, 2033 positive closed individual components, 66 leaflets/9 racemose heads/98 florets/43 root pieces, 2229 actual metrics. Native whole/macro 62757/242355 samples and 27129/88348 changed pixels; previous-bank A/B 38665/123708; parent independently exact re-cook and native replay.",
+    "proof_sha256": "06d3cf89bced776d62bc7a5e509efb73b315f4a9d20f9769267795c4960b3107",
+    "review_sha256": "83233d22a59c18eb285cb7363b7ba9d76d466fb011b93b52ce7668cecb33cc09"
+  }
+}

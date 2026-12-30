@@ -1,0 +1,184 @@
+{
+  "asset_id": "ELBIO-T021-V01",
+  "collection": "ELBIO-T021-V01 | awnless perennial ryegrass",
+  "master_sha256": "2062093f9421c6985027cab82395f69437ae74eab538d5a24b6ee5aa3701c0be",
+  "source_geometry_uv_role_digest": "73fe4cfa372a406af10a165213c31c20958da65d9c7a4c76b32dbb10d4f8174c",
+  "mesh_objects": 5,
+  "triangles": 183248,
+  "closed_components": 1204,
+  "nonpositive_volume_components": 0,
+  "role_counts": {
+    "72": 16308,
+    "73": 12960,
+    "75": 127296,
+    "76": 8432,
+    "74": 7992,
+    "77": 6264,
+    "71": 3996
+  },
+  "bounds_min_m": [
+    -0.12395980209112167,
+    -0.136270210146904,
+    0.00012069624790456146
+  ],
+  "bounds_max_m": [
+    0.12116575241088867,
+    0.12041372060775757,
+    0.4640531539916992
+  ],
+  "meshes": [
+    {
+      "name": "Blades \u2022 keeled ribbed upper and glossy lower faces",
+      "vertices": 14688,
+      "triangles": 29268,
+      "closed_components": 27,
+      "component_volume_min_m3": 1.3859380138010965e-08,
+      "component_volume_max_m3": 3.120320035188753e-08,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 2.281165705387831e-10,
+      "min_double_UV_area": 2.2890182708766373e-10,
+      "uv_layer": "MetricUV",
+      "bounds_min_m": [
+        -0.12395980209112167,
+        -0.12279672175645828,
+        0.0027436786331236362
+      ],
+      "bounds_max_m": [
+        0.12116575241088867,
+        0.12041372060775757,
+        0.2400967925786972
+      ],
+      "bounds_extent_mm": [
+        245.12555450201035,
+        243.21044236421585,
+        237.35311394557357
+      ],
+      "roles": {
+        "72": 16308,
+        "73": 12960
+      }
+    },
+    {
+      "name": "Distichous florets \u2022 keeled lemma and palea",
+      "vertices": 65520,
+      "triangles": 127296,
+      "closed_components": 936,
+      "component_volume_min_m3": 1.0789737368288684e-10,
+      "component_volume_max_m3": 2.9196344201485813e-10,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 4.278540247739421e-10,
+      "min_double_UV_area": 4.2793920028747445e-10,
+      "uv_layer": "MetricUV",
+      "bounds_min_m": [
+        -0.11196538060903549,
+        -0.136270210146904,
+        0.23380234837532043
+      ],
+      "bounds_max_m": [
+        0.03835556283593178,
+        0.0665358155965805,
+        0.4640531539916992
+      ],
+      "bounds_extent_mm": [
+        150.32094344496727,
+        202.8060257434845,
+        230.25080561637878
+      ],
+      "roles": {
+        "75": 127296
+      }
+    },
+    {
+      "name": "Outward glumes \u2022 terminal spikelet pairs",
+      "vertices": 4340,
+      "triangles": 8432,
+      "closed_components": 62,
+      "component_volume_min_m3": 2.747725873437113e-10,
+      "component_volume_max_m3": 4.4669392683107667e-10,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 6.934970130252893e-10,
+      "min_double_UV_area": 6.935082632539636e-10,
+      "uv_layer": "MetricUV",
+      "bounds_min_m": [
+        -0.10914930701255798,
+        -0.13409850001335144,
+        0.23392680287361145
+      ],
+      "bounds_max_m": [
+        0.037714388221502304,
+        0.06565388292074203,
+        0.45971235632896423
+      ],
+      "bounds_extent_mm": [
+        146.8636952340603,
+        199.75238293409348,
+        225.78555345535278
+      ],
+      "roles": {
+        "76": 8432
+      }
+    },
+    {
+      "name": "Split sheaths \u2022 ligules \u2022 paired auricles",
+      "vertices": 7344,
+      "triangles": 14256,
+      "closed_components": 108,
+      "component_volume_min_m3": 8.535530493973043e-11,
+      "component_volume_max_m3": 2.4063116057717794e-08,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 1.0606266821339647e-09,
+      "min_double_UV_area": 1.0608811782319619e-09,
+      "uv_layer": "MetricUV",
+      "bounds_min_m": [
+        -0.03607998788356781,
+        -0.041340846568346024,
+        0.003380000125616789
+      ],
+      "bounds_max_m": [
+        0.019106397405266762,
+        0.024211078882217407,
+        0.21895720064640045
+      ],
+      "bounds_extent_mm": [
+        55.18638528883457,
+        65.55192545056343,
+        215.57720052078366
+      ],
+      "roles": {
+        "74": 7992,
+        "77": 6264
+      }
+    },
+    {
+      "name": "Tiller axes \u2022 rachides \u2022 rachillae",
+      "vertices": 2140,
+      "triangles": 3996,
+      "closed_components": 71,
+      "component_volume_min_m3": 5.403102516337102e-10,
+      "component_volume_max_m3": 6.457915700464117e-07,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 1.60707041492524e-08,
+      "min_double_UV_area": 1.607285517784287e-08,
+      "uv_layer": "MetricUV",
+      "bounds_min_m": [
+        -0.1085592657327652,
+        -0.13272297382354736,
+        0.00012069624790456146
+      ],
+      "bounds_max_m": [
+        0.036402832716703415,
+        0.06547902524471283,
+        0.4595676362514496
+      ],
+      "bounds_extent_mm": [
+        144.9620984494686,
+        198.2019990682602,
+        459.446940003545
+      ],
+      "roles": {
+        "71": 3996
+      }
+    }
+  ],
+  "scope": "Independent fresh Blender reopen, exact finite world-space mesh/metric UV, manifold and per-component orientation; not optical/lifecycle/site/production qualification."
+}

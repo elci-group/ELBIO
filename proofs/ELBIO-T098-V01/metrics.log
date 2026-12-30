@@ -1,0 +1,106 @@
+{
+  "blend_sha256": "a54a3dfcb9dc1d2f75f420f6c7a379f3ecd987a5e60333fcd04ab60fb841d251",
+  "parts": 25,
+  "closed_positive_signed_volumes": 2317,
+  "minimum_single_part_volume_m3": 1.251765874647071e-13,
+  "geometry_measurements": {
+    "03-Thorax": {
+      "dark_patch_components": 6,
+      "centroids_mm": [
+        [
+          -0.9903555165964191,
+          2.9540549050532765,
+          4.268452519091306
+        ],
+        [
+          1.0147324472800205,
+          -1.1890149746118976,
+          4.274009575721683
+        ],
+        [
+          0.9903555218880247,
+          2.9540549050532765,
+          4.2684525009486585
+        ],
+        [
+          -1.0147324508804942,
+          -1.1890149746118976,
+          4.274009578121999
+        ],
+        [
+          0.9916165520511298,
+          0.9221588358438263,
+          4.649574591683737
+        ],
+        [
+          -0.991616560065228,
+          0.9221588358438263,
+          4.6495746389247365
+        ]
+      ]
+    },
+    "08-Forewing--1": {
+      "dark_patch_components": 132,
+      "independent_maculae_per_face": 66,
+      "longitudinal_extent_mm": 22.55399664863944,
+      "extreme_endpoint_distance_mm": 22.671239034258694
+    },
+    "08-Forewing-1": {
+      "dark_patch_components": 132,
+      "independent_maculae_per_face": 66,
+      "longitudinal_extent_mm": 22.55399664863944,
+      "extreme_endpoint_distance_mm": 22.671239034258694
+    },
+    "08-Hindwing--1": {
+      "dark_patch_components": 52,
+      "independent_maculae_per_face": 26,
+      "longitudinal_extent_mm": 16.808660730021074,
+      "extreme_endpoint_distance_mm": 16.989623118246914
+    },
+    "08-Hindwing-1": {
+      "dark_patch_components": 52,
+      "independent_maculae_per_face": 26,
+      "longitudinal_extent_mm": 16.808660730021074,
+      "extreme_endpoint_distance_mm": 16.989623118246914
+    }
+  },
+  "six_contacts_over_abdomen_mm": [
+    [
+      -1,
+      -5,
+      0.6045494228601456
+    ],
+    [
+      -1,
+      -8,
+      0.6473604589700699
+    ],
+    [
+      -1,
+      -11.5,
+      0.5205441266298294
+    ],
+    [
+      1,
+      -5,
+      0.6053932011127472
+    ],
+    [
+      1,
+      -8,
+      0.6472468376159668
+    ],
+    [
+      1,
+      -11.5,
+      0.5205161869525909
+    ]
+  ],
+  "legs_each_13_components": 6,
+  "antennae_each_31_components": 2,
+  "note": "Folded pose, not measured wingspan. Endpoint length is not the projection of living articulated wings. Surface clearances only at six prescribed rays; no general collision-clearance assertion."
+}
+Blender 4.3.2
+Read blend: "/tmp/elbio-wave34-new/ELBIO-T098-V01.blend"
+
+Blender quit

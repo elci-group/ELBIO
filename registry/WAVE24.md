@@ -1,0 +1,4 @@
+# ELBIO Wave24
+39 physical candidates / 961 planned / 0 production qualified.
+One new T022-V01 flowering meadow vetchling. 278702 native triangles; 1042 closed manifold pieces; whole/macro 19034/177109 TexMat writes, 5279/78819 changed pixels; OFF0, exact depth/repeats and corrupt-bank rejection; all seven roles sampled whole. Isolated actual historical CPU host.
+Appearance, LOD, lifecycle, surveyed placement and live integration HOLD. Master [private delivery reference omitted]; SHA256 2f82e746977e33950a963fffc7719255017c98486d84a97ccf873458415db3af; proof [private delivery reference omitted], SHA256 5d958d1f4c31f50e0cf3b84a51f821bd944904bc40f0028259da2688f0302819; review [private delivery reference omitted], SHA256 e7a9620cf57956aaa89dead12559b6a3a6c163e3bc52cf066698022880b0202b. Exact Wave23 parent hash dc17ba3db9f413fbacfbef939dbf02a6f6d02a5f984eb39e9858a2270e8fe224. 999 CSV lines and JSON records unchanged; taxa.csv unchanged.

@@ -1,0 +1,35 @@
+{
+  "fresh_mesh_measurements": 564,
+  "leaflets": 138,
+  "terminal_leaflets": 30,
+  "terminal_projected_length_mm": [
+    58.808940527832036,
+    94.69846513829417
+  ],
+  "terminal_projected_width_mm": [
+    27.423163193589993,
+    59.605341409067286
+  ],
+  "all_leaflets_projected_length_mm": [
+    34.55452844309414,
+    94.69846513829417
+  ],
+  "all_leaflets_projected_width_mm": [
+    17.59649831674148,
+    59.605341409067286
+  ],
+  "fruit_aggregate_count": 30,
+  "fruit_projected_length_mm": [
+    13.831293338109674,
+    19.288009995137358
+  ],
+  "fruit_projected_width_mm": [
+    9.982580146596142,
+    14.60424867174892
+  ],
+  "separate_drupelets": 1200,
+  "compound_leaf_groups": 30,
+  "prickles": 45,
+  "within_rounding_0.05mm": 1,
+  "scope": "Aggregate profile comparison; fruit outer tip extensions differ from nominal receptor axis; not taxonomic key or measured anatomy."
+}

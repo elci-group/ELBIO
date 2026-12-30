@@ -1,0 +1,50 @@
+{
+  "taxon": "Lathyrus pratensis L.",
+  "local_occurrence": {
+    "organization": "London Wildlife Trust",
+    "url": "https://www.wildlondon.org.uk/nature-reserves/woodberry-wetlands/wildlife",
+    "fact": "The site's created wildflower meadow includes meadow vetchling.",
+    "scope": "Reserve-level occurrence, not surveyed coordinates, population or exact current individual."
+  },
+  "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:501954-1/general-information",
+  "biometrics": [
+    {
+      "url": "https://fermanagh.bsbi.org/lathyrus-pratensis-l",
+      "source": "Botanical Society of Britain and Ireland: var. pratensis leaflets 12\u201335 \u00d7 4\u201310 mm; morphology used without claiming variety determination."
+    },
+    {
+      "url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Lathyrus+pratensis",
+      "source": "UBC E-Flora: branched wingless stems of 40\u2013100 cm, paired narrow leaflets, tendrils, 3\u201312 flowers per axillary cluster, corolla length 12\u201317 mm and 6\u20138 mm calyx."
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/9861/lathyrus-pratensis/details",
+      "source": "RHS: scrambling growth habit and seasonal yellow flower racemes; stage is summer flowering."
+    },
+    {
+      "url": "https://flora-burren.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=38118",
+      "source": "Reference for bilateral five-petal flower (one standard, two wings, two keel petals), five calyx teeth and pointed stipules."
+    }
+  ],
+  "photos": [
+    {
+      "file": "ref/habit.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lathyrus_pratensis_RF.jpg",
+      "creator": "Robert Flogaus-Faust",
+      "date": "2010-06-13",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "9a7ce4bbf2462ee4061003dde5037b35ba000e57c66566464841800b07eb184d",
+      "modification": "Wikimedia reduced-size rendition; separate photographic reference only; not UV mapped or embedded in Blender."
+    },
+    {
+      "file": "ref/detail.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lathyrus_pratensis_216808261.jpg",
+      "creator": "Marina Potapova",
+      "date": "2022-07-24",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "3a29743165095cd33c15eede24c45f332cbdb2e48c743d40c6646f3873f5ce76",
+      "modification": "Unmodified source file; not used as texture or incorporated into geometry."
+    }
+  ]
+}

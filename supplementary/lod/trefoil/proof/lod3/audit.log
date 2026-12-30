@@ -1,0 +1,38 @@
+{
+  "asset_id": "ELBIO-T023-V01",
+  "mesh_objects": 4,
+  "closed_consistent_manifold_components": 814,
+  "triangles": 66106,
+  "roles": {
+    "72": 11316,
+    "73": 14022,
+    "71": 4536,
+    "74": 14448,
+    "75": 5848,
+    "76": 14448,
+    "77": 1488
+  },
+  "min_double_triangle_area_m2": 1.0830260299687922e-10,
+  "min_double_UV_area": 1.0863422661433475e-10,
+  "aabb_min_m": [
+    -0.1322377473115921,
+    -0.13983961939811707,
+    -0.06031818687915802
+  ],
+  "aabb_max_m": [
+    0.13010665774345398,
+    0.11074501276016235,
+    0.5369497537612915
+  ],
+  "native_stream_sha256": "6240f317081a10891f618a88d36816022ef0cd36c00b13400f3d6e4de8e43e64",
+  "native_gzip_bytes": 1797626,
+  "native_gzip_sha256": "c65f1eb3a5b9fd594b5413650959517a18d4a5cfdbd747b79a4eeff653832bf5",
+  "blend_sha256": "3f105194f6d80e0cd91584436d80073cae0d596e81e472926df1b1afaa08a157",
+  "native_uv_period_m": 0.01,
+  "declared_source": "fresh independent read of .blend, not build memory",
+  "note": "Closed individual external geometric organ volumes; no measured internal histology/cross sections."
+}
+Blender 4.3.2
+Read blend: "/tmp/elbio-wave26-trefoil-lod/lod3/ELBIO-T023-V01.blend"
+
+Blender quit

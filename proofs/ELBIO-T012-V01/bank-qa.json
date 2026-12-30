@@ -1,0 +1,162 @@
+{
+  "isolated_roles": {
+    "71": {
+      "sha256": "a478676322b9c6bfbd3342b74ee2b77004e5424fe9c922c26fb2e5795edbc75f",
+      "surface": "cane and longitudinal bark striae",
+      "rgba_ranges": [
+        [
+          118,
+          138
+        ],
+        [
+          127,
+          129
+        ],
+        [
+          152,
+          164
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "72": {
+      "sha256": "8d07cdcd27f0cacd894b5b240e8d378ad4d1c404ce5b8b2c82c7be0e3332dd42",
+      "surface": "adaxial leaf fine vein-cell relief",
+      "rgba_ranges": [
+        [
+          121,
+          135
+        ],
+        [
+          123,
+          133
+        ],
+        [
+          85,
+          98
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "73": {
+      "sha256": "0180b650c7da773f50825adc78550e462f802fa27e824ff2250eded1bab7addd",
+      "surface": "abaxial dense pubescence proxy",
+      "rgba_ranges": [
+        [
+          114,
+          142
+        ],
+        [
+          119,
+          137
+        ],
+        [
+          162,
+          175
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "74": {
+      "sha256": "ade4516520c4b45ddeed2c3e11f746b7a64d30886308332387412e7412b8772c",
+      "surface": "petiolule calyx fibrous relief",
+      "rgba_ranges": [
+        [
+          122,
+          134
+        ],
+        [
+          127,
+          129
+        ],
+        [
+          134,
+          147
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "75": {
+      "sha256": "dedadce072902ab754f0a2b78c0c38cdea37ed1acc3a8b8456804293c66b3df1",
+      "surface": "green drupelet cuticle",
+      "rgba_ranges": [
+        [
+          126,
+          130
+        ],
+        [
+          126,
+          130
+        ],
+        [
+          62,
+          75
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "76": {
+      "sha256": "5f27079420de6d38ec18e5f4c2ab58d8821f44b789eeae976181db58f0ac1948",
+      "surface": "red drupelet cuticle",
+      "rgba_ranges": [
+        [
+          127,
+          129
+        ],
+        [
+          127,
+          129
+        ],
+        [
+          50,
+          62
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    },
+    "77": {
+      "sha256": "071c1d2265a9ef8bd95741df5eb4ac8057593cfb3efe5c0337713d749bd8fe52",
+      "surface": "ripe glossy drupelet cuticle",
+      "rgba_ranges": [
+        [
+          127,
+          129
+        ],
+        [
+          127,
+          129
+        ],
+        [
+          40,
+          52
+        ],
+        [
+          245,
+          251
+        ]
+      ]
+    }
+  },
+  "unchanged_prior_pages": 71,
+  "source_sha256": "78db014ba58e863dbf8b9caaeb818d7262e341e5c8b268b58edf10ffe38c23c1",
+  "output_sha256": "44490afcb40bf7c59111bd4bc174a54f3ca236883790c7337e749c99615ef1c7",
+  "material_scope": "Role-specific periodic external relief, roughness and AO proxies. Bramble leaf sides have separate relief and roughness. No measured BRDF, transmission or histology."
+}

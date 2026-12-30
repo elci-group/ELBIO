@@ -1,0 +1,14 @@
+{
+  "identical_non_lamina_meshes": 6,
+  "exact_retained_lamina_vertices": 53586,
+  "max_vertex_delta_m": 0,
+  "source_organ_manifest_geometry_index_excluded_exact": true,
+  "source_and_lod_non_lamina_digests": {
+    "01 Older grey woody branch": "d867115ba6d40db5e496e37755b0b4b2f083c709ddbc8a7bdf06300251a6178f",
+    "02 Young shoot extensions": "751bb7c428c6eeb2fc17e78ae1190be186ea67cdd20e5d6f7b76a3e07f0665b1",
+    "04 Petioles veins and fruit pedicels": "55479b438a095cddcaf86b395cf81a2d77e49ccab4b3331e08aa89f1584a0884",
+    "05 Axillary woody thorns": "87d26514416c0548ed517e58f7497f9364bf1af708c31d82e1b9b3388ea310a8",
+    "06 Red pome fruit surfaces": "9d58b11b674979c67be08a30992b14f9968a1739293b4a68e7858169a5494213",
+    "07 Persistent deflexed sepals": "be2bf10eb6749ff0a1fe6eeb3f97ada75254744d304416d26a4a5d6f5c671d0e"
+  }
+}

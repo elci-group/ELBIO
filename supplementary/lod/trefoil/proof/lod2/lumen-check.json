@@ -1,0 +1,23 @@
+{
+  "three_genus_one_components": [
+    {
+      "vertices": 588,
+      "edges": 1176,
+      "faces": 588,
+      "euler": 0
+    },
+    {
+      "vertices": 588,
+      "edges": 1176,
+      "faces": 588,
+      "euler": 0
+    },
+    {
+      "vertices": 588,
+      "edges": 1176,
+      "faces": 588,
+      "euler": 0
+    }
+  ],
+  "note": "Closed boundary includes geometrically modelled inner wall and annular ends; topology, not biological permeability."
+}

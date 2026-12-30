@@ -1,0 +1,8 @@
+{
+  "asset_id": "ELBIO-T021-V01",
+  "taxon": "Lolium perenne",
+  "bank_scope": "isolated, not global allocations",
+  "rgba8_ranges": "bank-qa.json",
+  "reviewed_master": "2062093f9421c6985027cab82395f69437ae74eab538d5a24b6ee5aa3701c0be",
+  "native_source_stream": "f7a2b008feac4f2cebc1210815c200e0e84f7b1288341a56070980f80cfb2576"
+}

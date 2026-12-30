@@ -137,5 +137,53 @@
     "license": "CC BY 4.0 (Alexei Ostapenko)",
     "storage": "direct",
     "parts": []
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T023-V01-LOD1"
+    ],
+    "path": "supplementary/lod/trefoil/ELBIO-T023-V01-LOD1.blend",
+    "size": 4362096,
+    "sha256": "18c9d63fffde3feefc68704ba1d8a4451f9674a5b2938a7eb33a503085cd351f",
+    "scope": "Optional same-specimen optical LOD; no canonical variant or production admission.",
+    "license": "MIT (original authored geometry; reference photos attributed separately)",
+    "storage": "direct",
+    "parts": []
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T023-V01-LOD2"
+    ],
+    "path": "supplementary/lod/trefoil/ELBIO-T023-V01-LOD2.blend",
+    "size": 3541292,
+    "sha256": "30a5f9dd9afb70f98e30a8f806c37e70aac8cc2e68dd0d7b28fdd5216cba69d6",
+    "scope": "Optional same-specimen optical LOD; no canonical variant or production admission.",
+    "license": "MIT (original authored geometry; reference photos attributed separately)",
+    "storage": "direct",
+    "parts": []
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T023-V01-LOD3"
+    ],
+    "path": "supplementary/lod/trefoil/ELBIO-T023-V01-LOD3.blend",
+    "size": 1360250,
+    "sha256": "3f105194f6d80e0cd91584436d80073cae0d596e81e472926df1b1afaa08a157",
+    "scope": "Optional same-specimen optical LOD; no canonical variant or production admission.",
+    "license": "MIT (original authored geometry; reference photos attributed separately)",
+    "storage": "direct",
+    "parts": []
+  },
+  {
+    "asset_ids": [
+      "ELBIO-T009-V01-LOD1"
+    ],
+    "path": "supplementary/lod/hawthorn/ELBIO-T009-V01-LOD1.blend",
+    "size": 5288272,
+    "sha256": "ea5c33cbf9dd633d8efd268ef95d3e495c074bdf9d57971b198c1be840ede09b",
+    "scope": "Optional same-specimen optical LOD; no canonical variant or production admission.",
+    "license": "MIT (original authored geometry; reference photos attributed separately)",
+    "storage": "direct",
+    "parts": []
   }
 ]

@@ -1,0 +1,96 @@
+{
+  "asset_id": "ELBIO-T020-V01",
+  "collection": "ELBIO-T020-V01 | green awned wall barley",
+  "master_sha256": "77b6f67e0666625a045b61d39150570ecca1caea4b4220f1daf429e14035a6aa",
+  "source_geometry_uv_role_digest": "793a8bb032204d7bda9b6d9e3b22b0c011089a61e55a496702417f2780ad34d7",
+  "mesh_objects": 4,
+  "triangles": 140528,
+  "closed_components": 1296,
+  "nonpositive_volume_components": 0,
+  "role_counts": {
+    "71": 1928,
+    "75": 52416,
+    "76": 72576,
+    "77": 840,
+    "72": 4992,
+    "73": 6192,
+    "74": 1584
+  },
+  "bounds_min_m": [
+    -0.07396967709064484,
+    -0.1363619863986969,
+    -0.0203577671200037
+  ],
+  "bounds_max_m": [
+    0.0951995998620987,
+    0.11722420901060104,
+    0.41808563470840454
+  ],
+  "meshes": [
+    {
+      "name": "Compressed barley spikes and awns",
+      "vertices": 65220,
+      "triangles": 125720,
+      "closed_components": 1180,
+      "component_volume_min_m3": 5.0963529457570924e-11,
+      "component_volume_max_m3": 4.016373211832602e-08,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 3.807802907952144e-10,
+      "min_double_UV_area": 3.8083830556433973e-10,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "71": 728,
+        "75": 52416,
+        "76": 72576
+      }
+    },
+    {
+      "name": "Fibrous root network",
+      "vertices": 476,
+      "triangles": 840,
+      "closed_components": 28,
+      "component_volume_min_m3": 2.020749657407302e-09,
+      "component_volume_max_m3": 3.6189436336079564e-09,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 4.269146066452904e-09,
+      "min_double_UV_area": 4.269292599686109e-09,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "77": 840
+      }
+    },
+    {
+      "name": "Folded parallel-veined leaves",
+      "vertices": 5712,
+      "triangles": 11184,
+      "closed_components": 60,
+      "component_volume_min_m3": 7.646734339583987e-11,
+      "component_volume_max_m3": 5.242101365908274e-08,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 1.1533938082674093e-11,
+      "min_double_UV_area": 1.1559999787013513e-11,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "72": 4992,
+        "73": 6192
+      }
+    },
+    {
+      "name": "Four tapering culms and nodes",
+      "vertices": 1448,
+      "triangles": 2784,
+      "closed_components": 28,
+      "component_volume_min_m3": 2.0401057147443436e-08,
+      "component_volume_max_m3": 1.155302753436704e-06,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 3.2143316259710886e-07,
+      "min_double_UV_area": 3.214363807374873e-07,
+      "uv_layer": "MetricUV",
+      "roles": {
+        "71": 1200,
+        "74": 1584
+      }
+    }
+  ],
+  "scope": "Independent fresh Blender reopen, exact finite world-space mesh/metric UV, manifold and per-component orientation; not optical/lifecycle/site/production qualification."
+}

@@ -1,0 +1,50 @@
+{
+  "accepted_taxon": {
+    "name": "Trifolium dubium Sibth.",
+    "source": "Royal Botanic Gardens, Kew, Plants of the World Online",
+    "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:523099-1",
+    "scope": "accepted flowering annual; no local survey identity inferred from taxonomy alone"
+  },
+  "Hackney_occurrence": {
+    "source": "London Wildlife Trust; Wildlife at Woodberry Wetlands, Wildflower meadow section",
+    "url": "https://www.wildlondon.org.uk/nature-reserves/woodberry-wetlands/wildlife",
+    "scope": "site-level common-name record, not a coordinate for the illustrated individual, collection date or local photograph"
+  },
+  "separate_scientific_name_in_London": {
+    "source": "London Borough of Bexley, SINC Partial Review consultation appendix 1, p.166. Howbury Lane, 2003 plant record.",
+    "url": "https://www.bexley.gov.uk/sites/default/files/2021-10/Appendix-1-to-SINC-Partial-Review-Consultation-Paper.pdf#page=166",
+    "scope": "separate borough and historical record; not the Woodberry meadow"
+  },
+  "measurements": {
+    "source": "Webb, Sykes & Garnock-Jones, Flora of New Zealand, Vol. IV (1988), Trifolium dubium",
+    "url": "https://floraseries.landcareresearch.co.nz/taxa/9482a275-5463-4b48-8909-e7ccaf5e914d",
+    "rules": "non-rooting ascending/procumbent stems, three leaflets, obovate blades with fine marginal teeth and usually a slight apical notch; leaflet 3\u201312 mm, lateral petiolules below 1 mm, terminal up to 2\u20133 mm; axillary short-pedicelled racemose heads generally 5\u201320 (to 25) florets, 0\u20131 mm pedicels; 2.5\u20134 mm yellow corolla; three longer and two shorter calyx teeth."
+  },
+  "root": {
+    "source": "Alaska Natural Heritage Program, species biography, Trifolium dubium, p.1",
+    "url": "https://accs.uaa.alaska.edu/wp-content/uploads/Trifolium_dubium_BIO_TRDU2.pdf#page=1",
+    "scope": "slender branched axis with fibrous laterals; root depth, number, geometry and optical properties are illustrative"
+  },
+  "photos": [
+    {
+      "asset": "rose-head.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Trifolium_dubium_flower2_(10640455666).jpg",
+      "creator": "Harry Rose",
+      "licence": "Creative Commons Attribution 2.0 Generic",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Reference preview converted to JPEG; review sheet may resize or crop; never baked onto model.",
+      "purpose": "Raised cupped yellow petals, upright crowded corollas, small green calyces, small-leaf stalk relationship; non-London close-up",
+      "sha256": "29729dd6dca2a864a1e19b966f03de9df01598af649b21be2e52dc57b22d40b2"
+    },
+    {
+      "asset": "rose-habit.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Trifolium_dubium_plant1_(10621052885).jpg",
+      "creator": "Harry Rose",
+      "licence": "Creative Commons Attribution 2.0 Generic",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Reference preview converted to JPEG; review sheet may resize or crop; never baked onto model.",
+      "purpose": "Loose colony habit with pale reflexed older heads and variable density; non-London habitat photograph, not a surveyed target",
+      "sha256": "ed71d2c9a7bef2d3c76078d5865df7fa1b42d07e56f34760035f4ac61739cad5"
+    }
+  ]
+}

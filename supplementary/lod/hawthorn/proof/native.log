@@ -1,0 +1,156 @@
+base 0 0 TEEF TexMat v1: on (75 cooked pages, 1703832 bytes resident)
+Luminar=0 triangles=464146 submitted=456555 visible=26287 changed=0 samples=0 ms=192.99
+role[71]=0 role[72]=0 role[73]=0 role[74]=0 role[75]=0 role[76]=0 role[77]=0 
+Luminar=1 triangles=464146 submitted=456555 visible=26287 changed=16098 samples=43159 ms=129.21
+role[71]=13249 role[72]=4148 role[73]=14190 role[74]=6002 role[75]=1179 role[76]=4074 role[77]=317 
+
+base 0 1 TEEF TexMat v1: on (75 cooked pages, 1703832 bytes resident)
+Luminar=0 triangles=464146 submitted=456555 visible=26287 changed=0 samples=0 ms=183.11
+role[71]=0 role[72]=0 role[73]=0 role[74]=0 role[75]=0 role[76]=0 role[77]=0 
+Luminar=1 triangles=464146 submitted=456555 visible=26287 changed=16098 samples=43159 ms=122.20
+role[71]=13249 role[72]=4148 role[73]=14190 role[74]=6002 role[75]=1179 role[76]=4074 role[77]=317 
+
+base 0 2 TEEF TexMat v1: on (75 cooked pages, 1703832 bytes resident)
+Luminar=0 triangles=464146 submitted=456555 visible=26287 changed=0 samples=0 ms=217.52
+role[71]=0 role[72]=0 role[73]=0 role[74]=0 role[75]=0 role[76]=0 role[77]=0 
+Luminar=1 triangles=464146 submitted=456555 visible=26287 changed=16098 samples=43159 ms=128.78
+role[71]=13249 role[72]=4148 role[73]=14190 role[74]=6002 role[75]=1179 role[76]=4074 role[77]=317 
+
+base 1 0 TEEF TexMat v1: on (75 cooked pages, 1703832 bytes resident)
+Luminar=0 triangles=464146 submitted=90275 visible=315455 changed=0 samples=0 ms=90.95
+role[71]=0 role[72]=0 role[73]=0 role[74]=0 role[75]=0 role[76]=0 role[77]=0 
+Luminar=1 triangles=464146 submitted=90275 visible=315455 changed=223193 samples=598748 ms=157.96
+role[71]=93169 role[72]=71233 role[73]=172999 role[74]=121239 role[75]=10775 role[76]=121031 role[77]=8302 
+
+base 1 1 TEEF TexMat v1: on (75 cooked pages, 1703832 bytes resident)
+Luminar=0 triangles=464146 submitted=90275 visible=315455 changed=0 samples=0 ms=88.77
+role[71]=0 role[72]=0 role[73]=0 role[74]=0 role[75]=0 role[76]=0 role[77]=0 
+Luminar=1 triangles=464146 submitted=90275 visible=315455 changed=223193 samples=598748 ms=156.72
+role[71]=93169 role[72]=71233 role[73]=172999 role[74]=121239 role[75]=10775 role[76]=121031 role[77]=8302 
+
+base 1 2 TEEF TexMat v1: on (75 cooked pages, 1703832 bytes resident)
+Luminar=0 triangles=464146 submitted=90275 visible=315455 changed=0 samples=0 ms=250.76
+role[71]=0 role[72]=0 role[73]=0 role[74]=0 role[75]=0 role[76]=0 role[77]=0 
+Luminar=1 triangles=464146 submitted=90275 visible=315455 changed=223193 samples=598748 ms=154.91
+role[71]=93169 role[72]=71233 role[73]=172999 role[74]=121239 role[75]=10775 role[76]=121031 role[77]=8302 
+
+base 2 0 TEEF TexMat v1: on (75 cooked pages, 1703832 bytes resident)
+Luminar=0 triangles=464146 submitted=418698 visible=3126 changed=0 samples=0 ms=141.80
+role[71]=0 role[72]=0 role[73]=0 role[74]=0 role[75]=0 role[76]=0 role[77]=0 
+Luminar=1 triangles=464146 submitted=418698 visible=3126 changed=1857 samples=4992 ms=130.28
+role[71]=1658 role[72]=454 role[73]=1658 role[74]=661 role[75]=107 role[76]=428 role[77]=26 
+
+base 2 1 TEEF TexMat v1: on (75 cooked pages, 1703832 bytes resident)
+Luminar=0 triangles=464146 submitted=418698 visible=3126 changed=0 samples=0 ms=130.38
+role[71]=0 role[72]=0 role[73]=0 role[74]=0 role[75]=0 role[76]=0 role[77]=0 
+Luminar=1 triangles=464146 submitted=418698 visible=3126 changed=1857 samples=4992 ms=115.37
+role[71]=1658 role[72]=454 role[73]=1658 role[74]=661 role[75]=107 role[76]=428 role[77]=26 
+
+base 2 2 TEEF TexMat v1: on (75 cooked pages, 1703832 bytes resident)
+Luminar=0 triangles=464146 submitted=418698 visible=3126 changed=0 samples=0 ms=121.06
+role[71]=0 role[72]=0 role[73]=0 role[74]=0 role[75]=0 role[76]=0 role[77]=0 
+Luminar=1 triangles=464146 submitted=418698 visible=3126 changed=1857 samples=4992 ms=180.93
+role[71]=1658 role[72]=454 role[73]=1658 role[74]=661 role[75]=107 role[76]=428 role[77]=26 
+
+lod 0 0 TEEF TexMat v1: on (75 cooked pages, 1703832 bytes resident)
+Luminar=0 triangles=249802 submitted=244110 visible=26311 changed=0 samples=0 ms=86.03
+role[71]=0 role[72]=0 role[73]=0 role[74]=0 role[75]=0 role[76]=0 role[77]=0 
+Luminar=1 triangles=249802 submitted=244110 visible=26311 changed=16216 samples=43185 ms=70.10
+role[71]=13249 role[72]=4146 role[73]=14281 role[74]=6029 role[75]=1093 role[76]=4070 role[77]=317 
+
+lod 0 1 TEEF TexMat v1: on (75 cooked pages, 1703832 bytes resident)
+Luminar=0 triangles=249802 submitted=244110 visible=26311 changed=0 samples=0 ms=342.28
+role[71]=0 role[72]=0 role[73]=0 role[74]=0 role[75]=0 role[76]=0 role[77]=0 
+Luminar=1 triangles=249802 submitted=244110 visible=26311 changed=16216 samples=43185 ms=73.66
+role[71]=13249 role[72]=4146 role[73]=14281 role[74]=6029 role[75]=1093 role[76]=4070 role[77]=317 
+
+lod 0 2 TEEF TexMat v1: on (75 cooked pages, 1703832 bytes resident)
+Luminar=0 triangles=249802 submitted=244110 visible=26311 changed=0 samples=0 ms=97.03
+role[71]=0 role[72]=0 role[73]=0 role[74]=0 role[75]=0 role[76]=0 role[77]=0 
+Luminar=1 triangles=249802 submitted=244110 visible=26311 changed=16216 samples=43185 ms=71.58
+role[71]=13249 role[72]=4146 role[73]=14281 role[74]=6029 role[75]=1093 role[76]=4070 role[77]=317 
+
+lod 1 0 TEEF TexMat v1: on (75 cooked pages, 1703832 bytes resident)
+Luminar=0 triangles=249802 submitted=50964 visible=315574 changed=0 samples=0 ms=47.13
+role[71]=0 role[72]=0 role[73]=0 role[74]=0 role[75]=0 role[76]=0 role[77]=0 
+Luminar=1 triangles=249802 submitted=50964 visible=315574 changed=223856 samples=599328 ms=90.12
+role[71]=93169 role[72]=71225 role[73]=173639 role[74]=121424 role[75]=10538 role[76]=121031 role[77]=8302 
+
+lod 1 1 TEEF TexMat v1: on (75 cooked pages, 1703832 bytes resident)
+Luminar=0 triangles=249802 submitted=50964 visible=315574 changed=0 samples=0 ms=38.40
+role[71]=0 role[72]=0 role[73]=0 role[74]=0 role[75]=0 role[76]=0 role[77]=0 
+Luminar=1 triangles=249802 submitted=50964 visible=315574 changed=223856 samples=599328 ms=84.45
+role[71]=93169 role[72]=71225 role[73]=173639 role[74]=121424 role[75]=10538 role[76]=121031 role[77]=8302 
+
+lod 1 2 TEEF TexMat v1: on (75 cooked pages, 1703832 bytes resident)
+Luminar=0 triangles=249802 submitted=50964 visible=315574 changed=0 samples=0 ms=44.49
+role[71]=0 role[72]=0 role[73]=0 role[74]=0 role[75]=0 role[76]=0 role[77]=0 
+Luminar=1 triangles=249802 submitted=50964 visible=315574 changed=223856 samples=599328 ms=82.80
+role[71]=93169 role[72]=71225 role[73]=173639 role[74]=121424 role[75]=10538 role[76]=121031 role[77]=8302 
+
+lod 2 0 TEEF TexMat v1: on (75 cooked pages, 1703832 bytes resident)
+Luminar=0 triangles=249802 submitted=217637 visible=3128 changed=0 samples=0 ms=50.57
+role[71]=0 role[72]=0 role[73]=0 role[74]=0 role[75]=0 role[76]=0 role[77]=0 
+Luminar=1 triangles=249802 submitted=217637 visible=3128 changed=1872 samples=4997 ms=53.85
+role[71]=1658 role[72]=454 role[73]=1666 role[74]=662 role[75]=103 role[76]=428 role[77]=26 
+
+lod 2 1 TEEF TexMat v1: on (75 cooked pages, 1703832 bytes resident)
+Luminar=0 triangles=249802 submitted=217637 visible=3128 changed=0 samples=0 ms=64.74
+role[71]=0 role[72]=0 role[73]=0 role[74]=0 role[75]=0 role[76]=0 role[77]=0 
+Luminar=1 triangles=249802 submitted=217637 visible=3128 changed=1872 samples=4997 ms=75.94
+role[71]=1658 role[72]=454 role[73]=1666 role[74]=662 role[75]=103 role[76]=428 role[77]=26 
+
+lod 2 2 TEEF TexMat v1: on (75 cooked pages, 1703832 bytes resident)
+Luminar=0 triangles=249802 submitted=217637 visible=3128 changed=0 samples=0 ms=94.13
+role[71]=0 role[72]=0 role[73]=0 role[74]=0 role[75]=0 role[76]=0 role[77]=0 
+Luminar=1 triangles=249802 submitted=217637 visible=3128 changed=1872 samples=4997 ms=63.04
+role[71]=1658 role[72]=454 role[73]=1666 role[74]=662 role[75]=103 role[76]=428 role[77]=26 
+
+{
+  "source_baseline_raw_exact": true,
+  "source_bank_exact": true,
+  "source_prior_pages_exact": 71,
+  "triangles": [
+    464146,
+    249802
+  ],
+  "stream_bytes": [
+    13216057,
+    7335715
+  ],
+  "triangle_reduction_pct": 46.180296716981296,
+  "components": [
+    1295,
+    1295
+  ],
+  "AABB_delta_m": 0,
+  "views": {
+    "0": {
+      "mask_iou": 0.9986320629251054,
+      "foreground_baseline": 26287,
+      "foreground_lod": 26311,
+      "rgb_mae": 0.3816037795594736,
+      "p95_rgb": 2.0,
+      "baseline_on_ms": 128.78,
+      "lod_on_ms": 71.58
+    },
+    "1": {
+      "mask_iou": 0.9996229093651569,
+      "foreground_baseline": 315455,
+      "foreground_lod": 315574,
+      "rgb_mae": 0.39312068379101783,
+      "p95_rgb": 2.0,
+      "baseline_on_ms": 156.72,
+      "lod_on_ms": 84.45
+    },
+    "2": {
+      "mask_iou": 0.9993606138107417,
+      "foreground_baseline": 3126,
+      "foreground_lod": 3128,
+      "rgb_mae": 0.38331202046035806,
+      "p95_rgb": 2.0,
+      "baseline_on_ms": 130.28,
+      "lod_on_ms": 63.04
+    }
+  }
+}

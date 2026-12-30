@@ -1,0 +1,215 @@
+{
+  "asset_id": "ELBIO-T012-V01",
+  "collection": "ELBIO-T012-V01 | fruiting bramble aggregate",
+  "master_sha256": "a1d02e78a95656407d1201e0b6e263b6e92b0cbb1943b480058b366d5b24d7b7",
+  "source_geometry_uv_role_digest": "66c772bb1abeaaa5ba587f5502da1114881d41790d3f4bb566593e2ddb8c11d7",
+  "mesh_objects": 6,
+  "triangles": 398700,
+  "closed_components": 3378,
+  "nonpositive_volume_components": 0,
+  "role_counts": {
+    "71": 5472,
+    "72": 103776,
+    "73": 79488,
+    "74": 113964,
+    "75": 23840,
+    "76": 33760,
+    "77": 38400
+  },
+  "bounds_min_m": [
+    -0.8013764023780823,
+    -0.40118128061294556,
+    0.0021217246539890766
+  ],
+  "bounds_max_m": [
+    0.7076469659805298,
+    0.4610186219215393,
+    0.9084573984146118
+  ],
+  "meshes": [
+    {
+      "name": "01 Angled branching canes",
+      "vertices": 1734,
+      "triangles": 3312,
+      "closed_components": 39,
+      "component_volume_min_m3": 6.168791738097068e-07,
+      "component_volume_max_m3": 0.00015300632773608165,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 2.8961947304941767e-07,
+      "min_double_UV_area": 2.8963093845523944e-07,
+      "uv_layer": "MetricUV",
+      "bounds_min_m": [
+        -0.7003309726715088,
+        -0.37401506304740906,
+        0.0021217246539890766
+      ],
+      "bounds_max_m": [
+        0.5860217213630676,
+        0.33639100193977356,
+        0.8186437487602234
+      ],
+      "bounds_extent_mm": [
+        1286.3526940345764,
+        710.4060649871826,
+        816.5220241062343
+      ],
+      "roles": {
+        "71": 3312
+      }
+    },
+    {
+      "name": "02 Serrate compound leaflets",
+      "vertices": 91908,
+      "triangles": 183264,
+      "closed_components": 138,
+      "component_volume_min_m3": 1.0074270178865673e-07,
+      "component_volume_max_m3": 9.361363362974248e-07,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 1.8567375576849518e-08,
+      "min_double_UV_area": 1.857137726270722e-08,
+      "uv_layer": "MetricUV",
+      "bounds_min_m": [
+        -0.8013764023780823,
+        -0.38427820801734924,
+        0.24256472289562225
+      ],
+      "bounds_max_m": [
+        0.7076469659805298,
+        0.4610186219215393,
+        0.9084573984146118
+      ],
+      "bounds_extent_mm": [
+        1509.023368358612,
+        845.2968299388885,
+        665.8926755189896
+      ],
+      "roles": {
+        "72": 103776,
+        "73": 79488
+      }
+    },
+    {
+      "name": "03 Petioles and raised venation",
+      "vertices": 41034,
+      "triangles": 75204,
+      "closed_components": 1716,
+      "component_volume_min_m3": 2.7792944162526554e-10,
+      "component_volume_max_m3": 3.2977196682347114e-07,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 1.1631300836696286e-09,
+      "min_double_UV_area": 1.165044258308658e-09,
+      "uv_layer": "MetricUV",
+      "bounds_min_m": [
+        -0.8011268377304077,
+        -0.3882736563682556,
+        0.22093205153942108
+      ],
+      "bounds_max_m": [
+        0.7073814272880554,
+        0.4606817364692688,
+        0.9082365036010742
+      ],
+      "bounds_extent_mm": [
+        1508.5082650184631,
+        848.9553928375244,
+        687.3044520616531
+      ],
+      "roles": {
+        "74": 75204
+      }
+    },
+    {
+      "name": "04 Receptacles calyces and stipules",
+      "vertices": 19860,
+      "triangles": 38760,
+      "closed_components": 240,
+      "component_volume_min_m3": 1.765388155386586e-09,
+      "component_volume_max_m3": 4.144105222326779e-07,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 9.712708744407008e-09,
+      "min_double_UV_area": 9.712502289305396e-09,
+      "uv_layer": "MetricUV",
+      "bounds_min_m": [
+        -0.7094230055809021,
+        -0.39757633209228516,
+        0.22232785820960999
+      ],
+      "bounds_max_m": [
+        0.590164065361023,
+        0.3467850387096405,
+        0.8231201171875
+      ],
+      "bounds_extent_mm": [
+        1299.587070941925,
+        744.3613708019257,
+        600.79225897789
+      ],
+      "roles": {
+        "74": 38760
+      }
+    },
+    {
+      "name": "05 Recurved cane prickles",
+      "vertices": 1170,
+      "triangles": 2160,
+      "closed_components": 45,
+      "component_volume_min_m3": 2.3018881498461e-09,
+      "component_volume_max_m3": 3.869458693241922e-08,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 3.867678383174752e-09,
+      "min_double_UV_area": 3.868412726271305e-09,
+      "uv_layer": "MetricUV",
+      "bounds_min_m": [
+        -0.5971875190734863,
+        -0.258503794670105,
+        0.06469903886318207
+      ],
+      "bounds_max_m": [
+        0.5560281872749329,
+        0.2238692194223404,
+        0.7173094749450684
+      ],
+      "bounds_extent_mm": [
+        1153.2157063484192,
+        482.3730140924454,
+        652.6104360818863
+      ],
+      "roles": {
+        "71": 2160
+      }
+    },
+    {
+      "name": "06 Individual aggregate drupelets",
+      "vertices": 50400,
+      "triangles": 96000,
+      "closed_components": 1200,
+      "component_volume_min_m3": 6.328315859111056e-09,
+      "component_volume_max_m3": 4.525104940730542e-08,
+      "nonpositive_volume_components": 0,
+      "min_double_area_m2": 2.784149251430683e-07,
+      "min_double_UV_area": 5.944917184752107e-07,
+      "uv_layer": "MetricUV",
+      "bounds_min_m": [
+        -0.6608258485794067,
+        -0.40118128061294556,
+        0.32227736711502075
+      ],
+      "bounds_max_m": [
+        0.575537383556366,
+        0.11473248153924942,
+        0.7726473212242126
+      ],
+      "bounds_extent_mm": [
+        1236.3632321357727,
+        515.913762152195,
+        450.3699541091919
+      ],
+      "roles": {
+        "75": 23840,
+        "76": 33760,
+        "77": 38400
+      }
+    }
+  ],
+  "scope": "Independent fresh Blender reopen, exact finite world-space mesh/metric UV, manifold and per-component orientation; not optical/lifecycle/site/production qualification."
+}

@@ -1,0 +1,68 @@
+{
+  "source_baseline_raw_exact": true,
+  "source_bank_exact": true,
+  "source_prior_pages_exact": 71,
+  "triangles": [
+    464146,
+    249802
+  ],
+  "stream_bytes": [
+    13216057,
+    7335715
+  ],
+  "triangle_reduction_pct": 46.180296716981296,
+  "components": [
+    1295,
+    1295
+  ],
+  "AABB_delta_m": 0,
+  "views": {
+    "0": {
+      "mask_iou": 0.9986320629251054,
+      "foreground_baseline": 26287,
+      "foreground_lod": 26311,
+      "rgb_mae": 0.3816037795594736,
+      "p95_rgb": 2.0,
+      "baseline_on_ms": 128.78,
+      "lod_on_ms": 71.58
+    },
+    "1": {
+      "mask_iou": 0.9996229093651569,
+      "foreground_baseline": 315455,
+      "foreground_lod": 315574,
+      "rgb_mae": 0.39312068379101783,
+      "p95_rgb": 2.0,
+      "baseline_on_ms": 156.72,
+      "lod_on_ms": 84.45
+    },
+    "2": {
+      "mask_iou": 0.9993606138107417,
+      "foreground_baseline": 3126,
+      "foreground_lod": 3128,
+      "rgb_mae": 0.38331202046035806,
+      "p95_rgb": 2.0,
+      "baseline_on_ms": 130.28,
+      "lod_on_ms": 63.04
+    }
+  },
+  "asset_id": "ELBIO-T009-V01",
+  "physical_candidates_unchanged": 46,
+  "qualification": "HOLD",
+  "master_library_files": {
+    "ELBIO-T009-V01-LOD1.blend": {
+      "id": "[private delivery reference omitted]",
+      "sha256": "ea5c33cbf9dd633d8efd268ef95d3e495c074bdf9d57971b198c1be840ede09b",
+      "bytes": 5288272
+    },
+    "ELBIO-T009-V01-LOD-Proof.zip": {
+      "id": "[private delivery reference omitted]",
+      "sha256": "d7a3f4af6635f4e3765cbb9818fa7f7fb19df9ec173ba31fa7fe1d55f4711156",
+      "bytes": 146704
+    },
+    "ELBIO-T009-V01-LOD-Review.jpg": {
+      "id": "[private delivery reference omitted]",
+      "sha256": "fe9f71073d866fef579f201771301a498778d8ec3162a800029ab07d28889346",
+      "bytes": 130698
+    }
+  }
+}
